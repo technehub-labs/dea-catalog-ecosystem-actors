@@ -1,0 +1,21 @@
+# Generated allocation receiver declaration. Allocation authority: OpenDEAM v0.9.5.
+id: dea:catalog-ecosystem-actors
+name: Ecosystem Actor
+abbreviation: EA
+version: 0.1.0
+status: draft
+metamodel_version: 1.0.0
+owner: TechNeHub Labs
+description: External parties that actively exchange value with the enterprise.
+metamodel:
+  building_block: L1-external-parties
+  class_alias: EA
+  entity_id: dea:entity-ecosystem-actor
+  layer: L1
+  version: v0.9.5
+  viewer_url: https://technehub-labs.github.io/metamodel/?entity=EA
+links:
+  metamodel_repo: https://github.com/technehub-labs/dea-metamodel
+  root_model: https://github.com/technehub-labs/dea-architecture-framework
+  viewer: https://technehub-labs.github.io/metamodel/?entity=EA
+  github: https://github.com/technehub-labs/dea-catalog-ecosystem-actors
