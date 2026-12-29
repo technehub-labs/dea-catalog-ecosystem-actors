@@ -1,9 +1,8 @@
-# Change Request Register — EcosystemActor Catalogue
+# Change Requests
 
-| CR | Title | Status | Scope |
-|---|---|---|---|
-| CR-EA-CAT-01 | Catalogue foundation and semantic boundary | Proposed (this PR) | Purpose, scope, evidence ladder, record standard and metamodel schema projection. No records admitted. |
-| CR-EA-CAT-02 | Allocation projection, CI gates and receiver registration | Planned | Generated pointer, immutable pins, catalogue index, validators and governance receiver. |
-| CR-EA-CAT-03 | Evidence-based candidate population | Planned | Candidate intake only after foundation and conformance qualification. |
+Catalogue changes are governed through numbered CRs and reviewed pull requests.
 
-All changes require a numbered CR and pull request. Cross-repository changes retain their originating CR identifier and are linked here.
+- [CR-EA-CAT-01 — Catalogue foundation](CR-EA-CAT-01-catalogue-foundation.md)
+- [CR-EA-CAT-02 — Allocation receiver and conformance](CR-EA-CAT-02-allocation-receiver-conformance.md)
+
+Record admission and population must be handled by a separate, explicitly approved change request after the empty-catalogue gates are qualified.

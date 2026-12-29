@@ -1,0 +1,25 @@
+catalog:
+  id: dea:catalog-ecosystem-actors
+  name: Ecosystem Actor
+  abbreviation: EA
+  version: 0.1.0
+  status: draft
+  metamodel_version: 1.0.0
+  description: External parties that actively exchange value with the enterprise.
+  repository: https://github.com/technehub-labs/dea-catalog-ecosystem-actors
+  owner: TechNeHub Labs
+  entities: []
+  cross_cutting:
+    classifications: classifications/
+    schemas: schemas/
+    validators: scripts/
+    contributions_queue: contributions/
+    change_requests: change-requests/
+  counts:
+    entities: 0
+    research_files: 0
+    candidates: 0
+    canonical: 0
+    retired: 0
+    open_change_requests: 0
+  research_registers: []

@@ -44,7 +44,7 @@ The source contract is [`schemas/entities/ecosystem-actor.json`](https://github.
 └── scripts/                   # Validation and index toolchain (follow-on tranche)
 ```
 
-This first foundation tranche establishes semantic scope, documentation and schema projection. The generated allocation pointer, immutable dependency pins, CI validators and `CATALOG.yaml` are installed in CR-EA-CAT-02 after CR-AR-FMWK-22 is merged and its OpenDEAM release is published. No entity records are admitted by this foundation.
+This foundation establishes semantic scope, documentation and schema projection. CR-EA-CAT-02 installs the allocation receiver, immutable dependency pins, generated `CATALOG.yaml`, and CI conformance gates against OpenDEAM v0.9.5. The catalogue remains empty: no entity records are admitted by either foundation tranche.
 
 ## Admission and change control
 

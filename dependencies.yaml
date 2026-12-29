@@ -1,0 +1,7 @@
+# Immutable dependency pins for CR-EA-CAT-02.
+metamodel_pin: 1.0.0
+metamodel_commit: 8da4ebf96f9855a1a1571952f225aaba36951183
+root_model_pin: v0.9.5
+root_model_commit: 07f11ff358453f155300a21047746c07d594213e
+metaframework_pin: v2.8.0
+metaframework_commit: 607eef61a258c45eaf5d9365f4a83c35feb13593
