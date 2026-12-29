@@ -1,0 +1,29 @@
+name: validate-catalogue
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    name: empty-catalogue-conformance
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install validation dependencies
+        run: pip install pyyaml jsonschema
+      - name: Validate pointer and immutable dependency pins
+        run: python scripts/check_pointer.py
+      - name: Validate schema projection
+        run: python scripts/check_schema.py
+      - name: Verify generated catalogue index
+        run: python scripts/regenerate_catalog.py --check
+      - name: Validate catalogue index and empty posture
+        run: python scripts/check_catalog_index.py
