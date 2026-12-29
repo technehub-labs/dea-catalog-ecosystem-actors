@@ -10,7 +10,7 @@ EXPECTED = {
  "required": ["id","type","name","version","lifecycle_status","actor_kind"],
  "type": {"const":"EcosystemActor"},
  "actor_kind": {"enum":["customer","supplier","partner","regulator","platform","competitor"]},
- "exchange_directions": {"items":{"enum":["inbound","outbound"]}},
+ "exchange_directions": {"enum":["inbound","outbound"]},
 }
 def main():
  schema = json.loads((ROOT/"schemas/entity.schema.json").read_text())
