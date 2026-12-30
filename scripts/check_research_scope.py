@@ -35,6 +35,22 @@ def parse_date(value: str):
         return None
 
 
+def effective_period(value: str):
+    dates = re.findall(r"\\d{4}-\\d{2}-\\d{2}", value or "")
+    if len(dates) != 2:
+        return None, None
+    return parse_date(dates[0]), parse_date(dates[1])
+
+
+def status_transition_allows(status: str, transition_value: str, research_date):
+    if status == "approved":
+        return True
+    if status not in ALLOWED_STATUS or not research_date:
+        return False
+    transition = parse_date(transition_value)
+    return bool(transition and research_date < transition)
+
+
 def report(errors: list[str], path: Path, message: str) -> None:
     errors.append(f"{path.relative_to(ROOT)}: {message}")
 
@@ -128,13 +144,15 @@ def main() -> int:
         if field(scope_text, "Decision").lower() != "approved":
             report(errors, path, "referenced scope has no approved decision")
         scope_status = field(scope_text, "Status").lower()
-        transition_date = parse_date(field(scope_text, "Status effective date"))
-        if scope_status not in ALLOWED_STATUS:
-            report(errors, path, f"referenced scope has invalid current Status '{scope_status}'")
-        if scope_status != "approved":
-            if not transition_date:
+        transition_value = field(scope_text, "Status effective date")
+        if not status_transition_allows(scope_status, transition_value, research_date):
+            if scope_status not in ALLOWED_STATUS:
+                report(errors, path, f"referenced scope has invalid current Status '{scope_status}'")
+            elif scope_status == "approved":
+                pass
+            elif not parse_date(transition_value):
                 report(errors, path, "non-approved scope status requires an ISO Status effective date")
-            elif research_date and research_date >= transition_date:
+            else:
                 report(errors, path, f"research date is on/after scope status transition to '{scope_status}'")
         if field(scope_text, "Version") not in version:
             report(errors, path, "authorization version/commit does not identify the referenced scope version")
