@@ -6,7 +6,7 @@
 **Catalogue identifier:** `urn:opendea:catalog:ecosystem-actors`  
 **Normative sources:** [DEA Metamodel](https://github.com/technehub-labs/dea-metamodel) · [OpenDEAM root model](https://github.com/technehub-labs/dea-architecture-framework)  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
-**Reference enterprise for the current research programme:** OTCHERE Inc
+**Illustrative enterprise:** OTCHERE Inc (fictional; examples only)
 
 ## Purpose and architectural position
 
@@ -14,7 +14,7 @@ This repository is the authoritative instance catalogue for **EcosystemActor** r
 
 EcosystemActor is an L1 ecosystem and value-network entity. It describes an external participant relative to an enterprise; it is not a generic organisation directory, a party-identity registry, a process actor register or a platform inventory. The repository projects the normative DEA Metamodel contract into a governed catalogue with evidence, provenance, review and lifecycle controls.
 
-For the current candidate-research programme, **OTCHERE Inc is the reference enterprise**. This fixes the context for assessing enterprise-relative exchange. It does not assert any relationship between OTCHERE Inc and a named external party. Each candidate requires its own attributable evidence.
+**OTCHERE Inc is a figurative enterprise**, not an actual organisation or reference enterprise for real-world research. It is used only in illustrations, exemplars and use cases where naming specific real entities is unnecessary or undesirable. It must never be treated as having real counterparties, contracts, transactions, legal identity or enterprise evidence. Real-world candidate research requires a separately approved actual enterprise scope and attributable evidence from that scope.
 
 ## Conceptual model
 
@@ -28,7 +28,7 @@ An EcosystemActor assessment keeps five concerns distinct:
 
 ```mermaid
 flowchart LR
-    E["Reference enterprise\nOTCHERE Inc"] <-->|"Evidenced value exchange\ninbound and/or outbound"| X["External party"]
+    E["Illustrative enterprise\nOTCHERE Inc (fictional)"] <-->|"Evidenced value exchange\ninbound and/or outbound"| X["External party"]
     X --> K["actor_kind"]
     X --> D["exchange_directions"]
     X --> P["Evidence · provenance\nvalidity · review"]
@@ -69,7 +69,7 @@ A real-world party may have multiple semantic capacities, but the catalogue reco
 | [Foundations](docs/FOUNDATIONS.md) | Scope, admission logic, identity boundaries and catalogue governance |
 | [Record Standard](docs/RECORD-STANDARD.md) | Normative instance envelope and record-level controls |
 | [Candidate Dossier Template](contributions/CANDIDATE-DOSSIER-TEMPLATE.md) | CR-EA-CAT-03 research dossier structure |
-| [EA-RESEARCH-001](contributions/candidates/EA-RESEARCH-001/README.md) | Initial bounded OTCHERE Inc research batch, search register and evidence gaps |
+| [EA-RESEARCH-001](contributions/candidates/EA-RESEARCH-001/README.md) | Superseded zero-candidate intake controls; closed to further intake |
 
 ## Repository structure
 
@@ -86,7 +86,7 @@ A real-world party may have multiple semantic capacities, but the catalogue reco
 
 ## Candidate research and admission
 
-CR-EA-CAT-03 establishes evidence-led candidate intake and owner review. Candidate dossiers belong under `contributions/candidates/<batch-id>/<candidate-key>/`. Batch-local keys are not canonical IDs. Each dossier must identify the specific exchange relationship with OTCHERE Inc, map claims to attributable sources, state temporal validity and uncertainty, and propose actor kind and direction independently.
+CR-EA-CAT-03 establishes evidence-led candidate intake and owner review. Candidate dossiers belong under `contributions/candidates/<batch-id>/<candidate-key>/`. Batch-local keys are not canonical IDs. Each real-world dossier must identify the specific exchange relationship with the enterprise defined by its approved research scope, map claims to attributable sources, state temporal validity and uncertainty, and propose actor kind and direction independently. OTCHERE Inc is not an actual evidence subject.
 
 Candidate dispositions are limited to:
 - `accept-for-candidate-corpus`
@@ -111,7 +111,7 @@ Acceptance for the research corpus is not canonical admission. A bounded search 
 
 ## Current state
 
-The allocation receiver and conformance foundation are installed. The catalogue remains intentionally empty: zero canonical records, zero candidate dossiers and zero retired records at the current baseline. CR-EA-CAT-04 adds semantic knowledge assets and the OTCHERE Inc research context. EA-RESEARCH-001 records the initial public-source screening outcome and remains open for attributable enterprise evidence; it contains no candidate dossiers.
+The allocation receiver and conformance foundation are installed. The catalogue remains intentionally empty: zero canonical records, zero candidate dossiers and zero retired records at the current baseline. CR-EA-CAT-04 adds semantic knowledge assets; CR-EA-CAT-06 clarifies OTCHERE Inc as figurative only and closes the incorrectly framed EA-RESEARCH-001 intake batch.
 
 ## Change control
 

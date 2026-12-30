@@ -2,12 +2,12 @@
 
 **Status:** Implemented — merged via PR #4 on 2026-12-30  
 **Catalogue:** `urn:opendea:catalog:ecosystem-actors`  
-**Reference enterprise for research context:** OTCHERE Inc  
+**Illustrative enterprise:** OTCHERE Inc (figurative; not a real enterprise)  
 **Depends on:** CR-EA-CAT-01, CR-EA-CAT-02 and CR-EA-CAT-03
 
 ## 1. Purpose
 
-Develop durable, navigable knowledge assets that make the EcosystemActor catalogue understandable and consistently usable by business, architecture, governance and technical contributors. Establish OTCHERE Inc as the named reference enterprise for interpreting the enterprise-relative active-value-exchange criterion in subsequent candidate research.
+Develop durable, navigable knowledge assets that make the EcosystemActor catalogue understandable and consistently usable by business, architecture, governance and technical contributors. Use OTCHERE Inc as a figurative enterprise in examples and use cases, avoiding unnecessary naming of specific real entities. It is not an actual enterprise and is not a subject for real-world candidate research.
 
 This CR improves semantic explanation and research repeatability. It does not alter the normative DEA Metamodel entity contract or authorize canonical population.
 
@@ -18,7 +18,7 @@ This CR improves semantic explanation and research repeatability. It does not al
 - Define practical interpretation of inbound and outbound exchange directions, including mixed and time-bounded cases.
 - Provide classification decision guidance, semantic boundary tests and worked hypothetical examples.
 - Document evidence quality, temporal validity, corroboration, uncertainty, and owner-review expectations for candidate research.
-- Identify OTCHERE Inc as the reference enterprise for research dossiers, while requiring every asserted relationship to be supported by attributable evidence.
+- Use OTCHERE Inc only as a figurative enterprise in illustrative examples; do not treat it as a real evidence subject or research reference.
 - Improve README navigation and link the knowledge assets.
 
 ## 3. Normative constraints
@@ -28,7 +28,7 @@ This CR improves semantic explanation and research repeatability. It does not al
 3. Public visibility, commercial prominence, sector relevance, a website, a product, or a possible future relationship is not evidence of active exchange.
 4. `actor_kind` and `exchange_directions` are independent assessments. Neither may be inferred from the other.
 5. Candidate dossiers are research artefacts only, governed by CR-EA-CAT-03.
-6. OTCHERE Inc is a research reference context, not a source of assumed facts. No relationship is asserted by naming it.
+6. OTCHERE Inc is fictional and illustrative only. It has no real-world legal identity or actual counterparties; no real-world relationship or evidence may be attributed to it.
 7. No Party identity, Actor, Stakeholder or EcosystemPlatform association is created by these assets.
 
 ## 4. Deliverables
@@ -54,7 +54,7 @@ This CR improves semantic explanation and research repeatability. It does not al
 - Classification guidance distinguishes party identity, actor kind, exchange direction and semantic associations.
 - Exchange guidance explains evidence needed for inbound/outbound classification and temporal limits.
 - Evidence guidance is actionable and aligned with CR-EA-CAT-03's dossier requirements and dispositions.
-- OTCHERE Inc is explicitly named only as the reference enterprise; no external party is asserted to exchange value without evidence.
+- OTCHERE Inc is explicitly described as figurative and used only in examples; no actual enterprise or external-party relationship is asserted.
 - README links all new assets and clearly describes the current empty-catalogue state.
 - `CATALOG.yaml`, entity directories, schemas, dependency pins and allocation receiver remain unchanged.
 
@@ -64,4 +64,4 @@ Review the rendered Markdown links and diagrams; run the repository's existing a
 
 ## 8. Implementation record and subsequent work
 
-Implemented through [PR #4](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/pull/4), merged on 2026-12-30. Candidate research may proceed under CR-EA-CAT-03 as a bounded, evidence-led exercise with explicit exclusions and owner dispositions. Any later canonical admission or identity/migration work requires separate change control.
+Implemented through [PR #4](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/pull/4), merged on 2026-12-30. Illustrative examples may use OTCHERE Inc and role-based synthetic party labels. Real-world candidate research requires a separately approved real enterprise scope and attributable evidence, as clarified by CR-EA-CAT-06. Any later canonical admission or identity/migration work requires separate change control.

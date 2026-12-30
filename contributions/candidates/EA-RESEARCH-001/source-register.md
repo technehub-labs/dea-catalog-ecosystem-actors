@@ -1,27 +1,16 @@
 # Source and Search Register — EA-RESEARCH-001
 
-**Retrieval date:** 2026-12-30  
-**Reference enterprise search term:** `"OTCHERE Inc"`  
-**Search scope:** Initial public-web exact-name screening only
+## Corrected status
 
-| Search ID | Query | Source class | Outcome | Evidence status |
-|---|---|---|---|---|
-| S-001 | `"OTCHERE Inc" company OR business OR website` | Public web search | Returned results did not establish an authoritative enterprise identity for OTCHERE Inc or an exchange relationship with a named external party. | Not admissible |
-| S-002 | `"OTCHERE Inc" suppliers customers partners contracts` | Public web search | Returned results did not establish a specific supplier, customer, partner or other counterparty relationship with OTCHERE Inc. | Not admissible |
+CR-EA-CAT-06 clarifies that OTCHERE Inc is a figurative enterprise used only for illustrations, exemplars and use cases. It is not an actual enterprise or a valid subject for real-world public-source ecosystem research.
 
-## Source-handling decision
+The exact-name public-web screening noted during initial batch preparation was not a valid research method for establishing counterparties of a fictional enterprise. Its results are not evidence, do not support a completeness claim, and must not be used to create candidate dossiers.
 
-Search-engine result pages are discovery aids, not evidence artifacts. The results surfaced in this screening were unrelated name matches or generic material and are not copied into candidate dossiers or treated as source claims.
+## Register disposition
 
-No immutable primary artifact, official registry record, contractual document, transaction record or attributable enterprise record was identified in this screening.
+- Original search framing: **withdrawn as an enterprise research conclusion**.
+- Attributable enterprise sources: **none**.
+- Candidate dossiers resulting from this register: **0**.
+- Further intake under EA-RESEARCH-001: **closed**.
 
-## Limitations
-
-- Exact-name public-web screening is narrow and does not establish that the enterprise has no external counterparties.
-- The legal identity, jurisdiction, registration number and public-facing domain of the reference enterprise have not been independently grounded in this batch.
-- Private enterprise systems, contracts, procurement records, invoices, delivery records, customer records and other controlled sources were not accessed.
-- Search coverage is not exhaustive; no completeness claim is made.
-
-## Reproducibility
-
-Repeat the exact quoted queries above and record the retrieval date, search provider, result URLs and specific claim supported for any newly discovered primary or official source. Do not copy unrelated people or similarly named entities into the candidate corpus.
+Future research must begin under a separately approved real-world enterprise scope and maintain a new source register recording method, source issuer, exact locator, publication/event date, retrieval date, claim supported, limitations and immutable reference where available.
