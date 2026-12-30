@@ -84,4 +84,4 @@ The five CR-EA-CAT-03 dispositions remain unchanged. Candidate-corpus acceptance
 
 ## 10. Implementation record
 
-Pending review and merge. This CR establishes a public-source research method and authorization boundary only. It does not itself accept candidates or create canonical records.
+Prerequisite CR-EA-CAT-16 was implemented via PR #17 and merged to main at commit 73c37928387a297f16abff731732f45e511e9be0 on 2026-12-30. Post-merge validate-catalogue run #49 and validate-allocation run #49 both completed successfully against that merge commit. This CR remains proposed for review and merge. It establishes a public-source research method and authorization boundary only; it does not itself accept candidates or create canonical records.
