@@ -1,6 +1,6 @@
 # CR-EA-CAT-22 — EA-PUBLIC-BATCH-001 Owner Dispositions and Evidence-Key Validation
 
-**Status:** Proposed; implementation submitted in PR #25  
+**Status:** Implemented and merged via PR #25  
 **Date:** 2026-12-30  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Depends on:** CR-EA-CAT-03; CR-EA-CAT-12; CR-EA-CAT-15; CR-EA-CAT-16; CR-EA-CAT-17; CR-EA-CAT-21
@@ -64,8 +64,8 @@ CR-EA-CAT-21 was implemented by PR #24 and merged at `5ada2b23143fd032a814e0f3e8
 - [x] EA-PUBLIC-BATCH-001 inventory and summary reflect the three dispositions.
 - [x] CR-EA-CAT-21 status, checklist and implementation record are reconciled to PR #24 and its exact post-merge runs.
 - [x] `CATALOG.yaml` remains empty; no canonical IDs or entity records are created.
-- [ ] Catalogue and allocation workflows pass on the PR head and exact merge commit.
+- [x] Catalogue and allocation workflows pass on the PR head and exact merge commit.
 
 ## 7. Implementation record
 
-Submitted for review in [PR #25](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/pull/25). Merge SHA and post-merge workflow evidence will be added after merge.
+Implemented via [PR #25](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/pull/25), merged to `main` at `b2cb6b8d1b98668e33a3e0eb26827eac69f7fd72` on 2026-12-30. The PR head `c54c983bb6590a4f6d335eee6ad826aca5f6c303` passed `validate-catalogue` run #52713920377 and `validate-allocation` run #52713921189. Post-merge validation against the exact merge commit passed: `validate-catalogue` run #52715754332 and `validate-allocation` run #52715755162. `CATALOG.yaml` remains empty.

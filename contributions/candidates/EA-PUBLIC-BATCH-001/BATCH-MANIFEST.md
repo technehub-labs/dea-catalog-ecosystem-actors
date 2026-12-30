@@ -10,7 +10,7 @@
 - Approved research scope ID: Not applicable — public-source-independent route
 - Authorization record path: change-requests/CR-EA-CAT-17-public-source-multi-enterprise-research.md
 - Authorization version / commit: CR-EA-CAT-17, merged 13affebed5d36c4184334c51f966bc43f848fcae
-- Researcher: Catalogue research workflow; accountable owner review pending
+- Researcher: Catalogue research workflow; accountable owner review completed
 - Research date: 2026-12-30
 - Research purpose: Identify and assess publicly evidenced external-party exchange relationships
 - Research activity within approved scope: candidate dossier preparation
@@ -41,8 +41,8 @@ Owner review completed on 2026-12-30 under CR-EA-CAT-03 and CR-EA-CAT-12. C001 i
 
 ## Batch closure
 
-- Closure date: Open
+- Closure date: Not closed — evidence follow-up remains open
 - Candidate dossiers created: 3
 - Exclusions recorded: 0 formal dossier exclusions; identity ambiguity recorded in C002
-- Owner review status: pending
-- Closure rationale: open for accountable owner review and further evidence acquisition.
+- Owner review status: completed on 2026-12-30
+- Closure rationale: initial accountable owner review is complete under CR-EA-CAT-22. C002 remains returned for authoritative TCS legal-entity attribution and C003 remains deferred pending evidence of actual service exchange. The batch remains open for those evidence follow-ups; C001's accepted candidate-corpus scope remains bounded to April 2024 GPA supplier expenditure.

@@ -1,6 +1,6 @@
 # CR-EA-CAT-16 — Upstream Allocation and Instance Identity Contract Verification
 
-**Status:** Proposed for implementation review  
+**Status:** Verification complete; canonical instance identity remains blocked pending upstream contract ratification  
 **Date:** 2026-12-30  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Depends on:** CR-EA-CAT-02; CR-EA-CAT-10; CR-EA-CAT-15
@@ -75,14 +75,16 @@ The catalogue should then pin the approved metamodel release and implement only 
 
 ## 8. Acceptance criteria
 
-- [ ] Exact dependency pins and source commits are recorded.
-- [ ] OpenDEAM entity allocation is distinguished from instance-ID generation.
-- [ ] The pinned EcosystemActor and shared Entity schemas are inspected and their lexical constraint recorded.
-- [ ] The naming-guide/schema inconsistency is documented as an upstream issue.
-- [ ] Catalogue-local hash/suffix assumptions are explicitly blocked.
-- [ ] No canonical ID, candidate, entity record, research scope or production reference is created.
-- [ ] Follow-up upstream work is specified without inventing an allocator.
+- [x] Exact dependency pins and source commits are recorded.
+- [x] OpenDEAM entity allocation is distinguished from instance-ID generation.
+- [x] The pinned EcosystemActor and shared Entity schemas are inspected and their lexical constraint recorded.
+- [x] The naming-guide/schema inconsistency is documented as an upstream issue.
+- [x] Catalogue-local hash/suffix assumptions are explicitly blocked.
+- [x] No canonical ID, candidate, entity record, research scope or production reference is created.
+- [x] Follow-up upstream work is specified without inventing an allocator.
 
-## 9. Implementation boundary
+## 9. Current upstream dependency and implementation boundary
 
-Verification and governance only. No instance-ID generation or admission implementation is authorized by this CR.
+The metamodel now contains [CR-MET-032 — Canonical Identifier Taxonomy, Namespace and Instance Identity](https://github.com/technehub-labs/dea-metamodel/blob/main/change-requests/CR-MET-032-canonical-identifier-taxonomy-namespace-and-instance-identity.md), dated 2026-12-30 and currently **Proposed**. It explicitly addresses the definition-ID/entity-instance-ID/relationship-instance-ID/external-identifier distinctions, syntax and namespace ownership, allocation authority, relationship assertion identity, immutability and legacy compatibility. It is not ratified and does not authorize an allocator. CR-MET-031's accepted interoperability contracts govern source-scoped external identifiers and reconciliation; they do not by themselves define canonical OpenDEA instance-ID allocation.
+
+Accordingly, CR-EA-CAT-16's read-only verification is complete, but its downstream identity gate remains active. The catalogue must not mint, reserve, predict or publish canonical EcosystemActor instance IDs until CR-MET-032 (or its formally accepted successor) is ratified, implemented and released, the catalogue pins that approved release, and the consumer contract is revalidated. No local hash, slug, sequence, UUID/ULID or fallback namespace is authorized by this CR. No instance-ID generation or admission implementation is authorized.
