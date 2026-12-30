@@ -20,11 +20,15 @@
 
 ## Candidate inventory
 
-| Candidate key | Candidate dossier path | External party candidate | Reference enterprise | Intake status | Notes |
-|---|---|---|---|---|---|
-| EA-PUB-001-C001 | EA-PUB-001-C001/README.md | Arcadis (UK) Limited | Government Property Agency | under-review | E3; exact UK legal entity appears in public spend records and Companies House; owner review pending |
-| EA-PUB-001-C002 | EA-PUB-001-C002/README.md | Tata Consultancy Services (TCS) — legal entity unresolved | Supply Chain Coordination Limited (SCCL), operating as NHS Supply Chain | under-review | E2 relationship; SCCL identified as NHS Supply Chain's procurement legal entity; TCS contracting/delivering legal entity remains unresolved; not eligible for corpus acceptance yet |
-| EA-PUB-001-C003 | EA-PUB-001-C003/README.md | Exponential-e Limited (04499567) | Havant Borough Council | under-review | E3; official council award report, Contracts Finder notice and Companies House identity record; current contracted period evidenced, service delivery not independently audited |
+| Candidate key | Candidate dossier path | External party candidate | Reference enterprise | Intake status | Owner disposition | Notes |
+|---|---|---|---|---|---|---|
+| EA-PUB-001-C001 | EA-PUB-001-C001/README.md | ARCADIS (UK) LIMITED (01093549) | Government Property Agency | reviewed | accept-for-candidate-corpus | Accepted only for the evidenced April 2024 GPA supplier-expenditure relationship; not as framework-counterparty attribution. |
+| EA-PUB-001-C002 | EA-PUB-001-C002/README.md | Tata Consultancy Services (TCS) — legal entity unresolved | Supply Chain Coordination Limited (SCCL), operating as NHS Supply Chain | returned | return-for-evidence | E2 relationship corroborated; TCS contracting/delivering legal entity remains unresolved. |
+| EA-PUB-001-C003 | EA-PUB-001-C003/README.md | Exponential-e Limited (04499567) | Havant Borough Council | deferred | defer | E3 procurement/award and legal-identity evidence; actual service commencement, delivery, acceptance or payment not established. |
+
+## Owner disposition summary
+
+Owner review completed on 2026-12-30 under CR-EA-CAT-03 and CR-EA-CAT-12. C001 is accepted into the candidate research corpus on a narrowly bounded supplier-expenditure basis; C002 is returned for authoritative TCS legal-entity evidence; C003 is deferred pending evidence of actual service exchange. Decision references are recorded in the respective dossier review blocks and point to PR #25.
 
 ## Research boundary and reproducibility
 

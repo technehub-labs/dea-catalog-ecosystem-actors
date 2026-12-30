@@ -72,14 +72,12 @@
 
 ## Owner review
 
-- Owner review status: pending
-- Reviewer: accountable catalogue owner
-- Review date: pending
-- Disposition: Not yet decided
-- Rationale: pending review against CR-EA-CAT-03 and CR-EA-CAT-12.
-- Conditions / follow-up: review whether the evidenced awarded contracts and bounded temporal validity satisfy the active-value-exchange and evidence requirements; seek executed contract/service commencement evidence if required.
+- Owner review status: completed
+- Reviewer: Emmanuel A. Otchere (accountable catalogue owner)
+- Review date: 2026-12-30
+- Disposition: defer
+- Rationale: Official procurement records establish supplier selection and awarded contract relationships, and Companies House confirms the supplier legal identity. However, the records reviewed do not establish actual service commencement, delivery, customer acceptance or payment. An awarded contract whose term includes the research date is not, by itself, proof that the proposed inbound service exchange has occurred.
+- Conditions / follow-up: Revisit when attributable evidence establishes service commencement or performance, customer acceptance, invoice/payment, or another authoritative record of actual exchange. Keep the wider ICT infrastructure/security procurement distinct from the separate network-connectivity call-off. Do not imply operational performance or service quality.
 - Evidence reviewed: C003-S01; C003-S02; C003-S03
-- Decision reference: pending
+- Decision reference: https://github.com/technehub-labs/dea-catalog-ecosystem-actors/pull/25
 - Supersedes decision reference: none
-
-This dossier is a research artifact only. It does not create a canonical EcosystemActor, allocate an ID, confirm Party identity or authorize cross-catalogue relationships.

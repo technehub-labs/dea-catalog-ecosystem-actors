@@ -73,6 +73,16 @@ class CandidateGovernanceTests(unittest.TestCase):
         errors = validate_dossier_text(dossier(reviewed="E-99"))
         self.assertTrue(any("unknown evidence key" in error for error in errors))
 
+    def test_candidate_dossier_evidence_keys_resolve(self):
+        document = dossier().replace("E-01", "C001-S01").replace("E-02", "C001-S02")
+        self.assertEqual(validate_dossier_text(document), [])
+
+    def test_unknown_candidate_dossier_evidence_key_is_rejected(self):
+        document = dossier().replace("E-01", "C001-S01").replace("E-02", "C001-S02")
+        document = document.replace("- Evidence reviewed: C001-S01", "- Evidence reviewed: C001-S99")
+        errors = validate_dossier_text(document)
+        self.assertTrue(any("unknown evidence key" in error for error in errors))
+
     def test_completed_review_requires_decision_reference(self):
         errors = validate_dossier_text(dossier(decision="[decision reference]"))
         self.assertTrue(any("requires Decision reference" in error for error in errors))

@@ -1,6 +1,6 @@
 # CR-EA-CAT-21 — Public Research Dossier Legal-Entity and Temporal-Evidence Clarification
 
-**Status:** Proposed; implementation pending review and merge  
+**Status:** Implemented and merged via PR #24  
 **Date:** 2026-12-30  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Depends on:** CR-EA-CAT-03; CR-EA-CAT-12; CR-EA-CAT-15; CR-EA-CAT-16; CR-EA-CAT-17; CR-EA-CAT-18; CR-EA-CAT-19; CR-EA-CAT-20
@@ -53,17 +53,17 @@ CR-EA-CAT-16 remains a hard prerequisite for canonical instance-ID generation an
 
 ## 7. Acceptance criteria
 
-- [ ] C001 distinguishes Arcadis-brand appointment from GPA expenditure to ARCADIS (UK) LIMITED.
-- [ ] C001 does not claim legal-entity mapping to the framework or current operational status without evidence.
-- [ ] C002 names SCCL (10881715), operating as NHS Supply Chain, as the reference-enterprise legal entity.
-- [ ] C002 adds official SCCL and Companies House evidence with explicit claim limitations.
-- [ ] C002 retains TCS contracting/delivering legal-entity ambiguity and E2 grade.
-- [ ] Batch manifest, index and source register are consistent with both dossier corrections.
-- [ ] C003 remains unchanged.
-- [ ] All owner dispositions remain pending; no candidate-corpus acceptance is made.
-- [ ] CATALOG.yaml remains empty; no canonical IDs or records are created.
-- [ ] Catalogue and allocation workflows pass against the PR head and merge commit.
+- [x] C001 distinguishes Arcadis-brand appointment from GPA expenditure to ARCADIS (UK) LIMITED.
+- [x] C001 does not claim legal-entity mapping to the framework or current operational status without evidence.
+- [x] C002 names SCCL (10881715), operating as NHS Supply Chain, as the reference-enterprise legal entity.
+- [x] C002 adds official SCCL and Companies House evidence with explicit claim limitations.
+- [x] C002 retains TCS contracting/delivering legal-entity ambiguity and E2 grade.
+- [x] Batch manifest, index and source register are consistent with both dossier corrections.
+- [x] C003 remains unchanged.
+- [x] All owner dispositions remain pending; no candidate-corpus acceptance is made.
+- [x] CATALOG.yaml remains empty; no canonical IDs or records are created.
+- [x] Catalogue and allocation workflows pass against the PR head and merge commit.
 
 ## 8. Implementation record
 
-Pending PR implementation, merge and exact-commit post-merge validation.
+Implemented via [PR #24](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/pull/24), merged to `main` at `5ada2b23143fd032a814e0f3e8a4cf2d6bc15d44` on 2026-12-30. Post-merge `validate-catalogue` run #52712495326 and `validate-allocation` run #52712496552 passed against the exact merge commit. C003 was unchanged by this CR. Owner dispositions were outside CR-EA-CAT-21 scope and are recorded separately under CR-EA-CAT-22.

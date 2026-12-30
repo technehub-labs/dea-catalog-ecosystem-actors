@@ -72,14 +72,12 @@
 
 ## Owner review
 
-- Owner review status: pending
-- Reviewer: accountable catalogue owner
-- Review date: pending
-- Disposition: Not yet decided
-- Rationale: pending review against CR-EA-CAT-03 and CR-EA-CAT-12.
-- Conditions / follow-up: consider requesting contract-level legal-entity corroboration before any canonical-admission process.
+- Owner review status: completed
+- Reviewer: Emmanuel A. Otchere (accountable catalogue owner)
+- Review date: 2026-12-30
+- Disposition: accept-for-candidate-corpus
+- Rationale: Accepted strictly as a qualified research candidate for the evidenced GPA supplier-expenditure relationship to ARCADIS (UK) LIMITED (company 01093549). The Cabinet Office expenditure dataset identifies that legal entity as a GPA payee in April 2024, and Companies House confirms its legal identity. The separate GPA announcement establishes an Arcadis-brand framework appointment only; it does not establish that ARCADIS (UK) LIMITED was the framework contracting entity, that the expenditure maps to that framework, or that the relationship remains operationally current.
+- Conditions / follow-up: Retain the legal-entity/framework separation and April 2024 temporal boundary in all reuse. Do not represent the UK company as the framework counterparty or infer current service delivery. Any canonical-admission review must independently satisfy CR-EA-CAT-15 and CR-EA-CAT-16; this disposition is not canonical approval.
 - Evidence reviewed: C001-S01; C001-S02; C001-S03
-- Decision reference: pending
+- Decision reference: https://github.com/technehub-labs/dea-catalog-ecosystem-actors/pull/25
 - Supersedes decision reference: none
-
-This dossier is a research artifact only. It does not create a canonical EcosystemActor, allocate an ID, confirm Party identity or authorize cross-catalogue relationships.
