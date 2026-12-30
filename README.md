@@ -71,7 +71,8 @@ A real-world party may have multiple semantic capacities, but the catalogue reco
 | [Scenario Test Matrix](docs/SCENARIO-TEST-MATRIX.md) | Positive, conditional and negative scenario tests with expected interpretations |
 | [Foundations](docs/FOUNDATIONS.md) | Scope, admission logic, identity boundaries and catalogue governance |
 | [Record Standard](docs/RECORD-STANDARD.md) | Normative instance envelope and record-level controls |
-| [Research Scope Authorization Template](contributions/RESEARCH-SCOPE-AUTHORIZATION-TEMPLATE.md) | Public-safe authorization metadata for a real-world research scope |\n| [Research Batch Manifest Template](contributions/RESEARCH-BATCH-MANIFEST-TEMPLATE.md) | Batch-level authorization, scope binding and research traceability |
+| [Research Scope Authorization Template](contributions/RESEARCH-SCOPE-AUTHORIZATION-TEMPLATE.md) | Public-safe authorization metadata for a real-world research scope |
+| [Research Batch Manifest Template](contributions/RESEARCH-BATCH-MANIFEST-TEMPLATE.md) | Batch-level authorization, scope binding and research traceability |
 | [Candidate Dossier Template](contributions/CANDIDATE-DOSSIER-TEMPLATE.md) | CR-EA-CAT-03 dossier structure, subject to CR-EA-CAT-10 authorization gate |
 | [EA-RESEARCH-001](contributions/candidates/EA-RESEARCH-001/README.md) | Superseded zero-candidate intake controls; closed to further intake |
 
