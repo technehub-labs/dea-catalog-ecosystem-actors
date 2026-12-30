@@ -18,4 +18,6 @@ Catalogue changes are governed through numbered change requests and reviewed pul
 - [CR-EA-CAT-14 — Post-merge governance reconciliation for CR-EA-CAT-13](CR-EA-CAT-14-post-merge-governance-reconciliation-for-CR-EA-CAT-13.md) — implemented via PR #14; records the PR #13 merge and successful post-merge validation evidence.
 - [CR-EA-CAT-15 — Canonical EcosystemActor admission policy and governance](CR-EA-CAT-15-canonical-admission-policy-and-governance.md) — proposed for owner review and ratification; policy only, with ID allocation and implementation deferred.
 
+- [CR-EA-CAT-16 — Public-source multi-enterprise EcosystemActor research](CR-EA-CAT-16-public-source-multi-enterprise-research.md) — proposed; adds an independent public-source research route and aligns it with CR-EA-CAT-15 canonical admission evidence requirements.
+
 CR-EA-CAT-03 candidate dossiers, when prepared, remain in contributions/candidates/ and must reference an effective approved scope under CR-EA-CAT-10. They are not entity records and do not change CATALOG.yaml. Canonical admission, ID allocation, Party grounding, Actor/Stakeholder/Platform associations and migration require separate governance and approval gates.

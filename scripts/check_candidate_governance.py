@@ -21,18 +21,12 @@ DISPOSITIONS = {
 
 
 def field(document: str, label: str) -> str:
-    match = re.search(
-        rf"^- {re.escape(label)}:\s*(.*?)\s*$",
-        document,
-        re.MULTILINE | re.IGNORECASE,
-    )
+    match = re.search(rf"^- {re.escape(label)}:\s*(.*?)\s*$", document, re.MULTILINE | re.IGNORECASE)
     return match.group(1).strip() if match else ""
 
 
 def missing(value: str) -> bool:
-    return not value or value.startswith("[") or value.lower() in {
-        "unknown", "not recorded", "not yet decided", "none", "n/a"
-    }
+    return not value or value.startswith("[") or value.lower() in {"unknown", "not recorded", "not yet decided", "none", "n/a"}
 
 
 def evidence_keys(document: str) -> set[str]:
@@ -50,6 +44,11 @@ def validate_dossier_text(document: str, label: str = "candidate dossier") -> li
     if re.search(r"dea:ecosystem-actor-[A-Za-z0-9-]+", document):
         errors.append(f"{label}: candidate dossier must not contain a canonical EcosystemActor ID")
 
+    public_mode = field(document, "Research governance mode").lower() == "public-source-independent"
+    evidence_grade = field(document, "Evidence grade").upper()
+    if public_mode and evidence_grade not in {"E0", "E1", "E2", "E3"}:
+        errors.append(f"{label}: public-source dossier requires Evidence grade E0, E1, E2 or E3")
+
     if review_status == "pending":
         if disposition in DISPOSITIONS:
             errors.append(f"{label}: pending review cannot carry a completed disposition")
@@ -57,6 +56,11 @@ def validate_dossier_text(document: str, label: str = "candidate dossier") -> li
 
     if disposition not in DISPOSITIONS:
         errors.append(f"{label}: completed review requires one of the five CR-EA-CAT-03 dispositions")
+
+    if public_mode and disposition == "accept-for-candidate-corpus" and evidence_grade not in {"E2", "E3"}:
+        errors.append(f"{label}: public-source candidate-corpus acceptance requires E2 or E3 evidence")
+    if public_mode and evidence_grade in {"E0", "E1"} and disposition not in {"return-for-evidence", "defer", "reject-out-of-scope", "duplicate-review"}:
+        errors.append(f"{label}: E0/E1 public-source evidence cannot be accepted into the candidate corpus")
 
     required = {
         "Reviewer": field(document, "Reviewer"),

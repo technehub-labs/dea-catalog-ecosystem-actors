@@ -26,7 +26,7 @@ The metamodel schema is normative. The catalogue may add evidence, provenance an
 
 The following are distinct states and decisions:
 
-1. **Intake candidate:** a dossier exists under an approved, effective research scope. This does not assert correctness.
+1. **Intake candidate:** a dossier exists under an effective research authorization route. This does not assert correctness.
 2. **Corroborated candidate:** attributable evidence supports subject distinctness, active value exchange, actor-kind classification and asserted exchange direction.
 3. **Reviewed candidate:** the designated reviewer has assessed evidence sufficiency, temporal validity, scope fit, duplicate/conflict findings and relationship assertions.
 4. **Canonical admission decision:** the authorized catalogue owner or explicitly delegated approver approves or rejects admission with an immutable decision reference.
@@ -46,7 +46,7 @@ A proposed admission dossier must demonstrate all of the following:
 - **Source quality:** primary evidence is preferred; secondary sources corroborate but do not replace missing authoritative evidence for material claims.
 - **Provenance:** every material assertion maps to a stable evidence key, source locator, source date/effective period, retrieval or custody metadata and an explanation of evidential relevance.
 - **Conflict disclosure:** contradictions, gaps, uncertainty, duplicate candidates and unresolved identity conflicts are explicitly recorded; unresolved material conflicts block admission.
-- **Scope authorization:** evidence was collected under an approved and effective CR-EA-CAT-10 scope covering the enterprise subject, activity, period and source classes.
+- **Research authorization:** evidence was collected under either (a) an approved and effective CR-EA-CAT-10 enterprise scope covering the enterprise subject, activity, period and source classes; or (b) the active CR-EA-CAT-16 public-source-independent programme, where all evidence relied upon is public, the research date is within the programme's effective period, and the activity/source class is permitted. The public-source route does not imply authorization or endorsement by the reference enterprise. Restricted, confidential or non-public evidence cannot be qualified under the public-source programme.
 
 A minimum of one source is not automatically sufficient. Sufficiency is claim-specific and must support the complete admission case.
 

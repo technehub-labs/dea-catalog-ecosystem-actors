@@ -1,81 +1,38 @@
-# Research Scope Authorization
+# Research Authorization and Evidence Handling
 
-## 1. Purpose
+## 1. Two research routes
 
-This guide defines the mandatory authorization gate for real-world EcosystemActor candidate research introduced by CR-EA-CAT-10. It operates before the candidate-intake and owner-review process in CR-EA-CAT-03.
+This catalogue distinguishes independent public-source research from enterprise-authorized research.
 
-No real-world research batch, candidate inventory, candidate dossier or candidate evidence collection may begin until an actual enterprise scope has been separately approved by the accountable enterprise authority or explicitly delegated authority.
+- Public-source-independent research: use EA-PUBLIC-RESEARCH-001 under CR-EA-CAT-16. It covers only lawfully accessible public sources and does not imply authorization or endorsement by any enterprise named in those sources.
+- Enterprise-authorized research: use the scope record defined below and CR-EA-CAT-10 when research requires restricted, internal, confidential or otherwise non-public enterprise evidence, or is performed within an enterprise-authorized perimeter.
 
-OTCHERE Inc is fictional and may be used only in illustrations. It is never an actual enterprise subject or evidence source.
+Do not require an unrelated enterprise's authorization merely to review its openly published announcement, public case study, procurement notice or regulatory filing. Do not use the public-source route to access non-public records or bypass source restrictions.
 
-## 2. What constitutes an approved scope
+## 2. Enterprise-authorized scope
 
-A research scope is an attributable authorization decision with a defined boundary, not merely a document, a statement of interest or permission to access the repository.
+No research using enterprise-controlled or non-public material may begin until a separately identified actual enterprise scope is approved by the accountable enterprise authority or explicitly delegated authority.
 
-The record must identify:
-- the actual enterprise and an attributable identity reference;
-- the authority accountable for authorizing the research;
-- the approval decision and resolvable evidence reference;
-- included and excluded entities, affiliates and business units;
-- purpose, intended use and permitted research activities;
-- actor kinds, exchange classes and temporal/geographic boundaries;
-- permitted source classes and evidence custodians;
-- privacy, contractual, confidentiality and publication restrictions;
-- effective period, review/expiry trigger and change history.
+The record must identify actual enterprise and attributable identity reference; accountable authority, approval decision and resolvable evidence; included/excluded legal entities and business units; purpose and relationship scope; temporal/geographic boundaries; permitted activities, source classes and evidence custodians; privacy, contractual, confidentiality and publication restrictions; effective period and review trigger.
 
-Use the Research Scope Authorization Template. Store records under contributions/research-scopes/<scope-id>/. Only public-safe authorization metadata belongs in this repository.
+Use the Research Scope Authorization Template under contributions/research-scopes/<scope-id>/. Only public-safe authorization metadata belongs in this repository.
 
-## 3. Authority and approval evidence
+## 3. Authority and validity
 
-Approval must be made by the accountable authority for the actual enterprise or an explicitly delegated authority whose delegation is itself attributable and in scope. The record must cite an auditable decision, such as an approved enterprise change/decision record or other immutable controlled reference.
+Approval for the enterprise-authorized route must be attributable to the actual enterprise authority or explicitly delegated authority. Repository access, catalogue ownership, researcher preference, fictional examples or public web presence are not enterprise authorization.
 
-The following do not constitute approval:
-- repository write or merge permission;
-- the catalogue owner's role absent enterprise authorization;
-- researcher self-approval;
-- a fictional example or prior illustrative scenario;
-- a candidate dossier, candidate disposition or public web presence;
-- a scope template with fields filled but no approval decision.
+If authority cannot be verified, the non-public research route remains closed. This does not prevent independent research using public sources, provided all public-source restrictions are met.
 
-If the enterprise authority or delegation cannot be verified, status must not be set to approved.
+Enterprise scopes use draft, proposed, approved, suspended, expired and withdrawn statuses. Only approved status permits work within explicit effective dates and approved boundaries. Public-source programme status is governed separately by its programme record; it must be active and within its effective period. Suspension/closure blocks new public-source work.
 
-## 4. Status and validity
+## 4. Evidence handling
 
-Use only these scope statuses:
+- Public: may be cited subject to source terms, applicable law and attribution/quotation limits.
+- Restricted: not copied into the public repository. Use only under a separately approved enterprise scope, with an owner-approved non-sensitive locator and named custodian where permitted.
+- Confidential: excluded from the public-source programme and public repository. Any separate enterprise-controlled process requires independent authorization.
 
-| Status | Meaning | Research permitted? |
-|---|---|---|
-| draft | Being prepared; no approval decision | No |
-| proposed | Submitted for authority review | No |
-| approved | Attributable approval is evidenced and effective | Yes, within the approved boundary |
-| suspended | Temporarily stopped by authority or control failure | No |
-| expired | Effective period ended or review trigger lapsed | No |
-| withdrawn | Approval revoked | No |
+Never publish credentials, secrets or unnecessary personal data. If lawful basis, source permission, minimization or publication safety is uncertain, stop and exclude the source.
 
-Approved scopes must carry explicit ISO start and end dates; open-ended or ambiguous intervals do not authorize research. Record `Status effective date` whenever the current status changes to suspended, expired or withdrawn. The validator blocks research dated on or after that transition and rejects missing or future transition dates. Historical work remains assessable only when its recorded research date falls inside the approved effective period and strictly before the later status transition. A currently approved status does not override an expired effective period. Recheck status before each batch and when a material scope change or suspension notice occurs. Material changes to enterprise perimeter, purpose, permitted source classes, handling constraints or temporal/geographic boundary require renewed approval before affected work resumes.
+## 5. Separation of authority
 
-## 5. Intake hard stop
-
-Before any batch or dossier is created, confirm that:
-1. the approved scope record exists and is versioned;
-2. its approval evidence is attributable and resolvable;
-3. the actual enterprise subject and perimeter are unambiguous;
-4. status is approved and effective;
-5. the proposed research activity exactly matches one of the semicolon-separated permitted activity labels, and its source class is permitted;
-6. privacy, contractual and publication restrictions can be met.
-
-Every batch manifest and dossier must reference scope ID, version and immutable approval evidence. An invalid or out-of-scope authorization is a hard stop, not a candidate disposition.
-
-## 6. Evidence handling
-
-Classify each item as public, restricted or confidential before use.
-
-- Public evidence may be cited subject to source terms and approved scope.
-- Restricted evidence may be referenced only through an owner-approved non-sensitive locator and named custodian/access owner, where the scope explicitly permits it. Never copy restricted content into the public repository.
-- Confidential evidence is excluded from this public-repository workflow. Do not upload, quote, summarize or expose identifying metadata from confidential sources here.
-
-Never publish credentials, secrets or personal data. Do not collect personal data merely because it is available. If lawful basis, minimization, source permission or publication safety is uncertain, stop and obtain the required enterprise/privacy review.
-
-## 7. Separation of authority
-
-Scope approval authorizes only the research activity expressly described. It does not establish that any candidate qualifies, authorize candidate acceptance, create canonical records, allocate IDs, confirm Party identity, approve cross-catalogue associations or permit migration and production writes. These remain separately governed decisions.
+Public programme authorization permits only the described public-source research method. Enterprise scope approval permits only the specific non-public research activities described by that enterprise. Neither authorizes candidate acceptance, canonical admission, ID allocation, Party identity resolution, cross-catalogue relationships, migration or production writes.

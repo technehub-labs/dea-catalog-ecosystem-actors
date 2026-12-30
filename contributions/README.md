@@ -2,28 +2,32 @@
 
 This directory contains governed research contributions and candidate dossiers. These are not canonical catalogue records.
 
-## Mandatory authorization before candidate intake
+## Research authorization routes
 
-No real-world candidate research, batch creation, candidate inventory population, dossier creation or candidate evidence collection may begin until an actual enterprise scope has been separately approved under CR-EA-CAT-10 and the Research Scope Authorization Guide.
+Two routes are supported and must not be conflated:
 
-Use the [Research Scope Authorization Template](RESEARCH-SCOPE-AUTHORIZATION-TEMPLATE.md) to prepare a public-safe authorization record under research-scopes/<scope-id>/. The template itself is not approval. A scope must be marked approved only when the accountable enterprise authority or explicitly delegated authority has made an attributable decision and the required evidence, perimeter, validity, permitted activities and handling constraints are recorded.
+1. Independent public-source research: use EA-PUBLIC-RESEARCH-001 under CR-EA-CAT-16. It permits research using lawfully accessible public sources across multiple real reference enterprises. It does not imply authorization, endorsement or participation by any enterprise named in the evidence.
+2. Enterprise-authorized research: use a scope under research-scopes/<scope-id>/ under CR-EA-CAT-10 when internal, restricted, confidential or other non-public enterprise evidence is required. The actual enterprise authority or explicitly delegated authority must approve that scope.
 
-A candidate dossier must reference the approved scope ID, version and immutable approval evidence. If authorization is absent, not effective, suspended, expired, withdrawn or outside the proposed activity, stop. Do not create a batch or dossier.
+For public-source research, every dossier identifies the actual reference enterprise, external party candidate and specific relationship. A provider's product/service listing, expertise, assets or reputation is a discovery lead only; it does not prove exchange. Do not require separate permission merely to review genuinely public statements, but do not imply enterprise authorization or endorsement.
 
 ## Candidate dossier
 
-After scope approval, candidate research remains governed by CR-EA-CAT-03 and must use the [Candidate Dossier Template](CANDIDATE-DOSSIER-TEMPLATE.md) and the [Research Batch Manifest Template](RESEARCH-BATCH-MANIFEST-TEMPLATE.md). Each dossier belongs under candidates/<batch-id>/<candidate-key>/; batch-local keys are not canonical IDs.
+Use the Candidate Dossier Template and Research Batch Manifest Template. Each dossier belongs under candidates/<batch-id>/<candidate-key>/; batch-local keys are not canonical IDs.
 
-## Historical intake record
+- Public-source dossiers bind to programme ID, path and version and state one reference-enterprise/external-party relationship.
+- Enterprise-authorized dossiers bind to an approved enterprise scope ID, version and immutable approval evidence.
+- Recheck programme/scope status and effective period before work.
+- Public-source candidate acceptance requires E2 or E3 relationship evidence plus semantic review. E0 is not eligible; E1 remains provisional and must be returned or deferred.
 
-EA-RESEARCH-001 is closed governance history. Its earlier framing incorrectly treated OTCHERE Inc as a real research subject and has been superseded by CR-EA-CAT-06. It is not an approved scope, candidate batch or precedent for future intake.
+If a source is not genuinely public or its use is restricted, do not use it under the public-source programme. Apply the CR-EA-CAT-10 route only where its authorization and handling conditions are satisfied.
 
-OTCHERE Inc is fictional and may be used only in explicitly hypothetical illustrations. It must never be named as the actual enterprise subject or evidence basis for real-world candidate research.
+## Historical intake and fictional boundary
 
-## Evidence handling
+EA-RESEARCH-001 is closed governance history and is not an approved scope, candidate batch or precedent. OTCHERE Inc is fictional and may be used only in hypothetical illustrations. It must never be named as a real reference enterprise, candidate, counterparty or evidence subject.
 
-Follow Evidence, Provenance and Owner Review. Public evidence may be cited subject to scope and source terms. Restricted evidence may be referenced only through an approved non-sensitive locator and named custodian where the authorization permits it. Confidential evidence, credentials, secrets and personal data must not be placed in public dossiers. When safe and lawful handling cannot be established, do not collect or use the material in this workflow.
+## Evidence handling and non-effects
 
-## Non-effects
+Follow Evidence, Provenance and Owner Review, Public-Source Research and Research Authorization. Do not publish credentials, secrets, confidential content or unnecessary personal data. Preserve provenance, limitations, contradictions and temporal validity.
 
-Files in this directory do not change CATALOG.yaml, canonical entity counts, allocation state or Party identity. Scope approval authorizes only the bounded research activities recorded in the scope. Candidate acceptance is a research disposition only and does not confer canonical admission authority.
+Dossiers do not change CATALOG.yaml, canonical entity counts, allocation state or Party identity. Candidate-corpus acceptance is a research disposition only; canonical admission requires a separate CR and approval.
