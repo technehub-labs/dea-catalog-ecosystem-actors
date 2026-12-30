@@ -1,25 +1,23 @@
-# EA-RESEARCH-001 — Initial OTCHERE Inc Candidate Research Batch
+# EA-RESEARCH-001 — Initial Candidate Intake Controls
 
-**Status:** Open — evidence acquisition required  
-**Reference enterprise:** OTCHERE Inc  
-**Research date:** 2026-12-30  
-**Governing contract:** CR-EA-CAT-03  
-**Research and semantic guidance:** CR-EA-CAT-04  
-**Batch-control change request:** CR-EA-CAT-05
+**Status:** Closed to further intake; retained as governance history  
+**Created:** 2026-12-30  
+**Governing controls:** CR-EA-CAT-03 and CR-EA-CAT-05  
+**Scope correction:** CR-EA-CAT-06
 
-## Research question
+This directory was created by PR #5 to establish candidate-intake registers and preserve a zero-candidate state. Its original description incorrectly framed OTCHERE Inc as a real reference enterprise. The owner clarified that OTCHERE Inc is figurative only.
 
-Identify external parties for which attributable evidence establishes an active or historically bounded value-exchange relationship with OTCHERE Inc.
+OTCHERE Inc is not an actual enterprise, has no real-world counterparties or enterprise records, and must not be used as a subject for real-world candidate research. This batch is therefore closed to further intake and retained only as governance history. Its prior public-search framing is not a valid enterprise ecosystem assessment.
 
-## Outcome at opening
+## Recorded state
 
-**Candidate dossiers created:** 0
+- Candidate dossiers: **0**
+- Candidate inventory rows: **0**
+- Candidate corpus admissions: **0**
+- Canonical records: **0**
+- Owner dispositions: **0**
 
-No candidate dossier has been created. The initial exact-name public-source screening did not identify an authoritative source establishing a specific external party's exchange with OTCHERE Inc. Search-result name matches and generic public information are not admissible evidence of an enterprise relationship.
-
-This is a bounded initial screening result, not a claim that OTCHERE Inc has no external relationships or that the external ecosystem has been comprehensively searched.
-
-## Batch contents
+## Files retained
 
 - [Candidate inventory](candidate-inventory.csv)
 - [Source and search register](source-register.md)
@@ -27,15 +25,8 @@ This is a bounded initial screening result, not a claim that OTCHERE Inc has no 
 - [Overlap and ambiguity register](overlap-ambiguity-register.md)
 - [Evidence acquisition requirements](evidence-acquisition-requirements.md)
 
-## Controls
+These registers are corrected by CR-EA-CAT-06 to distinguish the existence of intake controls from unsupported claims about a real enterprise.
 
-- Dossier-local keys are allocated only when a specific evidence-backed candidate hypothesis exists.
-- No speculative candidate names are recorded.
-- No canonical IDs or entity YAML are created.
-- No Party identity, Actor, Stakeholder, EcosystemPlatform or Value Stream relationships are asserted.
-- The canonical catalogue remains empty.
-- Owner dispositions are not manufactured where there is no candidate dossier to review.
+## Future research rule
 
-## Extension rule
-
-Extend this batch only when a resolvable attributable source supports a specific OTCHERE Inc exchange claim. Otherwise preserve the zero-candidate state and record the evidence gap.
+Any real-world candidate research must begin under a separately approved enterprise scope with an attributable, lawfully usable evidence basis. OTCHERE Inc and synthetic role labels may be used only in a separate illustrative examples asset. Illustrative examples are not candidate dossiers, corpus admissions or canonical entities.
