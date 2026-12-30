@@ -4,11 +4,13 @@ This standard applies to every candidate and canonical EcosystemActor instance. 
 
 ## 1. Record file and identifier
 
-Each record occupies one entity subtree under `entities/v1-alpha/<slug>/`. The canonical file naming convention and ID suffix algorithm will be finalized by the catalogue ID-system gate before admission.
+Each record occupies one entity subtree under `entities/v1-alpha/<slug>/`. The canonical file naming convention and instance-ID generation policy are **not yet approved**.
 
 The record envelope requires `id`, `type: EcosystemActor`, `name`, `version`, `lifecycle_status` and `actor_kind`, plus a substantive description of the external party and its active exchange context.
 
-IDs are assigned once by the admission tool after the namespace and hash contract are qualified. Do not hand-invent IDs or copy identifiers from another entity family.
+The pinned DEA Metamodel 1.0.0 schema currently constrains `id` to the lexical pattern `^[a-z][a-z0-9-]*:[a-z0-9-]+$`. This is a validation pattern, not an ID-generation algorithm. OpenDEAM v0.9.5 allocates the EcosystemActor metamodel entity to this catalogue; it does not allocate individual EcosystemActor records.
+
+Canonical ID assignment, namespace ownership, uniqueness scope, collision handling and rename/successor semantics remain blocked pending upstream reconciliation of the metamodel naming guide and schemas. No hash, slug, suffix, sequence, UUID or local namespace convention is authorized by implication. Do not hand-invent IDs or copy identifiers from another entity family. See CR-EA-CAT-16.
 
 ## 2. Evidence
 
