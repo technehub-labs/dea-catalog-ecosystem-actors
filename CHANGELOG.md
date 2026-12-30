@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased — CR-EA-CAT-23
+- Reconcile CR-EA-CAT-22 to PR #25 merge commit `b2cb6b8d1b98668e33a3e0eb26827eac69f7fd72` and successful exact-commit post-merge workflows.
+- Close CR-EA-CAT-22's implementation record and reconcile the batch manifest's owner-review and open evidence-follow-up states.
+- Complete CR-EA-CAT-16's read-only verification record while preserving the canonical instance-identity gate pending proposed upstream CR-MET-032.
+
 ## Unreleased — CR-EA-CAT-22
 - Record accountable owner dispositions for all three EA-PUBLIC-BATCH-001 dossiers, with bounded rationale and follow-up conditions.
 - Correct candidate-governance validation so dossier-specific evidence keys (for example, C001-S01) are checked against the evidence register.
