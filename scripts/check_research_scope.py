@@ -35,6 +35,32 @@ def parse_date(value: str):
         return None
 
 
+def effective_period(value: str):
+    dates = re.findall(r"\d{4}-\d{2}-\d{2}", value or "")
+    if len(dates) != 2:
+        return None, None
+    return parse_date(dates[0]), parse_date(dates[1])
+
+
+def status_transition_allows(status: str, transition_value: str, research_date):
+    if status == "approved":
+        return True
+    if status not in ALLOWED_STATUS or not research_date:
+        return False
+    transition = parse_date(transition_value)
+    return bool(transition and transition <= date.today() and research_date < transition)
+
+def date_within_period(research_date, period: str):
+    start, end = effective_period(period)
+    return bool(research_date and start and end and start <= end and start <= research_date <= end and research_date <= date.today())
+
+def activity_is_permitted(activity: str, permitted: str):
+    if placeholder(activity) or placeholder(permitted):
+        return False
+    allowed = {item.strip().lower() for item in permitted.split(";") if item.strip()}
+    return activity.strip().lower() in allowed
+
+
 def report(errors: list[str], path: Path, message: str) -> None:
     errors.append(f"{path.relative_to(ROOT)}: {message}")
 
@@ -50,9 +76,7 @@ def main() -> int:
         decision = field(text, "Decision").lower()
         enterprise = field(text, "Enterprise legal / operating name")
         period = field(text, "Effective from / until")
-        dates = re.findall(r"\d{4}-\d{2}-\d{2}", period)
-        start = parse_date(dates[0]) if dates else None
-        end = parse_date(dates[1]) if len(dates) > 1 else None
+        start, end = effective_period(period)
 
         if placeholder(scope_id):
             report(errors, path, "missing Scope ID")
@@ -61,6 +85,14 @@ def main() -> int:
             report(errors, path, "scope directory name must equal Scope ID")
         if status not in ALLOWED_STATUS:
             report(errors, path, f"invalid scope Status '{status}'")
+        if status == "approved" and decision != "approved":
+            report(errors, path, "current approved scope Status requires an approved Decision")
+        if status in {"suspended", "expired", "withdrawn"}:
+            transition = parse_date(field(text, "Status effective date"))
+            if not transition:
+                report(errors, path, "suspended, expired or withdrawn scope requires an ISO Status effective date")
+            elif transition > date.today():
+                report(errors, path, "scope Status effective date must not be in the future")
         if enterprise and "otchere inc" in enterprise.lower():
             report(errors, path, "OTCHERE Inc cannot be an actual enterprise subject")
 
@@ -77,10 +109,12 @@ def main() -> int:
             for label, value in required.items():
                 if placeholder(value):
                     report(errors, path, f"approved scope has missing/placeholder {label}")
-            if not start:
-                report(errors, path, "approved scope requires an ISO effective start date")
-            if status == "approved" and not end and "until" not in period.lower():
-                report(errors, path, "approved scope requires an explicit end date or bounded 'until' value")
+            if not start or not end:
+                report(errors, path, "approved scope requires explicit ISO effective start and end dates")
+            elif start > end:
+                report(errors, path, "approved scope effective start date must not be after its end date")
+            if status == "approved" and field(text, "Status effective date").lower() != "not applicable":
+                report(errors, path, "approved scope Status effective date must be recorded as 'Not applicable'")
 
         if scope_id in scopes:
             report(errors, path, f"duplicate Scope ID '{scope_id}'")
@@ -127,18 +161,39 @@ def main() -> int:
             report(errors, path, "referenced scope ID does not match scope record")
         if field(scope_text, "Decision").lower() != "approved":
             report(errors, path, "referenced scope has no approved decision")
+        scope_status = field(scope_text, "Status").lower()
+        transition_value = field(scope_text, "Status effective date")
+        if not status_transition_allows(scope_status, transition_value, research_date):
+            if scope_status not in ALLOWED_STATUS:
+                report(errors, path, f"referenced scope has invalid current Status '{scope_status}'")
+            elif scope_status == "approved":
+                pass
+            elif not parse_date(transition_value):
+                report(errors, path, "non-approved scope status requires an ISO Status effective date")
+            else:
+                report(errors, path, f"research date is on/after scope status transition to '{scope_status}'")
         if field(scope_text, "Version") not in version:
             report(errors, path, "authorization version/commit does not identify the referenced scope version")
         if field(scope_text, "Enterprise legal / operating name").lower() != enterprise.lower():
             report(errors, path, "enterprise subject does not match approved scope")
         period = field(scope_text, "Effective from / until")
-        dates = re.findall(r"\d{4}-\d{2}-\d{2}", period)
-        start = parse_date(dates[0]) if dates else None
-        end = parse_date(dates[1]) if len(dates) > 1 else None
-        if research_date and start and research_date < start:
-            report(errors, path, "research date precedes scope effective date")
-        if research_date and end and research_date > end:
-            report(errors, path, "research date falls after scope expiry")
+        start, end = effective_period(period)
+        if not start or not end:
+            report(errors, path, "referenced approved scope must have explicit effective start and end dates")
+        elif not date_within_period(research_date, period):
+            if research_date and research_date < start:
+                report(errors, path, "research date precedes scope effective date")
+            elif research_date and research_date > end:
+                report(errors, path, "research date falls after scope expiry")
+            elif research_date and research_date > date.today():
+                report(errors, path, "research date must not be in the future")
+            else:
+                report(errors, path, "research date is invalid or outside the approved effective period")
+        if status_label == "Scope status at research start":
+            activity = field(document, "Research activity within approved scope")
+            permitted = field(scope_text, "Permitted research activities")
+            if not activity_is_permitted(activity, permitted):
+                report(errors, path, "research activity must be explicitly covered by the approved scope's permitted research activities")
         return scope_id, scope_path, version, enterprise, research_date
 
     manifests = {}

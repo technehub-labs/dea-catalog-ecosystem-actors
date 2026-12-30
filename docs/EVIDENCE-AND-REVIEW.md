@@ -107,7 +107,11 @@ Use only the CR-EA-CAT-03 dispositions:
 
 Each disposition needs a rationale, reviewer/owner attribution, date and any conditions or follow-up actions. Acceptance for the candidate corpus does not allocate a canonical ID and must not be represented as catalogue admission. A disposition cannot cure absent or invalid scope authorization.
 
-## 10. Batch controls and reproducibility
+## 10. Candidate dossier review lifecycle
+
+Each dossier declares `Owner review status` as `pending` or `completed`. Pending dossiers have no disposition. A completed review must use exactly one CR-EA-CAT-03 disposition and record reviewer, ISO review date, rationale, evidence keys reviewed and an immutable decision reference. The validator confirms that every reviewed evidence key exists in the dossier evidence register. Superseded decisions remain recoverable in Git history and are explicitly referenced; do not erase or silently replace review history. A completed disposition is a research-governance decision only and never a canonical admission decision.
+
+## 11. Batch controls and reproducibility
 
 Each authorized research batch must include:
 - approved scope ID, version, immutable approval reference and validity check;
@@ -122,6 +126,6 @@ Each authorized research batch must include:
 
 A bounded search is not evidence of completeness. State the sectors, source classes, time window, search terms or other practical limits used. Preserve excluded candidates and reasons sufficiently to avoid repeating the same unsupported assumptions, subject to the same evidence-handling restrictions.
 
-## 11. Separation of governance stages
+## 12. Separation of governance stages
 
 Candidate research and owner review do not authorize canonical EcosystemActor record creation or ID allocation; Party identity resolution or persistence; Actor, Stakeholder or EcosystemPlatform associations; Value Stream performer or stage-actor mappings; schema changes, migration, cutover or production write paths. Those activities require their own explicit change requests, authority and conformance gates.

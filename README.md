@@ -67,6 +67,7 @@ A real-world party may have multiple semantic capacities, but the catalogue reco
 | [Exchange Semantics](docs/EXCHANGE-SEMANTICS.md) | Inbound/outbound convention, exchange patterns and temporal qualification |
 | [Evidence and Review](docs/EVIDENCE-AND-REVIEW.md) | Evidence hierarchy, claim mapping, provenance, corroboration and owner dispositions |
 | [Research Scope Authorization](docs/RESEARCH-SCOPE-AUTHORIZATION.md) | Approval gate, scope records, evidence handling and intake controls for real-world research |
+| Candidate lifecycle and owner disposition | CR-EA-CAT-03 review dispositions, lifecycle states and auditable evidence review enforced by CI |
 | [Illustrative Examples](docs/ILLUSTRATIVE-EXAMPLES.md) | Fictional worked examples and non-qualifying cases across the six actor kinds |
 | [Scenario Test Matrix](docs/SCENARIO-TEST-MATRIX.md) | Positive, conditional and negative scenario tests with expected interpretations |
 | [Foundations](docs/FOUNDATIONS.md) | Scope, admission logic, identity boundaries and catalogue governance |

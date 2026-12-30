@@ -1,6 +1,6 @@
 # CR-EA-CAT-11 — Post-Merge Governance Reconciliation for CR-EA-CAT-10
 
-**Status:** Proposed for review  
+**Status:** Implemented  
 **Date:** 2026-12-30  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Depends on:** CR-EA-CAT-10
@@ -38,12 +38,12 @@ Any actual research still requires a separately approved, effective, attributabl
 
 ## 5. Acceptance criteria
 
-- [ ] CR-EA-CAT-10 status and acceptance checklist are reconciled to the merged implementation.
-- [ ] Exact PR, merge commit and post-merge workflow evidence are recorded.
-- [ ] Change-request register identifies CR-EA-CAT-10 as implemented and CR-EA-CAT-11 as proposed.
-- [ ] Catalogue remains empty and no research scope is represented as approved.
-- [ ] Allocation and catalogue conformance workflows pass on the reconciliation PR and after merge.
+- [x] CR-EA-CAT-10 status and acceptance checklist are reconciled to the merged implementation.
+- [x] Exact PR, merge commit and post-merge workflow evidence are recorded.
+- [x] Change-request register identifies CR-EA-CAT-10 as implemented and CR-EA-CAT-11 as proposed.
+- [x] Catalogue remains empty and no research scope is represented as approved.
+- [x] Allocation and catalogue conformance workflows pass on the reconciliation PR and after merge.
 
 ## 6. Implementation record
 
-Pending review and merge. This CR is strictly a post-merge governance reconciliation and confers no research or admission authority.
+Implemented via PR #11 and merged to `main` in commit `bd2a4e403df953f5661ab7efa7e9c16ea45f25b6` on 2026-12-30. Post-merge `validate-catalogue` and `validate-allocation` both completed successfully (push run #26). `CATALOG.yaml` remains empty: zero entities, candidates, canonical records and retired records. No actual enterprise scope is approved and no real-world research is authorized. This CR reconciles CR-EA-CAT-10 only and confers no research or admission authority.

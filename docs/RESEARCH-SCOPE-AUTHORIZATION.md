@@ -52,7 +52,7 @@ Use only these scope statuses:
 | expired | Effective period ended or review trigger lapsed | No |
 | withdrawn | Approval revoked | No |
 
-The effective period must include the date of every research activity. Recheck status before each batch and when a material scope change or suspension notice occurs. Material changes to enterprise perimeter, purpose, permitted source classes, handling constraints or temporal/geographic boundary require renewed approval before affected work resumes.
+Approved scopes must carry explicit ISO start and end dates; open-ended or ambiguous intervals do not authorize research. Record `Status effective date` whenever the current status changes to suspended, expired or withdrawn. The validator blocks research dated on or after that transition and rejects missing or future transition dates. Historical work remains assessable only when its recorded research date falls inside the approved effective period and strictly before the later status transition. A currently approved status does not override an expired effective period. Recheck status before each batch and when a material scope change or suspension notice occurs. Material changes to enterprise perimeter, purpose, permitted source classes, handling constraints or temporal/geographic boundary require renewed approval before affected work resumes.
 
 ## 5. Intake hard stop
 
@@ -61,7 +61,7 @@ Before any batch or dossier is created, confirm that:
 2. its approval evidence is attributable and resolvable;
 3. the actual enterprise subject and perimeter are unambiguous;
 4. status is approved and effective;
-5. the proposed research activity and source class are expressly permitted;
+5. the proposed research activity exactly matches one of the semicolon-separated permitted activity labels, and its source class is permitted;
 6. privacy, contractual and publication restrictions can be met.
 
 Every batch manifest and dossier must reference scope ID, version and immutable approval evidence. An invalid or out-of-scope authorization is a hard stop, not a candidate disposition.

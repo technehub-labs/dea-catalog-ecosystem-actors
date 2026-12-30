@@ -8,12 +8,13 @@ This template is not an authorization. A record is not approved until the requir
 - Scope title: [descriptive title]
 - Version: [version]
 - Status: [draft | proposed | approved | suspended | expired | withdrawn]
+- Status effective date: [Not applicable while approved; otherwise YYYY-MM-DD when the non-approved status took effect]
 - Created date: [YYYY-MM-DD]
 - Requested by: [attributable person and role]
 - Accountable enterprise authority: [named authority and role]
 - Approval evidence: [link to attributable owner decision / approved CR / controlled decision record]
 - Approval date: [YYYY-MM-DD or Not approved]
-- Effective from / until: [dates or explicitly bounded interval]
+- Effective from / until: [explicit YYYY-MM-DD start and YYYY-MM-DD end dates; no open-ended interval]
 
 ## 2. Actual enterprise subject
 
@@ -38,7 +39,7 @@ Prohibition: OTCHERE Inc is fictional and must never be named as the actual ente
 
 ## 4. Permitted research and evidence
 
-- Permitted research activities: [specific collection, review and corroboration activities]
+- Permitted research activities: [semicolon-separated exact activity labels, e.g. public source review; corroboration]
 - Permitted source classes: [public primary / official / approved restricted records / secondary corroboration]
 - Approved systems or evidence custodians: [named sources and accountable custodians]
 - Evidence classes permitted: [public and/or restricted; confidential is prohibited from this public-repository workflow]
