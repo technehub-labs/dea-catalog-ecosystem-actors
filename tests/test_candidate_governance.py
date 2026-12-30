@@ -81,6 +81,7 @@ class CandidateGovernanceTests(unittest.TestCase):
         self.assertTrue(status_transition_allows("suspended", "2026-12-20", date(2026, 12, 19)))
         self.assertFalse(status_transition_allows("suspended", "2026-12-20", date(2026, 12, 20)))
         self.assertFalse(status_transition_allows("suspended", "", date(2026, 12, 19)))
+        self.assertFalse(status_transition_allows("suspended", "2999-12-31", date(2026, 12, 19)))
 
     def test_non_approved_scope_cannot_authorize_new_activity(self):
         for status in ("draft", "proposed", "suspended", "expired", "withdrawn"):
