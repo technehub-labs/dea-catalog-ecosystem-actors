@@ -13,7 +13,7 @@ Identify external parties for which attributable evidence establishes an active 
 
 ## Outcome at opening
 
-<badge>Zero candidates</badge>
+**Candidate dossiers created:** 0
 
 No candidate dossier has been created. The initial exact-name public-source screening did not identify an authoritative source establishing a specific external party's exchange with OTCHERE Inc. Search-result name matches and generic public information are not admissible evidence of an enterprise relationship.
 
