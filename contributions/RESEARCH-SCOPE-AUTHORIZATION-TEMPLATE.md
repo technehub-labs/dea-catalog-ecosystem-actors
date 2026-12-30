@@ -39,7 +39,7 @@ Prohibition: OTCHERE Inc is fictional and must never be named as the actual ente
 
 ## 4. Permitted research and evidence
 
-- Permitted research activities: [specific collection, review and corroboration activities]
+- Permitted research activities: [semicolon-separated exact activity labels, e.g. public source review; corroboration]
 - Permitted source classes: [public primary / official / approved restricted records / secondary corroboration]
 - Approved systems or evidence custodians: [named sources and accountable custodians]
 - Evidence classes permitted: [public and/or restricted; confidential is prohibited from this public-repository workflow]
