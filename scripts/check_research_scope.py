@@ -36,7 +36,7 @@ def parse_date(value: str):
 
 
 def effective_period(value: str):
-    dates = re.findall(r"\\d{4}-\\d{2}-\\d{2}", value or "")
+    dates = re.findall(r"\d{4}-\d{2}-\d{2}", value or "")
     if len(dates) != 2:
         return None, None
     return parse_date(dates[0]), parse_date(dates[1])
