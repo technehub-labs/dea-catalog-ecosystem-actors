@@ -1,0 +1,19 @@
+# EA-PUBLIC-BATCH-001 — First Multi-Enterprise Public-Source Batch
+
+**Status:** Open; owner review pending  
+**Programme:** EA-PUBLIC-RESEARCH-001 v1.0.0  
+**Authorization:** CR-EA-CAT-17, merged at 13affebed5d36c4184334c51f966bc43f848fcae  
+**Research date:** 2026-12-30
+
+This batch contains two relationship-centred research dossiers involving two real reference enterprises. It is a bounded initial batch, not a census.
+
+## Dossiers
+
+- [EA-PUB-001-C001 — Arcadis (UK) Limited / Government Property Agency](EA-PUB-001-C001/README.md): E3 public evidence for a professional-services supplier relationship. Pending owner review.
+- [EA-PUB-001-C002 — Tata Consultancy Services / NHS Supply Chain](EA-PUB-001-C002/README.md): E2 public evidence for a five-year IT services relationship. The precise contracting/delivering legal entity remains unresolved; corpus acceptance is blocked pending evidence.
+
+## Governance state
+
+No owner disposition has been made. The dossiers are research artifacts only. No canonical records or IDs have been created. The canonical catalogue remains empty. CR-EA-CAT-16's upstream instance-identity gate remains in force.
+
+See [batch manifest](BATCH-MANIFEST.md), [source register](source-register.md) and [exclusion log](exclusion-log.md).

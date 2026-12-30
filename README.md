@@ -120,7 +120,7 @@ E0 discovery leads are not eligible for candidate-corpus acceptance; E1 single-s
 
 ## Current state
 
-The allocation receiver and conformance foundation are installed. The catalogue remains intentionally empty: zero canonical records, zero candidate dossiers and zero retired records at the current baseline. CR-EA-CAT-17 proposes the public-source research programme; it does not become effective until merged and validated. CR-EA-CAT-10 remains mandatory for non-public evidence. The existence of a template or proposal does not itself grant authorization. CR-EA-CAT-04 adds semantic knowledge assets; CR-EA-CAT-06 clarifies OTCHERE Inc as figurative only and closes the incorrectly framed EA-RESEARCH-001 intake batch. CR-EA-CAT-08 extends the fictional scenario set and classification test coverage; its examples do not populate the catalogue.
+The allocation receiver and conformance foundation are installed. CR-EA-CAT-17 is merged and its public-source-independent programme EA-PUBLIC-RESEARCH-001 is effective from 2026-12-30 through 2027-12-30, subject to its active status and source restrictions. CR-EA-CAT-10 remains mandatory for non-public evidence. The first public-source research batch is being prepared under CR-EA-CAT-18; research dossiers are not canonical catalogue records. The existence of a template or proposal does not itself grant authorization. CR-EA-CAT-04 adds semantic knowledge assets; CR-EA-CAT-06 clarifies OTCHERE Inc as figurative only and closes the incorrectly framed EA-RESEARCH-001 intake batch. CR-EA-CAT-08 extends the fictional scenario set and classification test coverage; its examples do not populate the catalogue.
 
 ## Change control
 

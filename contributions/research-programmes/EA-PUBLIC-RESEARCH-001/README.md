@@ -5,7 +5,7 @@
 - Status: active
 - Effective from / until: 2026-12-30 / 2027-12-30
 - Authorized by: Accountable EcosystemActor catalogue owner
-- Authorization reference: CR-EA-CAT-17, subject to merge and effective catalogue governance
+- Authorization reference: CR-EA-CAT-17, merged to main at 13affebed5d36c4184334c51f966bc43f848fcae on 2026-12-30
 - Research mode: public-source-independent
 - Permitted source classes: public primary; official public record; public counterparty statement; public reputable independent secondary source
 - Permitted research activities: public source discovery; public source review; public identity verification; relationship claim extraction; independent corroboration; temporal verification; semantic classification; candidate dossier preparation; candidate owner review

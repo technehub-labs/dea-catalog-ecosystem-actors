@@ -1,0 +1,42 @@
+# EA-PUBLIC-BATCH-001 — Research Batch Manifest
+
+## Research authorization
+
+- Research governance mode: public-source-independent
+- Research programme ID: EA-PUBLIC-RESEARCH-001
+- Research programme record path: contributions/research-programmes/EA-PUBLIC-RESEARCH-001/README.md
+- Programme version / commit: 1.0.0 / CR-EA-CAT-17 merge commit 13affebed5d36c4184334c51f966bc43f848fcae
+- Programme status at batch creation: active
+- Approved research scope ID: Not applicable — public-source-independent route
+- Authorization record path: change-requests/CR-EA-CAT-17-public-source-multi-enterprise-research.md
+- Authorization version / commit: CR-EA-CAT-17, merged 13affebed5d36c4184334c51f966bc43f848fcae
+- Researcher: Catalogue research workflow; accountable owner review pending
+- Research date: 2026-12-30
+- Research purpose: Identify and assess publicly evidenced external-party exchange relationships
+- Research activity: public source discovery; public source review; public identity verification; relationship claim extraction; independent corroboration; temporal verification; semantic classification; candidate dossier preparation
+- Research source classes: public primary; official public record; public counterparty statement; public reputable independent secondary source
+- Reference enterprise coverage: Government Property Agency; NHS Supply Chain
+
+## Candidate inventory
+
+| Candidate key | Candidate dossier path | External party candidate | Reference enterprise | Intake status | Notes |
+|---|---|---|---|---|---|
+| EA-PUB-001-C001 | EA-PUB-001-C001/README.md | Arcadis (UK) Limited | Government Property Agency | under-review | E3; exact UK legal entity appears in public spend records and Companies House; owner review pending |
+| EA-PUB-001-C002 | EA-PUB-001-C002/README.md | Tata Consultancy Services (TCS) — legal entity unresolved | NHS Supply Chain | under-review | E2 relationship; contracting/delivering legal entity not identified; not eligible for corpus acceptance yet |
+
+## Research boundary and reproducibility
+
+- Included relationship type: supplier / professional-services / IT service-provider relationships supported by public evidence.
+- Excluded: product-only references, generic partner directories, unsupported ecosystem claims, OTCHERE Inc, and any non-public evidence.
+- Search window: publicly available evidence reviewed through 2026-12-30; relationship event/publication dates recorded per dossier.
+- Methods: review of official enterprise announcements, official public expenditure records, supplier public statements and Companies House identity records; compare claims and provenance; do not treat repeated syndication as independent corroboration.
+- Evidence handling: public URLs only; no restricted artifacts retained.
+- Known limitations: the batch is intentionally small and bounded; it is not a census. Public sources may not identify the precise legal entity delivering a group-branded service.
+
+## Batch closure
+
+- Closure date: Open
+- Candidate dossiers created: 2
+- Exclusions recorded: 0 formal dossier exclusions; identity ambiguity recorded in C002
+- Owner review status: pending
+- Closure rationale: open for accountable owner review and further evidence acquisition.
