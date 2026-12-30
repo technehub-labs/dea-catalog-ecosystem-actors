@@ -1,6 +1,6 @@
 # CR-EA-CAT-12 — Candidate Dossier Lifecycle, Owner Disposition and Audit Controls
 
-**Status:** Proposed for review  
+**Status:** Implemented  
 **Date:** 2026-12-30  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Depends on:** CR-EA-CAT-03; CR-EA-CAT-10; CR-EA-CAT-11
@@ -51,18 +51,18 @@ Candidate-corpus acceptance remains a research disposition, not canonical admiss
 
 ## 6. Acceptance criteria
 
-- [ ] CR-EA-CAT-11 is reconciled to its merged implementation and successful post-merge run #26.
-- [ ] Candidate dossier template distinguishes pending and completed owner review and captures attributable decision evidence.
-- [ ] Candidate disposition validator enforces all five CR-EA-CAT-03 dispositions and required audit fields.
-- [ ] Evidence-reviewed keys must resolve to dossier evidence-register keys.
-- [ ] Research-scope validator rejects non-approved current scopes for new work and validates historical activity against effective transition dates.
-- [ ] Approved scope periods require explicit start and end dates; future research dates are rejected.
-- [ ] Permitted research activity is checked against the approved scope.
-- [ ] Automated synthetic tests cover positive, negative, historical and boundary cases.
-- [ ] Both validators and tests run in catalogue CI.
-- [ ] `CATALOG.yaml` remains empty; no actual scope, batch, candidate or canonical record is introduced.
-- [ ] Allocation and catalogue conformance workflows pass.
+- [x] CR-EA-CAT-11 is reconciled to its merged implementation and successful post-merge run #26.
+- [x] Candidate dossier template distinguishes pending and completed owner review and captures attributable decision evidence.
+- [x] Candidate disposition validator enforces all five CR-EA-CAT-03 dispositions and required audit fields.
+- [x] Evidence-reviewed keys must resolve to dossier evidence-register keys.
+- [x] Research-scope validator rejects non-approved current scopes for new work and validates historical activity against effective transition dates.
+- [x] Approved scope periods require explicit start and end dates; future research dates are rejected.
+- [x] Permitted research activity is checked against the approved scope.
+- [x] Automated synthetic tests cover positive, negative, historical and boundary cases.
+- [x] Both validators and tests run in catalogue CI.
+- [x] `CATALOG.yaml` remains empty; no actual scope, batch, candidate or canonical record is introduced.
+- [x] Allocation and catalogue conformance workflows pass.
 
 ## 7. Implementation record
 
-Pending review and merge. This CR establishes review-integrity controls only; it does not authorize candidate research or canonical admission.
+Implemented via PR #12 and merged to `main` in commit `9695ab4c78d89a19589c1980da5700c01e66ef2f` on 2026-12-30. Post-merge `validate-catalogue` run #36 completed successfully, including the candidate lifecycle validator, synthetic candidate-governance tests, research-scope authorization/evidence validation, generated-index verification and empty-catalogue conformance. Post-merge `validate-allocation` run #36 also completed successfully against the pinned OpenDEAM v0.9.5 release. `CATALOG.yaml` remains empty. No actual enterprise scope, batch, candidate, evidence record or canonical entity was introduced. This CR establishes review-integrity controls only; it does not authorize candidate research or canonical admission.
