@@ -5,7 +5,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from check_candidate_governance import DISPOSITIONS, validate_dossier_text
-from check_research_scope import date_within_period, effective_period, status_transition_allows
+from check_research_scope import activity_is_permitted, date_within_period, effective_period, status_transition_allows
 from datetime import date, timedelta
 
 
@@ -102,6 +102,11 @@ class CandidateGovernanceTests(unittest.TestCase):
 
     def test_approved_scope_status_allows_activity_subject_to_period_check(self):
         self.assertTrue(status_transition_allows("approved", "Not applicable", date.today()))
+
+    def test_research_activity_must_match_an_explicit_permitted_activity(self):
+        self.assertTrue(activity_is_permitted("public source review", "public source review; corroboration"))
+        self.assertFalse(activity_is_permitted("review", "public source review; corroboration"))
+        self.assertFalse(activity_is_permitted("public source review", "[specific activities]"))
 
     def test_effective_period_requires_explicit_start_and_end(self):
         self.assertEqual(effective_period("2026-01-01 to 2026-12-31"), (date(2026, 1, 1), date(2026, 12, 31)))
