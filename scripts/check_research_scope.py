@@ -48,7 +48,7 @@ def status_transition_allows(status: str, transition_value: str, research_date):
     if status not in ALLOWED_STATUS or not research_date:
         return False
     transition = parse_date(transition_value)
-    return bool(transition and research_date < transition)
+    return bool(transition and transition <= date.today() and research_date < transition)
 
 
 def report(errors: list[str], path: Path, message: str) -> None:
