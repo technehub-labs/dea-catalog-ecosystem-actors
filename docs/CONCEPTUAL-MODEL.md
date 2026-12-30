@@ -8,13 +8,13 @@ The catalogue answers a deliberately narrow question:
 
 > Which external parties have an evidenced, attributable relationship involving active value exchange with the reference enterprise, and how should that relationship be classified?
 
-For the current research programme, the reference enterprise is **OTCHERE Inc**. This establishes the context against which evidence is assessed; it does not itself assert that any named external party has a relationship with OTCHERE Inc.
+**OTCHERE Inc is a figurative enterprise**, used only in illustrations, exemplars and use cases that avoid naming specific real entities. It is not an actual enterprise or a subject for real-world evidence collection. The model's enterprise-relative qualification is generic: a real-world catalogue assessment requires a separately approved real enterprise scope; illustrative scenarios must be labelled fictional.
 
 ## 2. Conceptual structure
 
 ```mermaid
 flowchart LR
-    E["Reference enterprise\nOTCHERE Inc"] <-->|"Evidenced value exchange\ninbound and/or outbound"| X["External party"]
+    E["Illustrative enterprise\nOTCHERE Inc (fictional)"] <-->|"Evidenced value exchange\ninbound and/or outbound"| X["External party"]
     X --> K["actor_kind\ncustomer · supplier · partner\nregulator · platform · competitor"]
     X --> D["exchange_directions\ninbound · outbound"]
     X --> P["Evidence and provenance"]
@@ -67,7 +67,7 @@ The descriptions above are interpretive guidance. They do not add enum values or
 
 Qualification is relational and contextual, not intrinsic. An organisation is not an EcosystemActor simply because it is large, well known, operates in a relevant sector, supplies a product category, or could plausibly transact with the enterprise.
 
-For OTCHERE Inc, each candidate assessment must establish:
+For a real-world enterprise scope, each candidate assessment must establish:
 
 1. The external party can be distinguished sufficiently for research purposes.
 2. A specific exchange relationship with OTCHERE Inc is evidenced.
