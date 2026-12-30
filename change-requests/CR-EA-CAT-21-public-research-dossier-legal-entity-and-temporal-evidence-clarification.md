@@ -54,15 +54,15 @@ CR-EA-CAT-16 remains a hard prerequisite for canonical instance-ID generation an
 ## 7. Acceptance criteria
 
 - [x] C001 distinguishes Arcadis-brand appointment from GPA expenditure to ARCADIS (UK) LIMITED.
-- [ ] C001 does not claim legal-entity mapping to the framework or current operational status without evidence.
-- [ ] C002 names SCCL (10881715), operating as NHS Supply Chain, as the reference-enterprise legal entity.
-- [ ] C002 adds official SCCL and Companies House evidence with explicit claim limitations.
-- [ ] C002 retains TCS contracting/delivering legal-entity ambiguity and E2 grade.
-- [ ] Batch manifest, index and source register are consistent with both dossier corrections.
-- [ ] C003 remains unchanged.
-- [ ] All owner dispositions remain pending; no candidate-corpus acceptance is made.
-- [ ] CATALOG.yaml remains empty; no canonical IDs or records are created.
-- [ ] Catalogue and allocation workflows pass against the PR head and merge commit.
+- [x] C001 does not claim legal-entity mapping to the framework or current operational status without evidence.
+- [x] C002 names SCCL (10881715), operating as NHS Supply Chain, as the reference-enterprise legal entity.
+- [x] C002 adds official SCCL and Companies House evidence with explicit claim limitations.
+- [x] C002 retains TCS contracting/delivering legal-entity ambiguity and E2 grade.
+- [x] Batch manifest, index and source register are consistent with both dossier corrections.
+- [x] C003 remains unchanged.
+- [x] All owner dispositions remain pending; no candidate-corpus acceptance is made.
+- [x] CATALOG.yaml remains empty; no canonical IDs or records are created.
+- [x] Catalogue and allocation workflows pass against the PR head and merge commit.
 
 ## 8. Implementation record
 
