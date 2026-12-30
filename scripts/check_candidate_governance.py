@@ -22,7 +22,7 @@ DISPOSITIONS = {
 
 def field(document: str, label: str) -> str:
     match = re.search(
-        rf"^- {re.escape(label)}:\\s*(.*?)\\s*$",
+        rf"^- {re.escape(label)}:\s*(.*?)\s*$",
         document,
         re.MULTILINE | re.IGNORECASE,
     )
@@ -36,7 +36,7 @@ def missing(value: str) -> bool:
 
 
 def evidence_keys(document: str) -> set[str]:
-    return set(re.findall(r"^\\|\\s*(E-[A-Za-z0-9-]+)\\s*\\|", document, re.MULTILINE))
+    return set(re.findall(r"^\|\s*(E-[A-Za-z0-9-]+)\s*\|", document, re.MULTILINE))
 
 
 def validate_dossier_text(document: str, label: str = "candidate dossier") -> list[str]:
