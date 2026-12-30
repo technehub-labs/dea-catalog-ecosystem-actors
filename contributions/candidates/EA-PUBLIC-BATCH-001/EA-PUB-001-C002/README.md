@@ -1,4 +1,4 @@
-# EA-PUB-001-C002 — Tata Consultancy Services / NHS Supply Chain
+# EA-PUB-001-C002 — Tata Consultancy Services / Supply Chain Coordination Limited (SCCL), operating as NHS Supply Chain
 
 ## Research authorization
 
@@ -17,14 +17,14 @@
 ## Relationship context
 
 - External party candidate: Tata Consultancy Services (TCS), exact contracting/delivering legal entity unresolved
-- Reference enterprise: NHS Supply Chain, United Kingdom
-- Relationship proposition: NHS Supply Chain states it entered a five-year partnership with TCS to modernise its IT systems; TCS is to provide application development, support and maintenance services and replace legacy systems with an ERP solution. TCS independently reports selection for the same five-year NHS Supply Chain engagement.
+- Reference enterprise: Supply Chain Coordination Limited (SCCL), company 10881715, operating as NHS Supply Chain, United Kingdom
+- Relationship proposition: NHS Supply Chain publicly states that it entered a five-year partnership with TCS for application development, support and maintenance and an ERP transformation; TCS independently reports selection for the same engagement. Supply Chain Coordination Limited (SCCL) identifies itself as the legal entity through which NHS Supply Chain undertakes procurement services and transacts with suppliers. This establishes the legal identity behind the NHS Supply Chain operating name, but the available sources do not prove which legal person executed the specific TCS agreement.
 - Proposed actor_kind: supplier
 - Proposed exchange_directions: inbound (application development, support, maintenance and ERP transformation services to NHS Supply Chain); outbound not asserted because payment evidence was not acquired in this batch.
 - Relationship status: documented-active at research date, based on the five-year engagement announced 2025-11-18; precise contract commencement/end dates are not disclosed.
 - Relationship validity: announced 2025-11-18; five-year term stated; exact effective date and expiry not independently established.
 - Last verification date: 2026-12-30
-- Why this is an external party: NHS Supply Chain identifies TCS as the external delivery partner providing services to its organisation.
+- Why this is an external party: the NHS Supply Chain customer-side statement identifies TCS as its external services partner. SCCL is recorded as the legal entity behind the NHS Supply Chain procurement operation; the contracting party for this particular TCS engagement remains unverified.
 - Why EcosystemActor is appropriate: the public sources support an actual, specific supplier/service relationship, not merely a vendor capability or customer logo.
 - Evidence grade: E2
 - Confidence, contradictions and limitations: high support for the group/brand-level relationship; material legal-entity ambiguity remains. The sources do not identify whether the contract/delivery is by Tata Consultancy Services Limited (India, UK establishment) or Tata Consultancy Services UK Limited (UK subsidiary), or another group entity. No legal entity is inferred.
@@ -37,7 +37,7 @@
   - TATA CONSULTANCY SERVICES UK LIMITED, UK company 08055387, an active subsidiary.
 - Corporate-group relationship: TCS's September 2026 UK statement lists both the foreign-company branch and TCS UK Limited, and identifies TCS UK Limited as wholly owned by the parent.
 - Identity resolution evidence: Companies House records https://find-and-update.company-information.service.gov.uk/company/FC025271 and https://find-and-update.company-information.service.gov.uk/company/08055387; TCS UK Modern Slavery Statement, September 2026, https://www.tcs.com/content/dam/tcs/pdf/discover-tcs/investor-relations/faq/prevention-modern-slavery-sept2026.pdf.
-- Identity limitation: none of the relationship sources names the contracting or delivering legal entity. Candidate identity remains unresolved for catalogue-corpus acceptance.
+- Identity limitation: the reference enterprise's legal identity is established as Supply Chain Coordination Limited (SCCL), company 10881715, operating as NHS Supply Chain. None of the TCS relationship sources names the TCS contracting or delivering legal entity, nor does the SCCL corporate-identity evidence establish that SCCL itself executed this specific agreement. TCS candidate legal-entity attribution remains unresolved and blocks candidate-corpus acceptance.
 
 ## Evidence register
 
@@ -48,6 +48,7 @@
 | C002-S03 | Confirms Tata Consultancy Services Limited is an active Indian overseas company with UK establishment. | Companies House company overview FC025271 | Official company register | official public record | https://find-and-update.company-information.service.gov.uk/company/FC025271 | Current record | 2026-12-30 | Company overview | Yes; official registry | N/A | Does not connect this entity to the NHS contract. |
 | C002-S04 | Confirms Tata Consultancy Services UK Limited is a separate active UK company. | Companies House company overview 08055387 | Official company register | official company register | https://find-and-update.company-information.service.gov.uk/company/08055387 | Current record | 2026-12-30 | Company overview | Yes; official registry | N/A | Does not connect this entity to the NHS contract. |
 | C002-S05 | TCS's UK statement identifies the branch and UK subsidiary as distinct UK entities and describes the subsidiary's parent relationship. | TCS UK Modern Slavery Statement, September 2026 | Supplier corporate disclosure | public counterparty statement | https://www.tcs.com/content/dam/tcs/pdf/discover-tcs/investor-relations/faq/prevention-modern-slavery-sept2026.pdf | 2026-09 | 2026-12-30 | Section 6, “Applicability in the UK” | Yes; separate corporate disclosure | N/A | Establishes multiple entities, not which performed the NHS engagement. |
+| C002-S06 | SCCL is the legal entity through which NHS Supply Chain undertakes procurement services and transacts with customers and suppliers; company number and active status confirmed. | About Us / Supply Chain Coordination Limited; Companies House company overview 10881715 | Official operating-entity statement and official company register | official public record | https://www.sccl.nhs.uk/about-us/ ; https://find-and-update.company-information.service.gov.uk/company/10881715 | Current record retrieved 2026-12-30 | 2026-12-30 | SCCL About Us legal-entity statement; Companies House company overview | Yes; SCCL corporate statement and independent statutory register | N/A | Establishes the legal entity behind NHS Supply Chain's procurement operation, not the contracting party for the specific TCS agreement. |
 
 ## Semantic boundary review
 

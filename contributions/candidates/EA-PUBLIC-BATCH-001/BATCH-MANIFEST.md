@@ -16,14 +16,14 @@
 - Research activity within approved scope: candidate dossier preparation
 - Research source class: public official and primary sources
 - Permitted research source classes: public primary; official public record; public counterparty statement; public reputable independent secondary source
-- Reference enterprise coverage: Government Property Agency; NHS Supply Chain; Havant Borough Council
+- Reference enterprise coverage: Government Property Agency; Supply Chain Coordination Limited (SCCL), operating as NHS Supply Chain; Havant Borough Council
 
 ## Candidate inventory
 
 | Candidate key | Candidate dossier path | External party candidate | Reference enterprise | Intake status | Notes |
 |---|---|---|---|---|---|
 | EA-PUB-001-C001 | EA-PUB-001-C001/README.md | Arcadis (UK) Limited | Government Property Agency | under-review | E3; exact UK legal entity appears in public spend records and Companies House; owner review pending |
-| EA-PUB-001-C002 | EA-PUB-001-C002/README.md | Tata Consultancy Services (TCS) — legal entity unresolved | NHS Supply Chain | under-review | E2 relationship; contracting/delivering legal entity not identified; not eligible for corpus acceptance yet |
+| EA-PUB-001-C002 | EA-PUB-001-C002/README.md | Tata Consultancy Services (TCS) — legal entity unresolved | Supply Chain Coordination Limited (SCCL), operating as NHS Supply Chain | under-review | E2 relationship; SCCL identified as NHS Supply Chain's procurement legal entity; TCS contracting/delivering legal entity remains unresolved; not eligible for corpus acceptance yet |
 | EA-PUB-001-C003 | EA-PUB-001-C003/README.md | Exponential-e Limited (04499567) | Havant Borough Council | under-review | E3; official council award report, Contracts Finder notice and Companies House identity record; current contracted period evidenced, service delivery not independently audited |
 
 ## Research boundary and reproducibility

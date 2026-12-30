@@ -18,16 +18,16 @@
 
 - External party candidate: ARCADIS (UK) LIMITED (Companies House 01093549)
 - Reference enterprise: Government Property Agency (GPA), United Kingdom
-- Relationship proposition: GPA appointed Arcadis among suppliers under three-year professional-services contracts supporting Workplace Services Projects; GPA expenditure disclosures separately identify Arcadis (UK) Ltd for workplace-project and building lifecycle project work.
+- Relationship proposition: GPA's 10 April 2024 announcement names Arcadis as an appointed supplier under three-year professional-services contracts. Separately, the Cabinet Office's April 2024 expenditure dataset identifies ARCADIS (UK) LIMITED as a GPA payee in Workplace Project Delivery and Building LCR Projects categories. These sources support (a) an Arcadis-brand framework appointment and (b) GPA supplier expenditure to the named UK legal entity; they do not establish that ARCADIS (UK) LIMITED was the contracting entity for the announced framework.
 - Proposed actor_kind: supplier
 - Proposed exchange_directions: inbound (professional services to GPA); outbound (GPA expenditure to supplier)
-- Relationship status: documented-active at research date, based on the published three-year appointment announced 2024-04-10; precise contract commencement/end dates are not disclosed in the cited announcement.
-- Relationship validity: award announced 2024-04-10; three-year term stated; exact effective date and expiry not independently established.
+- Relationship status: documented supplier relationship; current operational status unresolved at research date. The April 2024 appointment announcement states a three-year term, but the exact effective date, expiry and any extension are not established by the cited sources. The April 2024 expenditure records evidence supplier payments in that reporting period only.
+- Relationship validity: framework appointment announced 2024-04-10 with a stated three-year term; exact effective date and expiry not independently established. Separate GPA expenditure is evidenced in April 2024.
 - Last verification date: 2026-12-30
 - Why this is an external party: the GPA identifies Arcadis as an appointed external professional-services supplier, not an internal unit or generic platform.
 - Why EcosystemActor is appropriate: evidence supports a named external supplier delivering project management, cost management, design and health-and-safety advice in a specific enterprise relationship.
-- Evidence grade: E3
-- Confidence, contradictions and limitations: high evidential support for the bounded supplier relationship; announcement uses Arcadis brand while official spend data identifies Arcadis (UK) Ltd. Spend data corroborates GPA payments to that legal entity but does not map every payment to a specific framework lot. Exact contractual entity linkage should be confirmed from contract documentation if required for canonical admission.
+- Evidence grade: E3 for the evidenced supplier expenditure relationship to ARCADIS (UK) LIMITED and separately corroborated Arcadis-brand framework appointment; not evidence of the exact legal framework counterparty
+- Confidence, contradictions and limitations: high evidential support for the two bounded facts (Arcadis-brand appointment; GPA expenditure to ARCADIS (UK) LIMITED), but no demonstrated legal-entity link between them. Do not represent the UK company as the framework contracting party without contract-level evidence. The expenditure rows identify supplier and category but do not map each payment to the specific framework lot. Current status is not established.
 
 ## Candidate research identity
 
@@ -59,8 +59,8 @@
 
 - Evidence against classification: none identified in the reviewed sources.
 - Conflicting sources: none identified.
-- Missing evidence: executed contract or award notice naming the precise legal contracting entity and exact effective dates.
-- Exclusion / defer rationale: no automatic defer proposed; the dossier is submitted for owner review with the legal-entity linkage limitation explicitly disclosed.
+- Missing evidence: executed framework contract or award notice naming the precise legal contracting entity; exact effective dates; evidence of current delivery or extension.
+- Exclusion / defer rationale: no owner disposition is made. The dossier remains under review with the brand/legal-entity and temporal limitations explicitly disclosed.
 
 ## Provenance
 
