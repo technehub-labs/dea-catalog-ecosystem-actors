@@ -1,6 +1,6 @@
 # CR-EA-CAT-04 — Semantic Knowledge Assets and Reference Context
 
-**Status:** Proposed for review  
+**Status:** Implemented — merged via PR #4 on 2026-12-30  
 **Catalogue:** `urn:opendea:catalog:ecosystem-actors`  
 **Reference enterprise for research context:** OTCHERE Inc  
 **Depends on:** CR-EA-CAT-01, CR-EA-CAT-02 and CR-EA-CAT-03
@@ -62,6 +62,6 @@ This CR improves semantic explanation and research repeatability. It does not al
 
 Review the rendered Markdown links and diagrams; run the repository's existing allocation and catalogue validation workflows; compare the resulting diff to confirm that no canonical data, schemas, pins or generated index files changed.
 
-## 8. Subsequent work
+## 8. Implementation record and subsequent work
 
-Candidate research may proceed under CR-EA-CAT-03 once the knowledge assets are merged. Candidate population remains a bounded, evidence-led research exercise with explicit exclusions and owner dispositions. Any later canonical admission or identity/migration work requires separate change control.
+Implemented through [PR #4](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/pull/4), merged on 2026-12-30. Candidate research may proceed under CR-EA-CAT-03 as a bounded, evidence-led exercise with explicit exclusions and owner dispositions. Any later canonical admission or identity/migration work requires separate change control.
