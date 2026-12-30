@@ -2,7 +2,7 @@
 
 ## 1. Purpose
 
-This guide operationalises the evidence and review controls established by CR-EA-CAT-03. It is for candidate research dossiers concerning parties proposed for the EcosystemActor catalogue in relation to **OTCHERE Inc**.
+This guide operationalises the evidence and review controls established by CR-EA-CAT-03. It applies to candidate research dossiers concerning parties proposed for the EcosystemActor catalogue in relation to a separately approved enterprise scope. **OTCHERE Inc is figurative only** and may appear only in explicitly fictional examples; it is not an actual enterprise or evidence subject.
 
 A candidate dossier is a traceable research argument. It is not a canonical entity record, a Party identity assertion or a claim that the candidate corpus is complete.
 
@@ -61,13 +61,13 @@ For every relationship claim, record the best-supported validity period:
 
 If the current status cannot be verified, say so. An old contract or historical transaction may establish a historical relationship, but it does not establish that the relationship remains active today.
 
-## 6. Research discipline for OTCHERE Inc
+## 6. Research discipline and illustrative use
 
-OTCHERE Inc is the fixed reference enterprise for this research programme. This does not relax the evidence threshold. Candidate selection must not be driven by a list of familiar vendors, prominent technology companies, sector participants or likely counterparties.
+A real-world candidate research batch must name and define its actual enterprise scope before evidence collection begins. Each dossier must identify a specific exchange with the approved enterprise and map the claim to attributable evidence.
 
-For each proposed candidate, the dossier must identify the specific OTCHERE Inc exchange context and the evidence that supports it. If no suitable source is available, do not manufacture a relationship from public information about the candidate. Record the gap or exclude the candidate from the batch.
+OTCHERE Inc may be used in fictional examples with role-based labels such as “Illustrative Supplier A”. Such examples must be explicitly marked hypothetical and kept outside candidate inventories, candidate dispositions and canonical catalogue records. Never imply that OTCHERE Inc has actual suppliers, customers, partners, regulators, platforms or competitors.
 
-Do not place credentials, personal data, confidential commercial material or restricted enterprise records into public repository dossiers. Where internal evidence exists but cannot be published, describe the controlled evidence reference and access limitation without disclosing protected content; owner review must determine whether the evidence is appropriate for this repository and its intended audience.
+Do not place credentials, personal data, confidential commercial material or restricted enterprise records into public repository dossiers. For restricted evidence in an approved real-world scope, record only an owner-approved non-sensitive reference and access limitation.
 
 ## 7. Review dispositions
 
