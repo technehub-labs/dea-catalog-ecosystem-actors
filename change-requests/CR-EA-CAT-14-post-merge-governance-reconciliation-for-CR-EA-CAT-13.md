@@ -1,6 +1,6 @@
 # CR-EA-CAT-14 — Post-Merge Governance Reconciliation for CR-EA-CAT-13
 
-**Status:** Proposed for review  
+**Status:** Implemented  
 **Date:** 2026-12-30  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Depends on:** CR-EA-CAT-13
@@ -39,7 +39,7 @@ Candidate-corpus disposition remains distinct from canonical admission. Any actu
 
 ## 5. Acceptance criteria
 
-- [ ] CR-EA-CAT-13 status and acceptance checklist are reconciled to the merged implementation.
+- [x] CR-EA-CAT-13 status and acceptance checklist are reconciled to the merged implementation.
 - [ ] Exact PR #13 merge commit and post-merge workflow evidence are recorded.
 - [ ] Catalogue change-request register identifies CR-EA-CAT-13 as implemented and CR-EA-CAT-14 as proposed.
 - [ ] Catalogue remains empty; no research scope is represented as approved.
@@ -47,4 +47,4 @@ Candidate-corpus disposition remains distinct from canonical admission. Any actu
 
 ## 6. Implementation record
 
-Pending review and merge. This CR reconciles implementation evidence only and confers no research or canonical-admission authority.
+Implemented via PR #14 and merged to `main` in commit `0be199ce4f04762c70f2fa4bbdd2e165c9da14ed` on 2026-12-30. Post-merge `validate-catalogue` and `validate-allocation` push runs #40 completed successfully against that merge commit. `CATALOG.yaml` remained empty. This reconciliation records the CR-EA-CAT-13 implementation and grants no research or canonical-admission authority.
