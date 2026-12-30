@@ -54,6 +54,12 @@ def date_within_period(research_date, period: str):
     start, end = effective_period(period)
     return bool(research_date and start and end and start <= end and start <= research_date <= end and research_date <= date.today())
 
+def activity_is_permitted(activity: str, permitted: str):
+    if placeholder(activity) or placeholder(permitted):
+        return False
+    allowed = {item.strip().lower() for item in permitted.split(";") if item.strip()}
+    return activity.strip().lower() in allowed
+
 
 def report(errors: list[str], path: Path, message: str) -> None:
     errors.append(f"{path.relative_to(ROOT)}: {message}")
@@ -176,7 +182,7 @@ def main() -> int:
         if status_label == "Scope status at research start":
             activity = field(document, "Research activity within approved scope")
             permitted = field(scope_text, "Permitted research activities")
-            if placeholder(activity) or placeholder(permitted) or activity.lower() not in permitted.lower():
+            if not activity_is_permitted(activity, permitted):
                 report(errors, path, "research activity must be explicitly covered by the approved scope's permitted research activities")
         return scope_id, scope_path, version, enterprise, research_date
 
