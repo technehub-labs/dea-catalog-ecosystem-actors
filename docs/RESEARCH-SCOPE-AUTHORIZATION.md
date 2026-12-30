@@ -52,7 +52,7 @@ Use only these scope statuses:
 | expired | Effective period ended or review trigger lapsed | No |
 | withdrawn | Approval revoked | No |
 
-The effective period must include the date of every research activity. Recheck status before each batch and when a material scope change or suspension notice occurs. Material changes to enterprise perimeter, purpose, permitted source classes, handling constraints or temporal/geographic boundary require renewed approval before affected work resumes.
+Approved scopes must carry explicit ISO start and end dates; open-ended or ambiguous intervals do not authorize research. Record `Status effective date` whenever the current status changes to suspended, expired or withdrawn. The validator blocks research dated on or after that transition and rejects missing or future transition dates. Historical work remains assessable only when its recorded research date falls inside the approved effective period and strictly before the later status transition. A currently approved status does not override an expired effective period. Recheck status before each batch and when a material scope change or suspension notice occurs. Material changes to enterprise perimeter, purpose, permitted source classes, handling constraints or temporal/geographic boundary require renewed approval before affected work resumes.
 
 ## 5. Intake hard stop
 
