@@ -10,14 +10,14 @@
 - Approved research scope ID: Not applicable — public-source-independent route
 - Authorization record path: change-requests/CR-EA-CAT-17-public-source-multi-enterprise-research.md
 - Authorization version / commit: CR-EA-CAT-17, merged 13affebed5d36c4184334c51f966bc43f848fcae
-- Research programme record path: contributions/research-programmes/EA-PUBLIC-RESEARCH-001/README.md
 - Researcher: Catalogue research workflow; accountable owner review pending
 - Research date: 2026-12-30
 - Research purpose: Identify and assess publicly evidenced external-party exchange relationships
 - Research activity within approved scope: candidate dossier preparation
-- Research source class: official public record
+- Research source class: public official and primary sources
 - Permitted research source classes: public primary; official public record; public counterparty statement; public reputable independent secondary source
-- Reference enterprise coverage: Government Property Agency; NHS Supply Chain
+- Permitted research source classes: public primary; official public record; public counterparty statement; public reputable independent secondary source
+- Reference enterprise coverage: Government Property Agency; NHS Supply Chain; Havant Borough Council
 
 ## Candidate inventory
 
@@ -25,6 +25,7 @@
 |---|---|---|---|---|---|
 | EA-PUB-001-C001 | EA-PUB-001-C001/README.md | Arcadis (UK) Limited | Government Property Agency | under-review | E3; exact UK legal entity appears in public spend records and Companies House; owner review pending |
 | EA-PUB-001-C002 | EA-PUB-001-C002/README.md | Tata Consultancy Services (TCS) — legal entity unresolved | NHS Supply Chain | under-review | E2 relationship; contracting/delivering legal entity not identified; not eligible for corpus acceptance yet |
+| EA-PUB-001-C003 | EA-PUB-001-C003/README.md | Exponential-e Limited (04499567) | Havant Borough Council | under-review | E3; official council award report, Contracts Finder notice and Companies House identity record; current contracted period evidenced, service delivery not independently audited |
 
 ## Research boundary and reproducibility
 
@@ -38,7 +39,7 @@
 ## Batch closure
 
 - Closure date: Open
-- Candidate dossiers created: 2
+- Candidate dossiers created: 3
 - Exclusions recorded: 0 formal dossier exclusions; identity ambiguity recorded in C002
 - Owner review status: pending
 - Closure rationale: open for accountable owner review and further evidence acquisition.
