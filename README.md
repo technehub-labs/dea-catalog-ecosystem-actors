@@ -65,12 +65,14 @@ A real-world party may have multiple semantic capacities, but the catalogue reco
 | [Conceptual Model](docs/CONCEPTUAL-MODEL.md) | Entity purpose, conceptual structure, enterprise-relative qualification and semantic boundaries |
 | [Classification Guide](docs/CLASSIFICATION-GUIDE.md) | Decision guidance for the six normative actor kinds and ambiguous cases |
 | [Exchange Semantics](docs/EXCHANGE-SEMANTICS.md) | Inbound/outbound convention, exchange patterns and temporal qualification |
-| [Evidence and Review](docs/EVIDENCE-AND-REVIEW.md) | Evidence hierarchy, claim mapping, provenance, corroboration and owner dispositions |\n| [Research Scope Authorization](docs/RESEARCH-SCOPE-AUTHORIZATION.md) | Approval gate, scope records, evidence handling and intake controls for real-world research |
+| [Evidence and Review](docs/EVIDENCE-AND-REVIEW.md) | Evidence hierarchy, claim mapping, provenance, corroboration and owner dispositions |
+| [Research Scope Authorization](docs/RESEARCH-SCOPE-AUTHORIZATION.md) | Approval gate, scope records, evidence handling and intake controls for real-world research |
 | [Illustrative Examples](docs/ILLUSTRATIVE-EXAMPLES.md) | Fictional worked examples and non-qualifying cases across the six actor kinds |
 | [Scenario Test Matrix](docs/SCENARIO-TEST-MATRIX.md) | Positive, conditional and negative scenario tests with expected interpretations |
 | [Foundations](docs/FOUNDATIONS.md) | Scope, admission logic, identity boundaries and catalogue governance |
 | [Record Standard](docs/RECORD-STANDARD.md) | Normative instance envelope and record-level controls |
-| [Research Scope Authorization Template](contributions/RESEARCH-SCOPE-AUTHORIZATION-TEMPLATE.md) | Public-safe authorization metadata for a real-world research scope |\n| [Candidate Dossier Template](contributions/CANDIDATE-DOSSIER-TEMPLATE.md) | CR-EA-CAT-03 dossier structure, subject to CR-EA-CAT-10 authorization gate |
+| [Research Scope Authorization Template](contributions/RESEARCH-SCOPE-AUTHORIZATION-TEMPLATE.md) | Public-safe authorization metadata for a real-world research scope |
+| [Candidate Dossier Template](contributions/CANDIDATE-DOSSIER-TEMPLATE.md) | CR-EA-CAT-03 dossier structure, subject to CR-EA-CAT-10 authorization gate |
 | [EA-RESEARCH-001](contributions/candidates/EA-RESEARCH-001/README.md) | Superseded zero-candidate intake controls; closed to further intake |
 
 ## Repository structure
