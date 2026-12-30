@@ -1,6 +1,6 @@
 # CR-EA-CAT-03 — Evidence-Led Candidate Intake and Owner Review
 
-**Status:** Proposed for review  
+**Status:** Implemented — merged via PR #3 on 2026-12-29  
 **Date:** 2026-12-29  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Depends on:** CR-EA-CAT-01; CR-EA-CAT-02; CR-AR-FMWK-22; CR-027; CR-014 reconciliation  
@@ -133,6 +133,6 @@ This CR does not authorize:
 
 A later CR must separately define candidate promotion, canonical ID generation, entity schema validation, duplicate resolution, owner approval evidence, catalogue-index generation for actual records, release/versioning and downstream consumer qualification. Any Party grounding or migration remains subject to its own authority and release gates.
 
-## 10. Decision requested
+## 10. Implementation record
 
-Approve, approve with conditions, reject or defer this candidate-intake and owner-review contract. Until approved and merged, no candidate batch is treated as governed intake. Even after approval, only research dossiers and owner dispositions are in scope; canonical admission remains prohibited by this CR.
+Implemented through [PR #3](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/pull/3), merged on 2026-12-29. This CR authorizes research dossiers and owner dispositions only; canonical admission remains prohibited and requires a separate CR and qualified gates.
