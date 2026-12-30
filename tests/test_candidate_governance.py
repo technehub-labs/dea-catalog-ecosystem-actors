@@ -10,7 +10,7 @@ from datetime import date
 
 
 def dossier(status="completed", disposition="accept-for-candidate-corpus",
-            reviewer="Owner Reviewer", review_date="2026-12-30",
+            reviewer="Owner Reviewer", review_date=date.today().isoformat(),
             rationale="Evidence establishes a bounded exchange.",
             reviewed="E-01", decision="https://github.com/example/repo/pull/42",
             canonical=""):
@@ -73,23 +73,30 @@ class CandidateGovernanceTests(unittest.TestCase):
         errors = validate_dossier_text(dossier(disposition="approved"))
         self.assertTrue(any("five CR-EA-CAT-03 dispositions" in error for error in errors))
 
+    def test_decision_reference_must_be_immutable_and_resolvable(self):
+        errors = validate_dossier_text(dossier(decision="email approval"))
+        self.assertTrue(any("full commit SHA or GitHub" in error for error in errors))
+
     def test_canonical_identity_is_prohibited(self):
         errors = validate_dossier_text(dossier(canonical="dea:ecosystem-actor-0001"))
         self.assertTrue(any("canonical EcosystemActor ID" in error for error in errors))
 
     def test_suspended_scope_allows_only_pre_transition_historical_activity(self):
-        self.assertTrue(status_transition_allows("suspended", "2026-12-20", date(2026, 12, 19)))
-        self.assertFalse(status_transition_allows("suspended", "2026-12-20", date(2026, 12, 20)))
-        self.assertFalse(status_transition_allows("suspended", "", date(2026, 12, 19)))
-        self.assertFalse(status_transition_allows("suspended", "2999-12-31", date(2026, 12, 19)))
+        today = date.today()
+        transition = today.isoformat()
+        self.assertTrue(status_transition_allows("suspended", transition, today.replace(day=max(1, today.day - 1))))
+        self.assertFalse(status_transition_allows("suspended", transition, today))
+        self.assertFalse(status_transition_allows("suspended", "", today))
+        self.assertFalse(status_transition_allows("suspended", "2999-12-31", today))
 
     def test_non_approved_scope_cannot_authorize_new_activity(self):
+        today = date.today()
         for status in ("draft", "proposed", "suspended", "expired", "withdrawn"):
             with self.subTest(status=status):
-                self.assertFalse(status_transition_allows(status, "2026-12-31", date(2027, 1, 1)))
+                self.assertFalse(status_transition_allows(status, today.isoformat(), today))
 
     def test_approved_scope_status_allows_activity_subject_to_period_check(self):
-        self.assertTrue(status_transition_allows("approved", "Not applicable", date(2026, 12, 30)))
+        self.assertTrue(status_transition_allows("approved", "Not applicable", date.today()))
 
     def test_effective_period_requires_explicit_start_and_end(self):
         self.assertEqual(effective_period("2026-01-01 to 2026-12-31"), (date(2026, 1, 1), date(2026, 12, 31)))
