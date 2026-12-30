@@ -73,7 +73,7 @@ Do not include confidential evidence, credentials, personal data, restricted sou
 - Rationale: [specific findings against CR-EA-CAT-03 and approved scope]
 - Conditions / follow-up: [actions and owner]
 - Evidence reviewed: [one or more evidence keys from this dossier's evidence register]
-- Decision reference: [immutable GitHub PR/issue/commit or controlled decision reference]
+- Decision reference: [immutable GitHub pull-request/issue URL or full 40-character commit SHA]
 - Supersedes decision reference: [prior decision reference or None]
 
 Disposition effect: this dossier is a research artifact only. Acceptance does not create an entity, allocate a canonical ID, confirm Party identity, approve relationships or authorize migration.
