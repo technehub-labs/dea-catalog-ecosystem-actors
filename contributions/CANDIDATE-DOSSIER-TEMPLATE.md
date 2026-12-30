@@ -66,11 +66,14 @@ Do not include confidential evidence, credentials, personal data, restricted sou
 
 ## Owner review
 
+- Owner review status: [pending | completed]
 - Reviewer: [name / role]
 - Review date: [YYYY-MM-DD]
-- Disposition: [accept-for-candidate-corpus | return-for-evidence | defer | reject-out-of-scope | duplicate-review]
+- Disposition: [Not yet decided while pending; otherwise one of the five CR-EA-CAT-03 values]
 - Rationale: [specific findings against CR-EA-CAT-03 and approved scope]
 - Conditions / follow-up: [actions and owner]
-- Evidence reviewed: [evidence keys and references]
+- Evidence reviewed: [one or more evidence keys from this dossier's evidence register]
+- Decision reference: [immutable GitHub PR/issue/commit or controlled decision reference]
+- Supersedes decision reference: [prior decision reference or None]
 
 Disposition effect: this dossier is a research artifact only. Acceptance does not create an entity, allocate a canonical ID, confirm Party identity, approve relationships or authorize migration.
