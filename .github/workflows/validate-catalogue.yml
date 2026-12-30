@@ -25,5 +25,7 @@ jobs:
         run: python scripts/check_schema.py
       - name: Verify generated catalogue index
         run: python scripts/regenerate_catalog.py --check
+      - name: Validate research-scope authorization and evidence handling
+        run: python scripts/check_research_scope.py
       - name: Validate catalogue index and empty posture
         run: python scripts/check_catalog_index.py

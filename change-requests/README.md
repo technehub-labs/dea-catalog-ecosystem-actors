@@ -4,12 +4,13 @@ Catalogue changes are governed through numbered change requests and reviewed pul
 
 - [CR-EA-CAT-01 — Catalogue foundation](CR-EA-CAT-01-catalogue-foundation.md) — merged.
 - [CR-EA-CAT-02 — Allocation receiver and conformance](CR-EA-CAT-02-allocation-receiver-conformance.md) — merged.
-- [CR-EA-CAT-03 — Evidence-led candidate intake and owner review](CR-EA-CAT-03-evidence-led-candidate-intake-and-owner-review.md) — implemented; merged via PR #3.
+- [CR-EA-CAT-03 — Evidence-led candidate intake and owner review](CR-EA-CAT-03-evidence-led-candidate-intake-and-owner-review.md) — implemented; merged via PR #3; candidate research is now subject to CR-EA-CAT-10 authorization gate.
 - [CR-EA-CAT-04 — Semantic knowledge assets and reference context](CR-EA-CAT-04-semantic-knowledge-assets-and-reference-context.md) — implemented; merged via PR #4.
 - [CR-EA-CAT-05 — Initial research batch and governance status reconciliation](CR-EA-CAT-05-initial-research-batch-and-governance-status-reconciliation.md) — implemented via PR #5; intake-control batch retained as history and superseded for scope interpretation by CR-EA-CAT-06.
 - [CR-EA-CAT-06 — Figurative enterprise scope correction](CR-EA-CAT-06-figurative-enterprise-scope-correction.md) — implemented via PR #6; establishes OTCHERE Inc as illustrative only and corrects the candidate-research scope.
 - [CR-EA-CAT-07 — Post-merge governance reconciliation](CR-EA-CAT-07-post-merge-governance-reconciliation.md) — implemented via PR #7; records the verified CR-EA-CAT-06 status and post-merge validation.
 - [CR-EA-CAT-08 — Illustrative scenario coverage and classification test matrix](CR-EA-CAT-08-illustrative-scenario-coverage-and-test-matrix.md) — implemented via PR #8; covers all six actor-kind illustrations and positive, conditional and non-qualifying scenario tests.
 - [CR-EA-CAT-09 — Post-merge governance reconciliation for CR-EA-CAT-08](CR-EA-CAT-09-post-merge-governance-reconciliation.md) — implemented via PR #9; records the verified merge and post-merge validation.
+- [CR-EA-CAT-10 — Real-world research scope authorization and evidence handling](CR-EA-CAT-10-research-scope-authorization-and-evidence-handling.md) — proposed; establishes prior enterprise authorization, scope-bound intake and public-repository evidence controls.
 
-CR-EA-CAT-03 candidate dossiers, when prepared, remain in `contributions/candidates/`. They are not entity records and do not change `CATALOG.yaml`. Canonical admission, ID allocation, Party grounding, Actor/Stakeholder/Platform associations and migration require separate governance and approval gates.
+CR-EA-CAT-03 candidate dossiers, when prepared, remain in contributions/candidates/ and must reference an effective approved scope under CR-EA-CAT-10. They are not entity records and do not change CATALOG.yaml. Canonical admission, ID allocation, Party grounding, Actor/Stakeholder/Platform associations and migration require separate governance and approval gates.

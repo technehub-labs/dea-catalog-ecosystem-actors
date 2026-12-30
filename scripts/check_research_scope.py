@@ -1,0 +1,178 @@
+#!/usr/bin/env python3
+"""Enforce approved research-scope authorization for candidate batches and dossiers.
+
+This repository check validates declared bindings. It is not a substitute for
+enterprise authority review or verification of private evidence access controls.
+"""
+import csv
+from datetime import date
+from pathlib import Path
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+SCOPE_ROOT = ROOT / "contributions" / "research-scopes"
+CANDIDATE_ROOT = ROOT / "contributions" / "candidates"
+ALLOWED_STATUS = {"draft", "proposed", "approved", "suspended", "expired", "withdrawn"}
+
+
+def field(text: str, label: str) -> str:
+    match = re.search(rf"^- {re.escape(label)}:\s*(.*?)\s*$", text, re.MULTILINE | re.IGNORECASE)
+    return match.group(1).strip() if match else ""
+
+
+def placeholder(value: str) -> bool:
+    return not value or value.startswith("[") or value.lower() in {"unknown", "not approved", "none"}
+
+
+def parse_date(value: str):
+    match = re.search(r"\d{4}-\d{2}-\d{2}", value or "")
+    if not match:
+        return None
+    try:
+        return date.fromisoformat(match.group(0))
+    except ValueError:
+        return None
+
+
+def report(errors: list[str], path: Path, message: str) -> None:
+    errors.append(f"{path.relative_to(ROOT)}: {message}")
+
+
+def main() -> int:
+    errors: list[str] = []
+    scopes: dict[str, dict] = {}
+
+    for path in sorted(SCOPE_ROOT.glob("*/README.md")) if SCOPE_ROOT.exists() else []:
+        text = path.read_text(encoding="utf-8")
+        scope_id = field(text, "Scope ID")
+        status = field(text, "Status").lower()
+        decision = field(text, "Decision").lower()
+        enterprise = field(text, "Enterprise legal / operating name")
+        period = field(text, "Effective from / until")
+        dates = re.findall(r"\d{4}-\d{2}-\d{2}", period)
+        start = parse_date(dates[0]) if dates else None
+        end = parse_date(dates[1]) if len(dates) > 1 else None
+
+        if placeholder(scope_id):
+            report(errors, path, "missing Scope ID")
+            continue
+        if path.parent.name != scope_id:
+            report(errors, path, "scope directory name must equal Scope ID")
+        if status not in ALLOWED_STATUS:
+            report(errors, path, f"invalid scope Status '{status}'")
+        if enterprise and "otchere inc" in enterprise.lower():
+            report(errors, path, "OTCHERE Inc cannot be an actual enterprise subject")
+
+        if decision == "approved":
+            required = {
+                "Version": field(text, "Version"),
+                "Enterprise legal / operating name": enterprise,
+                "Enterprise identity reference": field(text, "Enterprise identity reference"),
+                "Accountable enterprise authority": field(text, "Accountable enterprise authority"),
+                "Decision maker": field(text, "Decision maker"),
+                "Decision date": field(text, "Decision date"),
+                "Decision evidence": field(text, "Decision evidence"),
+            }
+            for label, value in required.items():
+                if placeholder(value):
+                    report(errors, path, f"approved scope has missing/placeholder {label}")
+            if not start:
+                report(errors, path, "approved scope requires an ISO effective start date")
+            if status == "approved" and not end and "until" not in period.lower():
+                report(errors, path, "approved scope requires an explicit end date or bounded 'until' value")
+
+        if scope_id in scopes:
+            report(errors, path, f"duplicate Scope ID '{scope_id}'")
+        scopes[scope_id] = {
+            "path": path.resolve(),
+            "decision": decision,
+            "enterprise": enterprise,
+            "version": field(text, "Version"),
+            "start": start,
+            "end": end,
+        }
+
+    def validate_binding(document: str, path: Path, status_label: str):
+        scope_id = field(document, "Approved research scope ID")
+        scope_path = field(document, "Authorization record path")
+        version = field(document, "Authorization version / commit")
+        status = field(document, status_label).lower()
+        enterprise = field(document, "Approved enterprise subject")
+        research_date = parse_date(field(document, "Research date"))
+
+        if any(placeholder(v) for v in (scope_id, scope_path, version, enterprise)):
+            report(errors, path, "scope ID, authorization path, immutable version and enterprise subject are required")
+            return scope_id, scope_path, version, enterprise, research_date
+        if status != "approved":
+            report(errors, path, f"{status_label} must be approved")
+        if not research_date:
+            report(errors, path, "Research date must be a valid YYYY-MM-DD date")
+
+        scope_file = (ROOT / scope_path).resolve()
+        try:
+            scope_file.relative_to(SCOPE_ROOT.resolve())
+        except ValueError:
+            report(errors, path, "authorization record path must be inside contributions/research-scopes")
+            return scope_id, scope_path, version, enterprise, research_date
+        if not scope_file.is_file():
+            report(errors, path, f"referenced authorization record does not exist: {scope_path}")
+            return scope_id, scope_path, version, enterprise, research_date
+
+        scope_text = scope_file.read_text(encoding="utf-8")
+        scope = scopes.get(scope_id)
+        if not scope or scope["path"] != scope_file:
+            report(errors, path, "authorization path and scope ID do not resolve to the same registered scope")
+        if field(scope_text, "Scope ID") != scope_id:
+            report(errors, path, "referenced scope ID does not match scope record")
+        if field(scope_text, "Decision").lower() != "approved":
+            report(errors, path, "referenced scope has no approved decision")
+        if field(scope_text, "Version") not in version:
+            report(errors, path, "authorization version/commit does not identify the referenced scope version")
+        if field(scope_text, "Enterprise legal / operating name").lower() != enterprise.lower():
+            report(errors, path, "enterprise subject does not match approved scope")
+        period = field(scope_text, "Effective from / until")
+        dates = re.findall(r"\d{4}-\d{2}-\d{2}", period)
+        start = parse_date(dates[0]) if dates else None
+        end = parse_date(dates[1]) if len(dates) > 1 else None
+        if research_date and start and research_date < start:
+            report(errors, path, "research date precedes scope effective date")
+        if research_date and end and research_date > end:
+            report(errors, path, "research date falls after scope expiry")
+        return scope_id, scope_path, version, enterprise, research_date
+
+    manifests = {}
+    for path in sorted(CANDIDATE_ROOT.glob("*/BATCH-MANIFEST.md")) if CANDIDATE_ROOT.exists() else []:
+        document = path.read_text(encoding="utf-8")
+        binding = validate_binding(document, path, "Scope status at batch creation")
+        manifests[path.parent.name] = binding
+
+    if CANDIDATE_ROOT.exists():
+        for inventory in sorted(CANDIDATE_ROOT.glob("*/candidate-inventory.csv")):
+            with inventory.open(newline="", encoding="utf-8") as stream:
+                rows = [row for row in csv.DictReader(stream) if any((value or "").strip() for value in row.values())]
+            if rows and inventory.parent.name not in manifests:
+                report(errors, inventory, "non-empty candidate inventory requires an approved BATCH-MANIFEST.md")
+
+    dossiers = sorted(CANDIDATE_ROOT.glob("*/*/README.md")) if CANDIDATE_ROOT.exists() else []
+    for path in dossiers:
+        document = path.read_text(encoding="utf-8")
+        binding = validate_binding(document, path, "Scope status at research start")
+        manifest = manifests.get(path.parents[1].name)
+        if not manifest:
+            report(errors, path, "batch manifest is required before a candidate dossier")
+        elif binding[:4] != manifest[:4] or binding[4] != manifest[4]:
+            report(errors, path, "batch manifest authorization, enterprise subject and research date must match dossier")
+        if re.search(r"\|\s*confidential\s*\|", document, re.IGNORECASE):
+            report(errors, path, "confidential evidence is prohibited in public dossiers")
+
+    if errors:
+        for error in errors:
+            print(f"FAIL: {error}")
+        return 1
+    print(f"OK: {len(scopes)} scope record(s), {len(manifests)} batch manifest(s), {len(dossiers)} candidate dossier(s); authorization and evidence gates satisfied")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
