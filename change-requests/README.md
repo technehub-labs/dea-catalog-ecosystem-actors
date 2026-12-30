@@ -6,6 +6,7 @@ Catalogue changes are governed through numbered change requests and reviewed pul
 - [CR-EA-CAT-02 — Allocation receiver and conformance](CR-EA-CAT-02-allocation-receiver-conformance.md) — merged.
 - [CR-EA-CAT-03 — Evidence-led candidate intake and owner review](CR-EA-CAT-03-evidence-led-candidate-intake-and-owner-review.md) — implemented; merged via PR #3.
 - [CR-EA-CAT-04 — Semantic knowledge assets and reference context](CR-EA-CAT-04-semantic-knowledge-assets-and-reference-context.md) — implemented; merged via PR #4.
-- [CR-EA-CAT-05 — Initial research batch and governance status reconciliation](CR-EA-CAT-05-initial-research-batch-and-governance-status-reconciliation.md) — proposed for review; establishes EA-RESEARCH-001 as a zero-candidate evidence-acquisition batch.
+- [CR-EA-CAT-05 — Initial research batch and governance status reconciliation](CR-EA-CAT-05-initial-research-batch-and-governance-status-reconciliation.md) — implemented via PR #5; intake-control batch retained as history and superseded for scope interpretation by CR-EA-CAT-06.
+- [CR-EA-CAT-06 — Figurative enterprise scope correction](CR-EA-CAT-06-figurative-enterprise-scope-correction.md) — proposed for review; establishes OTCHERE Inc as illustrative only and corrects the candidate-research scope.
 
 CR-EA-CAT-03 candidate dossiers, when prepared, remain in `contributions/candidates/`. They are not entity records and do not change `CATALOG.yaml`. Canonical admission, ID allocation, Party grounding, Actor/Stakeholder/Platform associations and migration require separate governance and approval gates.
