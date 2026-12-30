@@ -1,6 +1,6 @@
 # CR-EA-CAT-17 — Public-Source Multi-Enterprise EcosystemActor Research
 
-**Status:** Proposed for review  
+**Status:** Ratified and merged  
 **Date:** 2026-12-30  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Depends on:** CR-EA-CAT-03; CR-EA-CAT-06; CR-EA-CAT-10; CR-EA-CAT-12; CR-EA-CAT-14; CR-EA-CAT-15; CR-EA-CAT-16
@@ -68,7 +68,7 @@ The five CR-EA-CAT-03 dispositions remain unchanged. Candidate-corpus acceptance
 
 ## 9. Acceptance criteria
 
-- [ ] Public-source-independent research is distinct from CR-EA-CAT-10 enterprise-authorized research.
+- [x] Public-source-independent research is distinct from CR-EA-CAT-10 enterprise-authorized research.
 - [ ] CR-EA-CAT-15 canonical admission policy recognizes this public-source programme as an eligible authorization route for public evidence only.
 - [ ] CR-EA-CAT-16 upstream identity-contract verification remains a distinct prerequisite; no local instance-ID generation is introduced.
 - [ ] Canonical admission distinguishes current exchange from historically bounded exchange and preserves temporal lifecycle truth.
@@ -84,4 +84,4 @@ The five CR-EA-CAT-03 dispositions remain unchanged. Candidate-corpus acceptance
 
 ## 10. Implementation record
 
-Prerequisite CR-EA-CAT-16 was implemented via PR #17 and merged to main at commit 73c37928387a297f16abff731732f45e511e9be0 on 2026-12-30. Post-merge validate-catalogue run #49 and validate-allocation run #49 both completed successfully against that merge commit. This CR remains proposed for review and merge. It establishes a public-source research method and authorization boundary only; it does not itself accept candidates or create canonical records.
+Prerequisite CR-EA-CAT-16 was implemented via PR #17 and merged to `main` at commit `73c37928387a297f16abff731732f45e511e9be0` on 2026-12-30. CR-EA-CAT-17 was merged via PR #19 to `main` at commit `13affebed5d36c4184334c51f966bc43f848fcae` on 2026-12-30. Post-merge `validate-catalogue` run [#52701924951](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/actions/runs/52701924951) and `validate-allocation` run [#52701925364](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/actions/runs/52701925364) both completed successfully against the exact merge commit. The public-source research programme is effective within its recorded validity period. This CR establishes a public-source research method and authorization boundary only; it does not itself accept candidates or create canonical records.
