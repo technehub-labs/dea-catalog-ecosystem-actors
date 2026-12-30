@@ -85,6 +85,14 @@ def main() -> int:
             report(errors, path, "scope directory name must equal Scope ID")
         if status not in ALLOWED_STATUS:
             report(errors, path, f"invalid scope Status '{status}'")
+        if status == "approved" and decision != "approved":
+            report(errors, path, "current approved scope Status requires an approved Decision")
+        if status in {"suspended", "expired", "withdrawn"}:
+            transition = parse_date(field(text, "Status effective date"))
+            if not transition:
+                report(errors, path, "suspended, expired or withdrawn scope requires an ISO Status effective date")
+            elif transition > date.today():
+                report(errors, path, "scope Status effective date must not be in the future")
         if enterprise and "otchere inc" in enterprise.lower():
             report(errors, path, "OTCHERE Inc cannot be an actual enterprise subject")
 
@@ -103,8 +111,10 @@ def main() -> int:
                     report(errors, path, f"approved scope has missing/placeholder {label}")
             if not start or not end:
                 report(errors, path, "approved scope requires explicit ISO effective start and end dates")
-            if status == "approved" and field(text, "Status effective date").lower() not in {"", "not applicable", "n/a"}:
-                report(errors, path, "approved scope must not carry a non-approved status transition date")
+            elif start > end:
+                report(errors, path, "approved scope effective start date must not be after its end date")
+            if status == "approved" and field(text, "Status effective date").lower() != "not applicable":
+                report(errors, path, "approved scope Status effective date must be recorded as 'Not applicable'")
 
         if scope_id in scopes:
             report(errors, path, f"duplicate Scope ID '{scope_id}'")
