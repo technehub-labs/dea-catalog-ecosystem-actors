@@ -45,7 +45,7 @@ The source contract is `schemas/entities/ecosystem-actor.json` in [DEA Metamodel
 - `actor_kind`: `customer`, `supplier`, `partner`, `regulator`, `platform` or `competitor`.
 - `exchange_directions`: `inbound` and/or `outbound`, assessed independently of actor kind.
 - `external_references`: identifiers in external systems only; never substitutes for canonical OpenDEA identity or proof of Party identity.
-- Canonical identity and lifecycle authority remain with OpenDEAM and the governed catalogue release process.
+- OpenDEAM v0.9.5 governs entity-type allocation and lifecycle; the pinned DEA Metamodel governs the instance field contract and current lexical ID constraint. Instance-ID generation semantics remain unresolved and are blocked under CR-EA-CAT-16.
 
 ## Semantic boundaries
 
