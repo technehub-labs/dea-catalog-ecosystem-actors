@@ -1,13 +1,14 @@
 # CR-EA-CAT-15 — Canonical EcosystemActor Admission Policy and Governance
 
-**Status:** Proposed for owner review and ratification  
+**Status:** Ratified by accountable catalogue owner  
 **Date:** 2026-12-30  
+**Ratification evidence:** PR #16 merged by the accountable catalogue owner to `main` at `a57acd9a952c614857c44124269e3c315f18512f` on 2026-12-30  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Depends on:** CR-EA-CAT-03; CR-EA-CAT-10; CR-EA-CAT-12; CR-EA-CAT-14
 
 ## 1. Objective
 
-Define the policy boundary and accountable decision process for promoting an evidence-reviewed candidate into the canonical EcosystemActor catalogue. This CR is a policy tranche. It does not implement ID allocation, create records, authorize research or admit entities.
+Define the policy boundary and accountable decision process for promoting an evidence-reviewed candidate into the canonical EcosystemActor catalogue. This is a ratified policy tranche. It does not implement ID allocation, create records, authorize research or admit entities.
 
 ## 2. Normative semantic contract
 
@@ -90,9 +91,9 @@ The implementation must prevent a candidate disposition from being interpreted a
 
 ## 8. ID allocation and release boundary
 
-This CR does not specify or invent a canonical ID algorithm. Before implementation, a separate verification task must inspect the exact pinned OpenDEAM v0.9.5 allocation authority and its normative namespace, identifier-generation, collision, immutability and release contracts. The catalogue must consume that contract; it must not create a parallel local allocator or infer a hash/suffix algorithm from examples.
+This CR does not specify or invent a canonical ID algorithm. CR-EA-CAT-16 records the verification of the exact pinned OpenDEAM v0.9.5 and DEA Metamodel 1.0.0 contracts. That verification found that OpenDEAM allocates the EcosystemActor *entity type* to this catalogue, while the metamodel supplies a lexical ID pattern; neither defines an instance-ID generation, collision-resolution or canonical namespace-allocation algorithm. The metamodel naming guide also contains examples inconsistent with its schema pattern.
 
-No canonical ID is to be allocated by this CR. No record file, entity index entry, published release or production reference is created.
+No local allocator, hash/suffix algorithm or instance-ID convention is approved by this CR. Canonical record creation remains blocked until the upstream identity contract is reconciled and a governed implementation decision is approved.
 
 ## 9. Required conformance gates for subsequent implementation
 
@@ -107,7 +108,7 @@ Subsequent implementation CRs must provide synthetic tests for at least:
 - candidate disposition versus canonical admission separation;
 - approver authority and immutable decision evidence;
 - lifecycle transitions, rename, retirement and reactivation;
-- collision and immutable ID allocation using the verified upstream contract;
+- collision and immutable ID allocation using a verified normative contract;
 - release exclusion of unapproved or invalid records.
 
 ## 10. Explicit exclusions
@@ -118,21 +119,21 @@ This CR:
 - does not accept, reject or defer any candidate;
 - does not allocate canonical IDs or create canonical records;
 - does not change the pinned metamodel schema or OpenDEAM allocation authority;
-- does not authorize Party grounding, Actor/Stakeholder/EcosystemPlatform associations, Value Stream mappings, migration, cutover or production write paths;
+- does not authorize Party grounding, Actor/Stakeholder/EcosystemPlatform associations, Value Streams mappings, migration, cutover or production write paths;
 - preserves OTCHERE Inc as fictional/figurative illustration only.
 
 ## 11. Acceptance criteria
 
-- [ ] Canonical admission is explicitly separated from candidate intake, candidate-corpus disposition, dossier review, record creation and publication.
-- [ ] Minimum evidence, identity distinctness, temporal validity, classification and conflict requirements are defined.
-- [ ] Duplicate and identity-conflict cases fail closed pending attributable resolution.
-- [ ] External references are explicitly separated from canonical identity and Party grounding.
-- [ ] Lifecycle, version-history and non-destructive retirement principles are defined.
-- [ ] Approval authority, evidence of decision and separation of duties are defined.
-- [ ] ID allocation is explicitly deferred pending exact pinned OpenDEAM v0.9.5 contract verification.
-- [ ] Subsequent conformance gates are specified.
-- [ ] No research authorization, candidate disposition, canonical ID or entity is created by this CR.
+- [x] Canonical admission is explicitly separated from candidate intake, candidate-corpus disposition, dossier review, record creation and publication.
+- [x] Minimum evidence, identity distinctness, temporal validity, classification and conflict requirements are defined.
+- [x] Duplicate and identity-conflict cases fail closed pending attributable resolution.
+- [x] External references are explicitly separated from canonical identity and Party grounding.
+- [x] Lifecycle, version-history and non-destructive retirement principles are defined.
+- [x] Approval authority, evidence of decision and separation of duties are defined.
+- [x] ID allocation is deferred pending verification of the pinned upstream contracts; CR-EA-CAT-16 records the verified limitation.
+- [x] Subsequent conformance gates are specified.
+- [x] No research authorization, candidate disposition, canonical ID or entity is created by this CR.
 
 ## 12. Implementation boundary
 
-Policy proposal only. Owner ratification is required before implementation. Subsequent CRs must implement the policy in independently reviewable tranches, beginning with upstream allocation-contract verification and admission decision controls.
+Ratified policy. Implementation proceeds only through separately reviewable CRs. Upstream instance-identity semantics remain unresolved and are a hard gate; this ratification does not authorize local ID generation, real-world research or canonical admission.
