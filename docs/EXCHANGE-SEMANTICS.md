@@ -2,12 +2,12 @@
 
 ## 1. Purpose and perspective
 
-EcosystemActor qualification requires an evidenced relationship involving active value exchange with the reference enterprise. For this catalogue's research context, the reference enterprise is **OTCHERE Inc**.
+EcosystemActor qualification requires an evidenced relationship involving active value exchange with the enterprise defined by an approved research scope. **OTCHERE Inc is a figurative enterprise** used only in hypothetical illustrations; it is not an actual evidence subject.
 
 Exchange direction is expressed from the perspective of the reference enterprise:
 
-- **inbound** — value flows from the external party to OTCHERE Inc;
-- **outbound** — value flows from OTCHERE Inc to the external party.
+- **inbound** — value flows from the external party to the enterprise;
+- **outbound** — value flows from the enterprise to the external party.
 
 Value is not limited to money or physical goods. Depending on the evidenced arrangement, it may include services, products, access, data, information, rights, regulatory decisions, operational outputs or other defined benefits/obligations. A dossier must state what value is exchanged; it must not rely on the word "value" as an unsupported abstraction.
 
@@ -15,7 +15,7 @@ Value is not limited to money or physical goods. Depending on the evidenced arra
 
 ```mermaid
 flowchart LR
-    X["External party"] -->|"Inbound value"| E["OTCHERE Inc\n(reference enterprise)"]
+    X["External party"] -->|"Inbound value"| E["Illustrative enterprise\nOTCHERE Inc (fictional)"]
     E -->|"Outbound value"| X
     X -. "Evidence for each direction" .-> R["Candidate dossier"]
     E -. "Contract / transaction / operational evidence" .-> R
@@ -56,7 +56,7 @@ For each candidate:
 2. Name the exchange arrangement or event, not merely the industry relationship.
 3. Describe each material value item exchanged.
 4. For each item, identify the originating party and receiving party.
-5. Translate the flow into inbound/outbound from OTCHERE Inc's perspective.
+5. Translate the flow into inbound/outbound from the enterprise's perspective.
 6. Cite the source that supports the flow and its temporal validity.
 7. Record unresolved or reciprocal flows separately.
 
@@ -64,7 +64,7 @@ Do not assume that money is the only value, that contract signature proves opera
 
 ## 6. Multiple arrangements and changing direction
 
-One party may have several arrangements with OTCHERE Inc, potentially with different directions and actor kinds. Candidate dossiers should describe each material arrangement distinctly and explain any consolidated classification. Where the arrangements are materially different or contradictory, preserve the distinction for owner review.
+One party may have several arrangements with the enterprise in scope, potentially with different directions and actor kinds. Candidate dossiers should describe each material arrangement distinctly and explain any consolidated classification. Where the arrangements are materially different or contradictory, preserve the distinction for owner review.
 
 Direction can change over time. A party may initially provide services and later receive services, or an arrangement may move from active to historical. Record date ranges and source dates; do not flatten a temporal sequence into an undated assertion.
 
