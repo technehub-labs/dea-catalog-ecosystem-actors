@@ -1,6 +1,6 @@
 # CR-EA-CAT-06 — Figurative Enterprise Scope Correction and Illustrative Scenario Controls
 
-**Status:** Proposed for review  
+**Status:** Implemented — merged via PR #6 on 2026-12-30  
 **Date:** 2026-12-30  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Depends on:** CR-EA-CAT-01 through CR-EA-CAT-05
@@ -33,14 +33,14 @@ This CR does not authorize real-world research against an unspecified enterprise
 
 ## 5. Acceptance criteria
 
-- [ ] Repository references identify OTCHERE Inc as figurative only.
-- [ ] Evidence and research guidance require a separately approved real-world enterprise scope.
-- [ ] EA-RESEARCH-001 is closed to further intake; no search results are treated as enterprise evidence.
-- [ ] Synthetic examples are explicitly hypothetical and use role-based labels.
-- [ ] No illustrative example is stored as a candidate dossier or canonical record.
-- [ ] CR-EA-CAT-05 status and implementation record accurately reflect PR #5.
-- [ ] `CATALOG.yaml` remains unchanged with zero canonical entities and zero candidates.
-- [ ] Existing allocation and catalogue validation workflows pass.
+- [x] Repository references identify OTCHERE Inc as figurative only.
+- [x] Evidence and research guidance require a separately approved real-world enterprise scope.
+- [x] EA-RESEARCH-001 is closed to further intake; no search results are treated as enterprise evidence.
+- [x] Synthetic examples are explicitly hypothetical and use role-based labels.
+- [x] No illustrative example is stored as a candidate dossier or canonical record.
+- [x] CR-EA-CAT-05 status and implementation record accurately reflect PR #5.
+- [x] `CATALOG.yaml` remains unchanged with zero canonical entities and zero candidates.
+- [x] Existing allocation and catalogue validation workflows pass on merge commit `9511822262d355d0f0d194ccd8e5c9f7a6bf5cdf` (post-merge push runs #13).
 
 ## 6. Verification
 
@@ -48,4 +48,4 @@ Review all changed references to OTCHERE Inc and ensure they are explicitly figu
 
 ## 7. Implementation record
 
-Pending review and merge. This CR is a semantic and governance correction; it does not admit or create any EcosystemActor records.
+Implemented through [PR #6](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/pull/6), merged on 2026-12-30. Post-merge `main` verification confirmed that `main` points to merge commit `9511822262d355d0f0d194ccd8e5c9f7a6bf5cdf`; both `validate-allocation` and `validate-catalogue` completed successfully (push run #13). `CATALOG.yaml` remains unchanged with `entities: []`, zero candidates and zero canonical records. The illustrative scenario asset is `docs/ILLUSTRATIVE-EXAMPLES.md`. This CR does not admit or create any EcosystemActor records.
