@@ -40,7 +40,7 @@ Candidate-corpus dispositions under CR-EA-CAT-03 and owner dossier review under 
 A proposed admission dossier must demonstrate all of the following:
 
 - **Subject distinctness:** evidence distinguishes the external party from similarly named parties, subsidiaries, brands, individuals, platforms and intermediaries to the extent material to the claim.
-- **Active exchange:** primary or otherwise authoritative evidence supports an actual value-exchange relationship with the specifically authorized enterprise, not merely a possible, announced, directory-listed, historical-unbounded or future relationship.
+- **Value exchange and temporal state:** primary or otherwise authoritative evidence supports an actual current or historically bounded value-exchange relationship with the specifically identified reference enterprise, not merely a possible, announced, directory-listed, unbounded historical or future relationship. A historical relationship may be admitted only with an evidenced validity interval and a lifecycle state that does not imply current activity.
 - **Temporal validity:** evidence establishes the relevant effective period and supports the lifecycle state requested at admission.
 - **Classification:** the selected actor_kind and each exchange direction are individually reasoned and evidence-backed.
 - **Source quality:** primary evidence is preferred; secondary sources corroborate but do not replace missing authoritative evidence for material claims.

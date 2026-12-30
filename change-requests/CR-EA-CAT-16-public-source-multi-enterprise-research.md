@@ -70,6 +70,7 @@ The five CR-EA-CAT-03 dispositions remain unchanged. Candidate-corpus acceptance
 
 - [ ] Public-source-independent research is distinct from CR-EA-CAT-10 enterprise-authorized research.
 - [ ] CR-EA-CAT-15 canonical admission policy recognizes this public-source programme as an eligible authorization route for public evidence only.
+- [ ] Canonical admission distinguishes current exchange from historically bounded exchange and preserves temporal lifecycle truth.
 - [ ] A bounded programme record is created and its status/validity is machine-checked.
 - [ ] Batch and dossier templates bind to the programme and identify candidate/reference-enterprise relationship context.
 - [ ] Evidence guidance defines E0–E3, independence, corroboration, temporal status and source-quality controls.
