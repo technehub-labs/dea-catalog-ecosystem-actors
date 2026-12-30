@@ -98,9 +98,9 @@ def main() -> int:
             fail(f"{rel}: Research date must be a valid YYYY-MM-DD date", errors)
         scope_file = (ROOT / scope_path_value).resolve()
         try:
-            scope_file.relative_to(ROOT.resolve())
+            scope_file.relative_to(SCOPE_ROOT.resolve())
         except ValueError:
-            fail(f"{rel}: authorization record path escapes repository", errors)
+            fail(f"{rel}: authorization record path must be inside contributions/research-scopes", errors)
             continue
         if not scope_file.is_file():
             fail(f"{rel}: referenced authorization record does not exist: {scope_path_value}", errors)
