@@ -14,7 +14,8 @@
 - Research date: 2026-12-30
 - Research purpose: Identify and assess publicly evidenced external-party exchange relationships
 - Research activity within approved scope: candidate dossier preparation
-- Research source classes used: official public record; public primary; public counterparty statement
+- Research source class: public official and primary sources
+- Permitted research source classes: public primary; official public record; public counterparty statement; public reputable independent secondary source
 - Permitted research source classes: public primary; official public record; public counterparty statement; public reputable independent secondary source
 - Reference enterprise coverage: Government Property Agency; NHS Supply Chain; Havant Borough Council
 
