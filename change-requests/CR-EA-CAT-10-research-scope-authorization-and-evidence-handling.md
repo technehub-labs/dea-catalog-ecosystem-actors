@@ -92,7 +92,8 @@ Candidate research remains subject to CR-EA-CAT-03 after scope approval. Canonic
 - [ ] A public-safe research-scope authorization template is added.
 - [ ] A research batch manifest template binds each batch to the approved scope ID, version and approval reference.
 - [ ] Contribution guidance imposes a hard stop before batch, dossier or evidence creation without effective approved scope.
-- [ ] Candidate dossier template requires scope ID, version, immutable approval reference and research date.\n- [ ] CI validator checks candidate dossiers and batch manifests against approved scope records and rejects confidential evidence classification.
+- [ ] Candidate dossier template requires scope ID, version, immutable approval reference and research date.
+- [ ] CI validator checks candidate dossiers and batch manifests against approved scope records and rejects confidential evidence classification.
 - [ ] Evidence guidance distinguishes public, restricted and confidential handling.
 - [ ] Public dossiers prohibit confidential content, credentials, secrets and personal data.
 - [ ] Restricted evidence can be referenced only by approved non-sensitive locator and custodian where the scope permits it.
