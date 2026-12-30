@@ -21,7 +21,7 @@
 ## Candidate inventory
 
 | Candidate key | Candidate dossier path | External party candidate | Reference enterprise | Intake status | Owner disposition | Notes |
-|---|---|---|---|---|---|
+|---|---|---|---|---|---|---|
 | EA-PUB-001-C001 | EA-PUB-001-C001/README.md | ARCADIS (UK) LIMITED (01093549) | Government Property Agency | reviewed | accept-for-candidate-corpus | Accepted only for the evidenced April 2024 GPA supplier-expenditure relationship; not as framework-counterparty attribution. |
 | EA-PUB-001-C002 | EA-PUB-001-C002/README.md | Tata Consultancy Services (TCS) — legal entity unresolved | Supply Chain Coordination Limited (SCCL), operating as NHS Supply Chain | returned | return-for-evidence | E2 relationship corroborated; TCS contracting/delivering legal entity remains unresolved. |
 | EA-PUB-001-C003 | EA-PUB-001-C003/README.md | Exponential-e Limited (04499567) | Havant Borough Council | deferred | defer | E3 procurement/award and legal-identity evidence; actual service commencement, delivery, acceptance or payment not established. |

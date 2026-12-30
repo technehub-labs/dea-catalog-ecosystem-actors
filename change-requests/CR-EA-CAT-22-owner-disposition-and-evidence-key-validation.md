@@ -55,15 +55,15 @@ CR-EA-CAT-21 was implemented by PR #24 and merged at `5ada2b23143fd032a814e0f3e8
 
 ## 6. Acceptance criteria
 
-- [ ] C001 has a completed, attributable `accept-for-candidate-corpus` disposition bounded to the GPA supplier-expenditure evidence.
-- [ ] C002 has a completed, attributable `return-for-evidence` disposition with an explicit TCS legal-entity evidence requirement.
-- [ ] C003 has a completed, attributable `defer` disposition with an explicit actual-exchange evidence trigger.
-- [ ] Each completed review records reviewer, date, rationale, evidence keys, immutable decision reference and supersession state.
-- [ ] Candidate-governance validation recognizes dossier-specific evidence keys and rejects unknown keys.
-- [ ] Automated tests cover valid and invalid batch-scoped evidence-key references.
-- [ ] EA-PUBLIC-BATCH-001 inventory and summary reflect the three dispositions.
-- [ ] CR-EA-CAT-21 status, checklist and implementation record are reconciled to PR #24 and its exact post-merge runs.
-- [ ] `CATALOG.yaml` remains empty; no canonical IDs or entity records are created.
+- [x] C001 has a completed, attributable `accept-for-candidate-corpus` disposition bounded to the GPA supplier-expenditure evidence.
+- [x] C002 has a completed, attributable `return-for-evidence` disposition with an explicit TCS legal-entity evidence requirement.
+- [x] C003 has a completed, attributable `defer` disposition with an explicit actual-exchange evidence trigger.
+- [x] Each completed review records reviewer, date, rationale, evidence keys, immutable decision reference and supersession state.
+- [x] Candidate-governance validation recognizes dossier-specific evidence keys and rejects unknown keys.
+- [x] Automated tests cover valid and invalid batch-scoped evidence-key references.
+- [x] EA-PUBLIC-BATCH-001 inventory and summary reflect the three dispositions.
+- [x] CR-EA-CAT-21 status, checklist and implementation record are reconciled to PR #24 and its exact post-merge runs.
+- [x] `CATALOG.yaml` remains empty; no canonical IDs or entity records are created.
 - [ ] Catalogue and allocation workflows pass on the PR head and exact merge commit.
 
 ## 7. Implementation record
