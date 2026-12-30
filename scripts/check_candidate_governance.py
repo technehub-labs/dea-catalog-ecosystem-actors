@@ -80,7 +80,7 @@ def validate_dossier_text(document: str, label: str = "candidate dossier") -> li
     decision_reference = field(document, "Decision reference")
     if not missing(decision_reference) and not (
         re.fullmatch(r"[0-9a-fA-F]{40}", decision_reference)
-        or re.fullmatch(r"https://github\\.com/[^/\\s]+/[^/\\s]+/(pull|issues)/[0-9]+", decision_reference)
+        or re.fullmatch(r"https://github\.com/[^/\\s]+/[^/\\s]+/(pull|issues)/[0-9]+", decision_reference)
     ):
         errors.append(f"{label}: Decision reference must be a full commit SHA or GitHub pull-request/issue URL")
 
