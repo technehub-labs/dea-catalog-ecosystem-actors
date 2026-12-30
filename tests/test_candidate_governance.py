@@ -57,6 +57,11 @@ class CandidateGovernanceTests(unittest.TestCase):
         errors = validate_dossier_text(dossier(review_date="30-12-2026"))
         self.assertTrue(any("valid YYYY-MM-DD" in error for error in errors))
 
+    def test_future_review_date_is_rejected(self):
+        future = (date.today() + timedelta(days=1)).isoformat()
+        errors = validate_dossier_text(dossier(review_date=future))
+        self.assertTrue(any("must not be in the future" in error for error in errors))
+
     def test_completed_review_requires_rationale(self):
         errors = validate_dossier_text(dossier(rationale="Not recorded"))
         self.assertTrue(any("requires Rationale" in error for error in errors))
