@@ -1,6 +1,6 @@
 # CR-EA-CAT-19 — Research Batch Extension and Evidence-Quality Controls
 
-**Status:** Proposed for review  
+**Status:** Implemented and merged via PR #21  
 **Date:** 2026-12-30  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Depends on:** CR-EA-CAT-03; CR-EA-CAT-12; CR-EA-CAT-15; CR-EA-CAT-16; CR-EA-CAT-17; CR-EA-CAT-18
@@ -57,16 +57,16 @@ CR-EA-CAT-16 remains a hard prerequisite for canonical instance identity. No loc
 
 ## 7. Acceptance criteria
 
-- [ ] CR-EA-CAT-18 implementation record identifies PR #20, exact merge SHA and successful post-merge workflow runs.
-- [ ] Batch index and manifest identify three dossiers across three real reference enterprises.
-- [ ] C003 names the exact external legal entity and actual reference enterprise.
-- [ ] C003 distinguishes the broader ICT infrastructure/security award from the separate networking call-off.
-- [ ] C003 evidence grade, temporal status and limitations are explicit.
-- [ ] C001 and C002 limitations remain intact; no unsupported identity resolution is introduced.
-- [ ] All three owner dispositions remain pending; no candidate-corpus acceptance is implied.
-- [ ] CATALOG remains empty and no canonical ID is minted.
-- [ ] Both catalogue and allocation workflows pass against the PR head and merge commit.
+- [x] CR-EA-CAT-18 implementation record identifies PR #20, exact merge SHA and successful post-merge workflow runs.
+- [x] Batch index and manifest identify three dossiers across three real reference enterprises.
+- [x] C003 names the exact external legal entity and actual reference enterprise.
+- [x] C003 distinguishes the broader ICT infrastructure/security award from the separate networking call-off.
+- [x] C003 evidence grade, temporal status and limitations are explicit.
+- [x] C001 and C002 limitations remain intact; no unsupported identity resolution is introduced.
+- [x] All three owner dispositions remain pending; no candidate-corpus acceptance is implied.
+- [x] CATALOG remains empty and no canonical ID is minted.
+- [x] Both catalogue and allocation workflows pass against the PR head and merge commit.
 
 ## 8. Implementation record
 
-To be completed after PR merge and exact-commit workflow verification.
+Implemented by [PR #21](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/pull/21), merged to `main` at `cf9f8f03806d18619de06a8d52899f43ebc487b1` on 2026-12-30. Post-merge `validate-catalogue` run [#52707195751](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/actions/runs/52707195751) and `validate-allocation` run [#52707196433](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/actions/runs/52707196433) both passed against that exact merge commit. The three dossiers remain research artifacts with owner disposition pending. `CATALOG.yaml` remains empty. CR-EA-CAT-16 continues to block canonical instance-ID generation and publication.

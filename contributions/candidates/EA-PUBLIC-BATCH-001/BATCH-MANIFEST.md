@@ -16,7 +16,6 @@
 - Research activity within approved scope: candidate dossier preparation
 - Research source class: public official and primary sources
 - Permitted research source classes: public primary; official public record; public counterparty statement; public reputable independent secondary source
-- Permitted research source classes: public primary; official public record; public counterparty statement; public reputable independent secondary source
 - Reference enterprise coverage: Government Property Agency; NHS Supply Chain; Havant Borough Council
 
 ## Candidate inventory
