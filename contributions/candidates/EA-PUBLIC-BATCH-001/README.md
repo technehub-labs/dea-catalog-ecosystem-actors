@@ -5,12 +5,14 @@
 **Authorization:** CR-EA-CAT-17, merged at 13affebed5d36c4184334c51f966bc43f848fcae  
 **Research date:** 2026-12-30
 
-This batch contains two relationship-centred research dossiers involving two real reference enterprises. It is a bounded initial batch, not a census.
+This batch contains three relationship-centred research dossiers involving three real reference enterprises. It is a bounded initial batch, not a census.
 
 ## Dossiers
 
 - [EA-PUB-001-C001 — Arcadis (UK) Limited / Government Property Agency](EA-PUB-001-C001/README.md): E3 public evidence for a professional-services supplier relationship. Pending owner review.
 - [EA-PUB-001-C002 — Tata Consultancy Services / NHS Supply Chain](EA-PUB-001-C002/README.md): E2 public evidence for a five-year IT services relationship. The precise contracting/delivering legal entity remains unresolved; corpus acceptance is blocked pending evidence.
+
+- [EA-PUB-001-C003 — Exponential-e Limited / Havant Borough Council](EA-PUB-001-C003/README.md): E3 evidence for an ICT infrastructure/security supplier relationship and a separately identified IT networking call-off; exact supplier legal entity confirmed by the official award notice and Companies House. Current service delivery is not independently audited. Pending owner review.
 
 ## Governance state
 

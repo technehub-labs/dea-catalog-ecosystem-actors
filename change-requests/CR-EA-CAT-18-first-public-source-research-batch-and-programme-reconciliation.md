@@ -1,6 +1,6 @@
 # CR-EA-CAT-18 — First Public-Source Research Batch and Programme-State Reconciliation
 
-**Status:** Proposed for review  
+**Status:** Implemented and merged via PR #20  
 **Date:** 2026-12-30  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Depends on:** CR-EA-CAT-03; CR-EA-CAT-12; CR-EA-CAT-15; CR-EA-CAT-16; CR-EA-CAT-17
@@ -58,7 +58,7 @@ CR-EA-CAT-16 remains a hard prerequisite for canonical instance identity. No loc
 
 ## 7. Acceptance criteria
 
-- [ ] CR-EA-CAT-17 is recorded as merged/ratified with exact merge SHA and successful post-merge workflow references.
+- [x] CR-EA-CAT-17 is recorded as merged/ratified with exact merge SHA and successful post-merge workflow references.
 - [ ] Programme authorization reference no longer says it is subject to merge.
 - [ ] Catalogue README accurately describes the effective public-source programme and current candidate/canonical posture.
 - [ ] Batch manifest binds to the active programme and exact programme commit.
@@ -71,4 +71,4 @@ CR-EA-CAT-16 remains a hard prerequisite for canonical instance identity. No loc
 
 ## 8. Implementation record
 
-To be completed after merge and exact-commit workflow verification.
+Implemented by [PR #20](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/pull/20), merged to `main` at `9cfedacaf8e3d4392225432aab21d8ef4b079ade` on 2026-12-30. Post-merge `validate-catalogue` run [#52703527605](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/actions/runs/52703527605) and `validate-allocation` run [#52703528178](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/actions/runs/52703528178) both passed against the exact merge commit. The two dossiers remain research artifacts with owner disposition pending. `CATALOG.yaml` remains empty. CR-EA-CAT-16 continues to block canonical instance-ID generation and publication.
