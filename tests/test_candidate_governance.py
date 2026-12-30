@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from check_candidate_governance import DISPOSITIONS, validate_dossier_text
 from check_research_scope import effective_period, status_transition_allows
-from datetime import date
+from datetime import date, timedelta
 
 
 def dossier(status="completed", disposition="accept-for-candidate-corpus",
@@ -84,7 +84,7 @@ class CandidateGovernanceTests(unittest.TestCase):
     def test_suspended_scope_allows_only_pre_transition_historical_activity(self):
         today = date.today()
         transition = today.isoformat()
-        self.assertTrue(status_transition_allows("suspended", transition, today.replace(day=max(1, today.day - 1))))
+        self.assertTrue(status_transition_allows("suspended", transition, today - timedelta(days=1)))
         self.assertFalse(status_transition_allows("suspended", transition, today))
         self.assertFalse(status_transition_allows("suspended", "", today))
         self.assertFalse(status_transition_allows("suspended", "2999-12-31", today))
