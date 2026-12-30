@@ -1,14 +1,25 @@
 # EcosystemActor Candidate Dossier Template
 
-> Copy this file into `contributions/candidates/<batch-id>/<candidate-key>/README.md`. Replace every bracketed instruction. Do not create an entity YAML record or canonical ID.
+Copy this file into contributions/candidates/<batch-id>/<candidate-key>/README.md only after the referenced research scope has an approved authorization record. Do not create an entity YAML record or canonical ID.
 
-## Research identity
+## Research authorization
 
-- Batch ID: [batch identifier]
+- Approved research scope ID: [scope identifier]
+- Authorization record path: [path under contributions/research-scopes/]
+- Authorization version / commit: [immutable version or commit]
+- Scope status at research start: [must be approved]
+- Approved enterprise subject: [exactly as identified in scope record]
+- Research batch ID: [batch identifier]
 - Candidate key: [batch-local key, e.g. EA-CAND-0001; not a canonical ID]
+- Researcher and date: [attributable actor; YYYY-MM-DD]
+- Research activity within approved scope: [specific permitted activity]
+
+Gate: if the scope record is absent, not approved, expired, suspended, withdrawn or does not cover this activity, do not conduct research or create this dossier.
+
+## Candidate research identity
+
 - Candidate name as evidenced: [name]
 - Known aliases / legal names: [evidence-backed values or Unknown]
-- Researcher and date: [attributable actor; YYYY-MM-DD]
 - Temporal scope: [current, historical interval, or unresolved]
 
 ## Proposed EcosystemActor classification
@@ -22,16 +33,18 @@
 
 ## Evidence register
 
-| Evidence key | Claim supported | Source title / publisher | Source type | Artifact URL or repository path | Published/effective date | Retrieved date | Exact locator (page, section, field, commit, etc.) | Integrity reference |
-|---|---|---|---|---|---|---|---|---|
-| E-01 | [claim] | [source] | [primary / official / secondary] | [reference] | [date or Unknown] | [YYYY-MM-DD] | [locator] | [checksum or N/A] |
+| Evidence key | Claim supported | Source title / publisher | Source type | Evidence class | Artifact URL or approved locator | Published/effective date | Retrieved date | Exact locator | Integrity reference | Access / handling restriction |
+|---|---|---|---|---|---|---|---|---|---|---|
+| E-01 | [claim] | [source] | [primary / official / secondary] | [public / restricted] | [public URL or approved non-sensitive locator] | [date or Unknown] | [YYYY-MM-DD] | [page, section, field, clause reference] | [checksum or N/A] | [public or approved access condition] |
+
+Do not include confidential evidence, credentials, personal data, restricted source content, or copies of restricted artefacts in this public dossier. Confidential evidence is inadmissible to this public-repository workflow. Restricted evidence may be referenced only by an owner-approved, non-sensitive locator where the scope authorization explicitly permits its use and identifies the access control. If no safe locator is approved, do not cite or use that evidence in this public dossier.
 
 ## Semantic boundary review
 
 - Actor overlap: [none / possible / evidenced; explain]
 - Stakeholder overlap: [none / possible / evidenced; explain]
 - EcosystemPlatform overlap: [none / possible / evidenced; explain]
-- Party / DigitalIdentity: **Unresolved unless separately grounded under its own authority.**
+- Party / DigitalIdentity: Unresolved unless separately grounded under its own authority.
 - Possible duplicate dossiers or records: [keys/IDs and evidence, or None identified]
 - Relationship hypotheses: [describe as hypotheses only, or None]
 
@@ -44,9 +57,10 @@
 
 ## Provenance
 
-- Search method and sources searched: [reproducible description]
-- Original artifact locations: [references]
-- Retained artifact checksums: [values or Not retained, with reason]
+- Search method and sources searched: [reproducible description within approved scope]
+- Original artifact locations: [public URLs or approved non-sensitive locators]
+- Retained public artifact checksums: [values or Not retained, with reason]
+- Restricted evidence reference and access owner: [approved non-sensitive locator and custodian, or None]
 - Superseded evidence: [references; never overwrite history]
 
 ## Owner review
@@ -54,8 +68,8 @@
 - Reviewer: [name / role]
 - Review date: [YYYY-MM-DD]
 - Disposition: [accept-for-candidate-corpus | return-for-evidence | defer | reject-out-of-scope | duplicate-review]
-- Rationale: [specific findings against CR-EA-CAT-03]
+- Rationale: [specific findings against CR-EA-CAT-03 and approved scope]
 - Conditions / follow-up: [actions and owner]
 - Evidence reviewed: [evidence keys and references]
 
-**Disposition effect:** this dossier is a research artifact only. Acceptance does not create an entity, allocate a canonical ID, confirm Party identity, approve relationships or authorize migration.
+Disposition effect: this dossier is a research artifact only. Acceptance does not create an entity, allocate a canonical ID, confirm Party identity, approve relationships or authorize migration.
