@@ -5,7 +5,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from check_candidate_governance import DISPOSITIONS, validate_dossier_text
-from check_research_scope import effective_period, status_transition_allows
+from check_research_scope import date_within_period, effective_period, status_transition_allows
 from datetime import date, timedelta
 
 
