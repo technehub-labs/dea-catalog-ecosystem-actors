@@ -71,9 +71,18 @@ def validate_dossier_text(document: str, label: str = "candidate dossier") -> li
 
     review_date = field(document, "Review date")
     try:
-        date.fromisoformat(review_date)
+        parsed_review_date = date.fromisoformat(review_date)
+        if parsed_review_date > date.today():
+            errors.append(f"{label}: Review date must not be in the future")
     except ValueError:
         errors.append(f"{label}: Review date must be a valid YYYY-MM-DD date")
+
+    decision_reference = field(document, "Decision reference")
+    if not missing(decision_reference) and not (
+        re.fullmatch(r"[0-9a-fA-F]{40}", decision_reference)
+        or re.fullmatch(r"https://github\\.com/[^/\\s]+/[^/\\s]+/(pull|issues)/[0-9]+", decision_reference)
+    ):
+        errors.append(f"{label}: Decision reference must be a full commit SHA or GitHub pull-request/issue URL")
 
     keys = evidence_keys(document)
     reviewed = field(document, "Evidence reviewed")
