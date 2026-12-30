@@ -2,130 +2,74 @@
 
 ## 1. Purpose
 
-This guide operationalises the evidence and review controls established by CR-EA-CAT-03, subject to the prior research-scope authorization gate in CR-EA-CAT-10. It applies to candidate research concerning a separately identified real enterprise only where an approved, effective scope record covers the work. OTCHERE Inc is figurative only and may appear only in explicitly fictional examples; it is not an actual enterprise or evidence subject.
+This guide operationalises evidence and review controls for EcosystemActor candidate research. It supports the independent public-source route under CR-EA-CAT-17 and the separately enterprise-authorized route under CR-EA-CAT-10. A candidate dossier is a traceable research argument, not a canonical entity record, Party identity assertion or claim that the candidate corpus is complete.
 
-A candidate dossier is a traceable research argument. It is not a canonical entity record, a Party identity assertion or a claim that the candidate corpus is complete.
+OTCHERE Inc is fictional only and may appear in hypothetical examples; it is never a real reference enterprise or evidence subject.
 
-## 2. Mandatory authorization gate
+## 2. Authorization route
 
-Before research collection begins, the researcher must verify that:
+Before research begins, select exactly one route:
 
-1. A scope record exists under contributions/research-scopes/<scope-id>/.
-2. Its status is approved, with an attributable decision by the accountable enterprise authority or explicitly delegated authority.
-3. The approval evidence is resolvable and immutable or otherwise auditable.
-4. Its effective period includes the research date.
-5. The actual enterprise subject, included entities, purpose, temporal coverage, permitted activities and source classes cover the proposed work.
-6. Evidence-handling, privacy, contractual and publication restrictions are understood and can be followed.
+1. Public-source-independent: programme EA-PUBLIC-RESEARCH-001 is active and effective. Only lawfully accessible public sources may be used. The programme authorizes the research method, not any named enterprise.
+2. Enterprise-authorized: a scope record under contributions/research-scopes has an attributable approved decision by the actual enterprise's accountable authority or delegated authority, and is effective for the work. This route is mandatory for internal, restricted, confidential or other non-public evidence.
 
-A missing, draft, proposed, rejected, suspended, expired or withdrawn scope is a hard stop. Do not start research, create candidate dossiers, populate batch inventories or collect candidate evidence under such a scope. A scope change that materially alters the enterprise perimeter, purpose, source permissions, temporal boundary or handling conditions requires renewed approval before affected work continues.
+Do not use the public route to bypass access controls or source terms. Do not require a separate enterprise permission merely to review genuinely public statements, procurement notices, regulatory filings or case studies. If source status or permitted use is uncertain, exclude it unless the enterprise-authorized route explicitly permits it.
 
-Repository access, a catalogue owner's preference, an illustrative example, a previous research batch, or a candidate disposition does not constitute enterprise authorization. OTCHERE Inc must never be entered as the actual enterprise subject.
+## 3. Evidence hierarchy and quality
 
-## 3. Evidence hierarchy
+Prefer authoritative, direct evidence for the exact claim:
+1. Public procurement/contract award notices, regulatory filings and official registers.
+2. Public statements by the reference enterprise or external party, including customer/supplier announcements and published case studies.
+3. Public delivery/partner disclosures and formal project references.
+4. Reputable independent reporting and analysis as corroboration.
 
-Prefer evidence in this order, subject to lawful access, relevance, scope authorization and source integrity:
+A vendor-authored case study is primary evidence of what the vendor claims, but should be corroborated by independent provenance where feasible. Syndicated copies or articles repeating the same announcement are not independent corroboration. Product pages, service descriptions, capabilities, assets, expertise, directories and market prominence are discovery leads only; they do not prove a relationship.
 
-1. Primary enterprise records — authoritative contracts, procurement records, billing, delivery, service, transaction, regulatory or operational systems that can appropriately be cited.
-2. Primary contractual or transactional artefacts — executed agreements, purchase orders, invoices, delivery/acceptance records, licences, formal filings and transaction records.
-3. Official statements and registers — statements or registers issued by the external party or competent authority, where they directly support the relevant claim.
-4. Reputable secondary sources — independent reporting or analysis used as corroboration, not as a substitute where primary evidence is reasonably available.
+Use these evidence grades:
 
-A public website, search result snippet, generic directory, unsourced spreadsheet, company profile or product description does not establish active exchange by itself. Evidence hierarchy does not override the permitted source classes in the approved scope.
+| Grade | Meaning | Review treatment |
+|---|---|---|
+| E0 | Discovery lead only; no specific enterprise exchange established | Not eligible for candidate-corpus acceptance |
+| E1 | One attributable public source asserts a specific relationship | Provisional; return for corroboration or defer |
+| E2 | Independent source or counterparty/official record corroborates the material relationship claim | May be considered for candidate-corpus acceptance after semantic review |
+| E3 | Multiple independent sources, or authoritative counterparty/procurement/regulatory evidence plus corroboration, support identity, exchange and temporal status | May be considered for candidate-corpus acceptance after semantic review |
 
-## 4. Evidence classification and handling
+Evidence grades are not reputation scores. Explain the independence and limitations of each source. Do not invent numeric confidence.
 
-Every evidence item must be classified before it is cited or retained in the repository:
+## 4. Claim-to-evidence mapping
 
-| Evidence class | Public-repository treatment |
+Every material assertion maps to one or more evidence entries. Record stable dossier-local evidence key; exact claim supported; title, publisher and source type; evidence class; resolvable public URL or approved non-sensitive locator; publication date and event/validity date separately; retrieval date and exact locator; source independence and integrity reference where appropriate; limitations, contradictions and what the source does not establish.
+
+Do not silently equate publication date with relationship start date. Do not infer current activity from a historical announcement or contract. Record last verification and temporal status.
+
+## 5. Relationship and identity qualification
+
+Each dossier identifies one external party candidate and one actual reference enterprise, plus the specific relationship proposition. Assess inbound/outbound direction from the reference enterprise perspective independently. Distinguish legal entity, parent, subsidiary, trading name, consortium, reseller, prime contractor and subcontractor. Do not attribute a contract or delivery role to a related company without evidence.
+
+A candidate may be a provider, vendor, supplier, customer, partner, regulator or platform operator only where the relevant normative actor_kind and exchange are supported. An organisation's products, assets, services or sector experience do not establish the exchange. The same organisation can be a candidate in one relationship and a reference enterprise in another; contextual roles are not separate canonical identities.
+
+## 6. Evidence classification and handling
+
+| Evidence class | Treatment |
 |---|---|
-| Public | May cite a resolvable public source and retain only material permitted by its licence, terms and scope authorization. |
-| Restricted | Do not copy or upload source content. Cite only an owner-approved, non-sensitive locator, custodian/access owner and handling restriction where the scope explicitly permits it. |
-| Confidential | Excluded from this public-repository workflow. Do not upload, quote, summarize sensitive contents, expose metadata that itself is confidential, or use it as dossier evidence under this workflow. A separate enterprise-controlled process would require its own authorization and is outside this CR. |
+| Public | Cite subject to applicable law, source terms, copyright/database rights and attribution/quotation limits. |
+| Restricted | Only under a separately approved enterprise scope; never copy source content into this public repository. Use an approved non-sensitive locator and custodian only where explicitly permitted. |
+| Confidential | Excluded from this public-source workflow and public repository. |
 
-Credentials, secrets, personal data, special-category data and private contact details must not be placed in public dossiers. Do not collect personal data merely because it appears in a source. If a public source contains personal data, cite only what is necessary and lawful, minimize it, and do not reproduce the personal data in the dossier. If lawful basis, minimization or publication safety is uncertain, stop and obtain the required enterprise/privacy review.
+Do not use credentials, bypass access controls, use leaked/private material, bulk scrape or circumvent source restrictions. Do not collect personal data merely because it is available. If public status, lawful use, privacy or publication safety is uncertain, stop and exclude the source.
 
-Restricted evidence is usable only where the approved scope names the permitted source class, access custodian and non-sensitive locator mechanism. If the researcher cannot cite a safe locator without disclosing restricted information, the item must not be used in the public dossier.
+## 7. Corroboration and contradiction
 
-## 5. Claim-to-evidence mapping
+Corroboration should have independent provenance. Record which claim each source strengthens, source independence, contradictions in dates/names/status/role, promotional bias, missing primary evidence and unresolved identity ambiguity. A press release republished by multiple outlets remains one underlying source. Use duplicate-review where overlapping identities or dossiers may exist.
 
-Every material assertion must map to one or more evidence entries. Each entry should record:
+## 8. Temporal validity
 
-| Attribute | Required content |
-|---|---|
-| Evidence ID | Stable dossier-local reference |
-| Claim supported | Exact proposition the source is used to support |
-| Title and publisher | Source title and issuing/publishing body |
-| Source type | Contract, transaction, official registry, enterprise record, announcement, reporting, etc. |
-| Evidence class | Public or restricted |
-| URL or approved locator | Resolvable public source or owner-approved non-sensitive restricted reference |
-| Publication/effective date | Date of source or the event's effective period |
-| Retrieval date | Date the researcher accessed the source |
-| Exact locator | Clause, page, section, transaction reference or other precise locator that is safe to disclose |
-| Integrity reference | Commit, immutable URL, checksum or other reproducibility reference where permitted |
-| Limitations | What the source does not establish, uncertainty, scope and access constraints |
+For every relationship claim record start date (if established), end date (if established), documented-active/historical/planned/terminated/unresolved status, last verification date and whether the source is contemporaneous or retrospective. Historical evidence establishes historical relationship only; it does not establish current activity.
 
-A dossier must distinguish source publication date from the date of the relationship or event. Do not silently treat one as the other. Do not publish hashes or metadata if those values themselves reveal confidential information.
+## 9. Research discipline and dispositions
 
-## 6. Corroboration and contradiction
+A batch may cover multiple enterprises and candidates, but each dossier must identify its relationship context. Record search window, source classes, query themes, inclusion/exclusion criteria and known gaps. A bounded search is not a complete census.
 
-Corroboration should increase confidence in a claim, not merely repeat the same underlying announcement. Where possible, use sources with independent provenance.
+Use only CR-EA-CAT-03 dispositions: accept-for-candidate-corpus, return-for-evidence, defer, reject-out-of-scope, duplicate-review. Under the public-source route, E0 cannot be accepted; E1 must be returned or deferred; E2/E3 may be considered after semantic review. A completed disposition requires reviewer, date, rationale, evidence keys reviewed and immutable decision reference.
 
-Record corroborating evidence and which claim it strengthens; contradictions, including differences in dates, legal names, status or exchange description; missing primary evidence and the reason it is unavailable; source limitations, including promotional bias or indirect reporting; and unresolved ambiguity about distinct parties, subsidiaries, trading names or intermediaries.
-
-Do not resolve identity ambiguity by selecting the most familiar name. Keep candidate keys dossier-local and use the duplicate-review disposition when needed.
-
-## 7. Temporal validity
-
-For every relationship claim, record the best-supported validity period:
-- start date, if established;
-- end date, if established;
-- whether the relationship is active, historical, planned, speculative or unknown;
-- date of last verification;
-- whether the source is contemporaneous or retrospective.
-
-If the current status cannot be verified, say so. An old contract or historical transaction may establish a historical relationship, but it does not establish that the relationship remains active today.
-
-## 8. Research discipline and illustrative use
-
-A real-world candidate research batch must name and define its actual enterprise scope before evidence collection begins, and must reference the approved scope ID and version in its batch manifest and every dossier.
-
-OTCHERE Inc may be used in fictional examples with role-based labels such as “Illustrative Supplier A”. Such examples must be explicitly marked hypothetical and kept outside candidate inventories, candidate dispositions and canonical catalogue records. Never imply that OTCHERE Inc has actual suppliers, customers, partners, regulators, platforms or competitors.
-
-Do not place credentials, personal data, confidential commercial material or restricted enterprise records into public repository dossiers. For restricted evidence in an approved real-world scope, record only an owner-approved non-sensitive reference and access limitation.
-
-## 9. Review dispositions
-
-Use only the CR-EA-CAT-03 dispositions:
-
-| Disposition | Meaning |
-|---|---|
-| accept-for-candidate-corpus | Sufficiently supported for inclusion in the research candidate corpus; not canonical approval |
-| return-for-evidence | Potentially in scope, but evidence or claim mapping is insufficient |
-| defer | Unresolved timing, identity, scope or dependency prevents a decision |
-| reject-out-of-scope | Evidence does not support EcosystemActor scope or the candidate is outside scope |
-| duplicate-review | Possible duplicate or overlapping identity requires separate review |
-
-Each disposition needs a rationale, reviewer/owner attribution, date and any conditions or follow-up actions. Acceptance for the candidate corpus does not allocate a canonical ID and must not be represented as catalogue admission. A disposition cannot cure absent or invalid scope authorization.
-
-## 10. Candidate dossier review lifecycle
-
-Each dossier declares `Owner review status` as `pending` or `completed`. Pending dossiers have no disposition. A completed review must use exactly one CR-EA-CAT-03 disposition and record reviewer, ISO review date, rationale, evidence keys reviewed and an immutable decision reference. The validator confirms that every reviewed evidence key exists in the dossier evidence register. Superseded decisions remain recoverable in Git history and are explicitly referenced; do not erase or silently replace review history. A completed disposition is a research-governance decision only and never a canonical admission decision.
-
-## 11. Batch controls and reproducibility
-
-Each authorized research batch must include:
-- approved scope ID, version, immutable approval reference and validity check;
-- batch manifest and scope statement;
-- candidate inventory with dossier-local keys;
-- source register with retrieval dates and immutable references/checksums where safe and permitted;
-- evidence-class and access-handling classification;
-- exclusion log;
-- overlap and ambiguity register;
-- owner dispositions and unresolved questions;
-- reproducibility note describing search boundaries, methods and known gaps.
-
-A bounded search is not evidence of completeness. State the sectors, source classes, time window, search terms or other practical limits used. Preserve excluded candidates and reasons sufficiently to avoid repeating the same unsupported assumptions, subject to the same evidence-handling restrictions.
-
-## 12. Separation of governance stages
-
-Candidate research and owner review do not authorize canonical EcosystemActor record creation or ID allocation; Party identity resolution or persistence; Actor, Stakeholder or EcosystemPlatform associations; Value Stream performer or stage-actor mappings; schema changes, migration, cutover or production write paths. Those activities require their own explicit change requests, authority and conformance gates.
+Candidate-corpus acceptance is not canonical admission. Under ratified CR-EA-CAT-15, public-source evidence may support a later canonical admission only when collected under the active CR-EA-CAT-17 programme and when all other admission gates are met. Under CR-EA-CAT-15, public-source evidence may support a later canonical admission only when collected under the active CR-EA-CAT-17 public-source programme and when all other admission gates are met. It does not allocate an ID, establish Party identity, authorize Actor/Stakeholder/EcosystemPlatform/Value Stream associations or permit production integration. Those require separate CRs and approval gates.
