@@ -96,6 +96,17 @@ def main() -> int:
             fail(f"{rel}: scope status at research start must be approved", errors)
         if not research_date:
             fail(f"{rel}: Research date must be a valid YYYY-MM-DD date", errors)
+        batch_manifest = path.parents[1] / "BATCH-MANIFEST.md"
+        if not batch_manifest.is_file():
+            fail(f"{rel}: batch manifest is required at {batch_manifest.relative_to(ROOT)}", errors)
+        else:
+            batch_text = batch_manifest.read_text(encoding="utf-8")
+            if field(batch_text, "Approved research scope ID") != scope_id:
+                fail(f"{rel}: batch manifest scope ID does not match dossier", errors)
+            if field(batch_text, "Scope status at batch creation").lower() != "approved":
+                fail(f"{rel}: batch manifest must record approved scope status", errors)
+            if field(batch_text, "Research date") != field(text, "Research date"):
+                fail(f"{rel}: batch and dossier research dates must match", errors)
         scope_file = (ROOT / scope_path_value).resolve()
         try:
             scope_file.relative_to(SCOPE_ROOT.resolve())
@@ -116,6 +127,10 @@ def main() -> int:
             fail(f"{rel}: referenced scope ID does not match scope record", errors)
         if decision != "approved":
             fail(f"{rel}: referenced scope has no approved decision", errors)
+        if scope_version and field(scope_text, "Version") not in scope_version:
+            fail(f"{rel}: authorization version/commit does not identify the referenced scope version", errors)
+        if field(scope_text, "Enterprise legal / operating name").lower() != field(text, "Approved enterprise subject").lower():
+            fail(f"{rel}: dossier enterprise subject does not match approved scope", errors)
         if research_date and start and research_date < start:
             fail(f"{rel}: research date precedes scope effective date", errors)
         if research_date and end and research_date > end:
