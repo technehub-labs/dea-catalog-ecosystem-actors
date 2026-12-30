@@ -52,7 +52,7 @@ def status_transition_allows(status: str, transition_value: str, research_date):
 
 def date_within_period(research_date, period: str):
     start, end = effective_period(period)
-    return bool(research_date and start and end and start <= research_date <= end and research_date <= date.today())
+    return bool(research_date and start and end and start <= end and start <= research_date <= end and research_date <= date.today())
 
 
 def report(errors: list[str], path: Path, message: str) -> None:
@@ -70,9 +70,7 @@ def main() -> int:
         decision = field(text, "Decision").lower()
         enterprise = field(text, "Enterprise legal / operating name")
         period = field(text, "Effective from / until")
-        dates = re.findall(r"\d{4}-\d{2}-\d{2}", period)
-        start = parse_date(dates[0]) if dates else None
-        end = parse_date(dates[1]) if len(dates) > 1 else None
+        start, end = effective_period(period)
 
         if placeholder(scope_id):
             report(errors, path, "missing Scope ID")
@@ -163,9 +161,7 @@ def main() -> int:
         if field(scope_text, "Enterprise legal / operating name").lower() != enterprise.lower():
             report(errors, path, "enterprise subject does not match approved scope")
         period = field(scope_text, "Effective from / until")
-        dates = re.findall(r"\d{4}-\d{2}-\d{2}", period)
-        start = parse_date(dates[0]) if dates else None
-        end = parse_date(dates[1]) if len(dates) > 1 else None
+        start, end = effective_period(period)
         if not start or not end:
             report(errors, path, "referenced approved scope must have explicit effective start and end dates")
         elif not date_within_period(research_date, period):
