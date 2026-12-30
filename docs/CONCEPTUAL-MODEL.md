@@ -70,7 +70,7 @@ Qualification is relational and contextual, not intrinsic. An organisation is no
 For a real-world enterprise scope, each candidate assessment must establish:
 
 1. The external party can be distinguished sufficiently for research purposes.
-2. A specific exchange relationship with OTCHERE Inc is evidenced.
+2. A specific exchange relationship with the approved enterprise scope is evidenced.
 3. The evidence supports an active or historically bounded exchange, rather than a speculative, planned or merely possible relationship.
 4. The proposed actor kind is supported by the nature of that relationship.
 5. Each asserted exchange direction is supported independently.
