@@ -1,6 +1,6 @@
 # CR-EA-CAT-07 — Post-Merge Governance Reconciliation for CR-EA-CAT-06
 
-**Status:** Proposed for review  
+**Status:** Implemented — merged via PR #7 on 2026-12-30  
 **Date:** 2026-12-30  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Depends on:** CR-EA-CAT-06
@@ -32,11 +32,11 @@ This bookkeeping correction does not change entity semantics, schemas, allocatio
 
 ## 5. Acceptance criteria
 
-- [ ] CR-EA-CAT-06 status and implementation record reflect PR #6.
-- [ ] CR-EA-CAT-06 acceptance checklist reflects the verified implementation.
-- [ ] Change-request register lists CR-EA-CAT-06 as implemented and CR-EA-CAT-07 as proposed.
-- [ ] No canonical entity or candidate data is added or changed.
+- [x] CR-EA-CAT-06 status and implementation record reflect PR #6.
+- [x] CR-EA-CAT-06 acceptance checklist reflects the verified implementation.
+- [x] Change-request register lists CR-EA-CAT-06 as implemented and CR-EA-CAT-07 as proposed.
+- [x] No canonical entity or candidate data is added or changed.
 
 ## 6. Implementation record
 
-Pending review and merge. This CR is limited to post-merge governance reconciliation.
+Implemented through [PR #7](https://github.com/technehub-labs/dea-catalog-ecosystem-actors/pull/7), merged on 2026-12-30. Merge commit: `0d93a4c8c45419540cd235c1b4983f66f1a4a5ad`. Post-merge push workflow run #15 completed successfully for `validate-allocation` and `validate-catalogue`. `main` points to the merge commit; `CATALOG.yaml` remains empty. This CR is limited to post-merge governance reconciliation.
