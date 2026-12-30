@@ -1,68 +1,117 @@
 # Ecosystem Actor Catalogue
 
-> The governed catalogue of external parties that actively exchange value with the enterprise.
+> The governed catalogue of external parties that have an evidenced relationship involving active value exchange with a reference enterprise.
 
 **Layer:** L1 — Ecosystem & Value Network · **Entity:** `dea:entity-ecosystem-actor` · **Alias:** `EA` · **Building block:** `L1-external-parties`  
+**Catalogue identifier:** `urn:opendea:catalog:ecosystem-actors`  
 **Normative sources:** [DEA Metamodel](https://github.com/technehub-labs/dea-metamodel) · [OpenDEAM root model](https://github.com/technehub-labs/dea-architecture-framework)  
-**Accountable catalogue owner:** Emmanuel A. Otchere
+**Accountable catalogue owner:** Emmanuel A. Otchere  
+**Reference enterprise for the current research programme:** OTCHERE Inc
 
-## Purpose
+## Purpose and architectural position
 
-This repository is the authoritative instance catalogue for **EcosystemActor** records: external parties whose relationship with the enterprise includes active value exchange. The semantic category includes customers, suppliers, partners, regulators and competitors, subject to the normative `actor_kind` vocabulary and evidence-based admission.
+This repository is the authoritative instance catalogue for **EcosystemActor** records: external parties whose relationship with the reference enterprise includes evidenced active or historically bounded value exchange. It provides stable, governed references for enterprise architects, business analysts, governance stewards, catalogue contributors and machine consumers.
 
-It provides architects, analysts, governance stewards and machine consumers with stable, versioned references for the enterprise's external value network.
+EcosystemActor is an L1 ecosystem and value-network entity. It describes an external participant relative to an enterprise; it is not a generic organisation directory, a party-identity registry, a process actor register or a platform inventory. The repository projects the normative DEA Metamodel contract into a governed catalogue with evidence, provenance, review and lifecycle controls.
 
-## Semantic boundary
+For the current candidate-research programme, **OTCHERE Inc is the reference enterprise**. This fixes the context for assessing enterprise-relative exchange. It does not assert any relationship between OTCHERE Inc and a named external party. Each candidate requires its own attributable evidence.
 
-| Concept | Distinction |
-|---|---|
-| **Actor** | Agency or participation in an action. An EcosystemActor may also be represented by an Actor, but that association must be explicit and evidenced. |
-| **Stakeholder** | A party affected by or engaged with the enterprise, including parties without active value exchange. |
-| **EcosystemPlatform** | A standing multi-sided structure hosted by the enterprise, not a participant record. |
-| **Party / DigitalIdentity** | Identity and representation are governed separately. This catalogue does not mint Party identities or infer them from names, external references, archetypes or relationships. |
+## Conceptual model
 
-A real-world party may have multiple semantic capacities, but this does not make the catalogue records interchangeable. The catalogue must not duplicate records from Actors, Stakeholders or Ecosystem Platforms.
+An EcosystemActor assessment keeps five concerns distinct:
+
+1. **External party** — the external participant being researched.
+2. **Actor kind** — customer, supplier, partner, regulator, platform or competitor.
+3. **Exchange direction** — inbound and/or outbound from the reference enterprise's perspective.
+4. **Evidence and temporal context** — the sources, claims, validity period, limitations and contradictions.
+5. **Governance disposition** — the current research and owner-review decision.
+
+```mermaid
+flowchart LR
+    E["Reference enterprise\nOTCHERE Inc"] <-->|"Evidenced value exchange\ninbound and/or outbound"| X["External party"]
+    X --> K["actor_kind"]
+    X --> D["exchange_directions"]
+    X --> P["Evidence · provenance\nvalidity · review"]
+    X -. "separate identity concern" .-> I["Party / DigitalIdentity"]
+    X -. "separate association" .-> A["Actor"]
+    X -. "separate concern" .-> S["Stakeholder"]
+    X -. "not the participant" .-> M["EcosystemPlatform"]
+```
 
 ## Normative contract
 
-The source contract is [`schemas/entities/ecosystem-actor.json`](https://github.com/technehub-labs/dea-metamodel/blob/main/schemas/entities/ecosystem-actor.json), metamodel version 1.0.0. The catalogue schema adds only instance-level evidence, provenance and governance controls.
+The source contract is `schemas/entities/ecosystem-actor.json` in [DEA Metamodel](https://github.com/technehub-labs/dea-metamodel/blob/v1.0.0/schemas/entities/ecosystem-actor.json), metamodel version 1.0.0. The catalogue schema adds instance-level evidence, provenance and governance controls; it does not widen normative semantics.
 
-- `actor_kind`: customer, supplier, partner, regulator, platform or competitor.
-- `exchange_directions`: inbound and/or outbound.
-- `external_references`: identifiers in external systems only; never substitutes for the canonical OpenDEA ID or proof of Party identity.
+- `actor_kind`: `customer`, `supplier`, `partner`, `regulator`, `platform` or `competitor`.
+- `exchange_directions`: `inbound` and/or `outbound`, assessed independently of actor kind.
+- `external_references`: identifiers in external systems only; never substitutes for canonical OpenDEA identity or proof of Party identity.
+- Canonical identity and lifecycle authority remain with OpenDEAM and the governed catalogue release process.
+
+## Semantic boundaries
+
+| Concept | Distinction |
+|---|---|
+| **Actor** | Agency or participation in an action. Any association with an EcosystemActor must be explicit, evidenced and separately governed. |
+| **Stakeholder** | A party affected by or engaged with the enterprise, including parties without active value exchange. |
+| **EcosystemPlatform** | A standing multi-sided platform construct, not the external party operating or providing a platform. |
+| **Party / DigitalIdentity** | Identity and representation are governed separately. Names, domains, addresses and external references do not establish Party identity. |
+
+A real-world party may have multiple semantic capacities, but the catalogue records and relationships are not interchangeable. Do not create duplicate records or implied cross-catalogue associations to make concepts appear symmetrical.
+
+## Knowledge assets
+
+| Asset | Purpose |
+|---|---|
+| [Conceptual Model](docs/CONCEPTUAL-MODEL.md) | Entity purpose, conceptual structure, enterprise-relative qualification and semantic boundaries |
+| [Classification Guide](docs/CLASSIFICATION-GUIDE.md) | Decision guidance for the six normative actor kinds and ambiguous cases |
+| [Exchange Semantics](docs/EXCHANGE-SEMANTICS.md) | Inbound/outbound convention, exchange patterns and temporal qualification |
+| [Evidence and Review](docs/EVIDENCE-AND-REVIEW.md) | Evidence hierarchy, claim mapping, provenance, corroboration and owner dispositions |
+| [Foundations](docs/FOUNDATIONS.md) | Scope, admission logic, identity boundaries and catalogue governance |
+| [Record Standard](docs/RECORD-STANDARD.md) | Normative instance envelope and record-level controls |
+| [Candidate Dossier Template](contributions/CANDIDATE-DOSSIER-TEMPLATE.md) | CR-EA-CAT-03 research dossier structure |
 
 ## Repository structure
 
 ```
 ├── change-requests/          # Governed catalogue evolution
 ├── classifications/          # Approved classification guidance
-├── contributions/             # Evidence-backed candidate intake
-├── docs/                      # Foundations and record standard
+├── contributions/            # Evidence-backed candidate intake; not canonical records
+├── docs/                      # Conceptual, classification, exchange and governance guidance
 ├── entities/v1-alpha/         # Future admitted records; currently empty
 ├── reconciliation/            # Authorship and entity-system controls
 ├── schemas/                   # Metamodel projection and relationship schema
-└── scripts/                   # Validation and index toolchain (follow-on tranche)
+└── scripts/                   # Validation and index toolchain
 ```
 
-This foundation establishes semantic scope, documentation and schema projection. CR-EA-CAT-02 installs the allocation receiver, immutable dependency pins, generated `CATALOG.yaml`, and CI conformance gates against OpenDEAM v0.9.5. The catalogue remains empty: no entity records are admitted by either foundation tranche.
+## Candidate research and admission
 
-## Admission and change control
+CR-EA-CAT-03 establishes evidence-led candidate intake and owner review. Candidate dossiers belong under `contributions/candidates/<batch-id>/<candidate-key>/`. Batch-local keys are not canonical IDs. Each dossier must identify the specific exchange relationship with OTCHERE Inc, map claims to attributable sources, state temporal validity and uncertainty, and propose actor kind and direction independently.
 
-Every change lands through a numbered change request and pull request. Candidate intake requires verifiable evidence and a stated admission rationale. Canonical admission requires review and provenance; a candidate submission is not a canonical assertion.
+Candidate dispositions are limited to:
+- `accept-for-candidate-corpus`
+- `return-for-evidence`
+- `defer`
+- `reject-out-of-scope`
+- `duplicate-review`
 
-Cross-catalogue relationships may refer only to canonical target identifiers supported by the relevant catalogue contract. Missing or ambiguous targets are deferred; local substitute IDs and inferred relationships are prohibited.
+Acceptance for the research corpus is not canonical admission. A bounded search does not establish completeness. Do not infer relationships from prominence, sector, website, product, directory listing or likely future dealings.
 
 ## Governance invariants
 
-1. OpenDEAM is the sole authority for entity allocation and lifecycle.
+1. OpenDEAM is the authority for entity allocation and lifecycle.
 2. The DEA Metamodel is the normative source for the EcosystemActor field contract.
 3. Catalogue schemas are projections, not alternative semantic authorities.
 4. Canonical IDs are immutable; renames do not rewrite identity.
 5. External references are identifiers, not identity resolution.
 6. Actor, Stakeholder, EcosystemPlatform and Party remain distinct semantic concerns.
-7. Catalogue bootstrap does not authorize Party identity, migration, cutover or production write-path changes.
-8. Retired records and their evidence are preserved, never deleted.
+7. Candidate dossiers do not change canonical records, `CATALOG.yaml` or allocation state.
+8. Party grounding, identity resolution, migration, cutover and production write paths require separate governance.
+9. Retired records and their evidence are preserved, never deleted.
 
-**Current state:** foundation in progress; the catalogue is intentionally empty. Population is gated on a separate CR after allocation projection, receiver registration and conformance qualification.
+## Current state
 
-See [Foundations](docs/FOUNDATIONS.md), [Record Standard](docs/RECORD-STANDARD.md), [Contributing](CONTRIBUTING.md) and the [change-request register](change-requests/README.md).
+The allocation receiver and conformance foundation are installed. The catalogue remains intentionally empty: zero canonical records, zero candidate dossiers and zero retired records at the current baseline. CR-EA-CAT-04 adds semantic knowledge assets and the OTCHERE Inc research context; it does not populate the catalogue.
+
+## Change control
+
+Every change lands through a numbered change request and reviewed pull request. See the [change-request register](change-requests/README.md), [Contributing guide](CONTRIBUTING.md), [Foundations](docs/FOUNDATIONS.md) and [Record Standard](docs/RECORD-STANDARD.md).
