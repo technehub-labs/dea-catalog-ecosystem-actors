@@ -1,50 +1,50 @@
 # Ecosystem Actor Catalogue
 
-> The governed catalogue of external parties that have an evidenced relationship involving active value exchange with a reference enterprise.
+> The governed catalogue of external parties that have an evidenced relationship involving active or historically bounded value exchange with a reference enterprise.
 
-**Layer:** L1 — Ecosystem & Value Network · **Entity:** `dea:entity-ecosystem-actor` · **Alias:** `EA` · **Building block:** `L1-external-parties`  
-**Catalogue identifier:** `urn:opendea:catalog:ecosystem-actors`  
+**Layer:** L1 — Ecosystem & Value Network · **Entity:** dea:entity-ecosystem-actor · **Alias:** EA · **Building block:** L1-external-parties  
+**Catalogue identifier:** urn:opendea:catalog:ecosystem-actors  
 **Normative sources:** [DEA Metamodel](https://github.com/technehub-labs/dea-metamodel) · [OpenDEAM root model](https://github.com/technehub-labs/dea-architecture-framework)  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Illustrative enterprise:** OTCHERE Inc (fictional; examples only)
 
 ## Purpose and architectural position
 
-This repository is the authoritative instance catalogue for **EcosystemActor** records: external parties whose relationship with the reference enterprise includes evidenced active or historically bounded value exchange. It provides stable, governed references for enterprise architects, business analysts, governance stewards, catalogue contributors and machine consumers.
+This repository is the authoritative instance catalogue for **EcosystemActor** records: external parties whose relationship with a reference enterprise includes evidenced active or historically bounded value exchange. It provides stable, governed references for enterprise architects, business analysts, governance stewards, catalogue contributors and machine consumers.
 
-EcosystemActor is an L1 ecosystem and value-network entity. It describes an external participant relative to an enterprise; it is not a generic organisation directory, a party-identity registry, a process actor register or a platform inventory. The repository projects the normative DEA Metamodel contract into a governed catalogue with evidence, provenance, review and lifecycle controls.
+EcosystemActor is an L1 ecosystem and value-network entity. It describes an external participant relative to an enterprise; it is not a generic organisation directory, party-identity registry, process actor register or platform inventory. The repository projects the normative DEA Metamodel contract into a governed catalogue with evidence, provenance, review and lifecycle controls.
 
-**OTCHERE Inc is a figurative enterprise**, not an actual organisation or reference enterprise for real-world research. It is used only in illustrations, exemplars and use cases where naming specific real entities is unnecessary or undesirable. It must never be treated as having real counterparties, contracts, transactions, legal identity or enterprise evidence. Real-world candidate research requires a separately approved actual enterprise scope and attributable evidence from that scope.
+**OTCHERE Inc is fictional**, not an actual organisation or reference enterprise for real-world research. It is used only in illustrations, exemplars and hypothetical use cases. It must never be treated as having real counterparties, contracts, transactions, legal identity or enterprise evidence. It is never a reference enterprise or evidence subject for candidate research.
 
 ## Conceptual model
 
 An EcosystemActor assessment keeps five concerns distinct:
 
 1. **External party** — the external participant being researched.
-2. **Actor kind** — customer, supplier, partner, regulator, platform or competitor.
-3. **Exchange direction** — inbound and/or outbound from the reference enterprise's perspective.
-4. **Evidence and temporal context** — the sources, claims, validity period, limitations and contradictions.
-5. **Governance disposition** — the current research and owner-review decision.
+2. **Reference enterprise** — the actual enterprise relative to which exchange is assessed.
+3. **Relationship and direction** — the specific exchange and inbound/outbound direction.
+4. **Evidence and temporal context** — sources, claims, validity period, limitations and contradictions.
+5. **Governance disposition** — research and owner-review decision.
 
-```mermaid
+~~~mermaid
 flowchart LR
-    E["Illustrative enterprise\nOTCHERE Inc (fictional)"] <-->|"Evidenced value exchange\ninbound and/or outbound"| X["External party"]
+    R["Real reference enterprise"] <-->|"Evidenced value exchange"| X["External party candidate"]
     X --> K["actor_kind"]
     X --> D["exchange_directions"]
-    X --> P["Evidence · provenance\nvalidity · review"]
+    X --> P["Evidence · provenance · validity · review"]
     X -. "separate identity concern" .-> I["Party / DigitalIdentity"]
     X -. "separate association" .-> A["Actor"]
     X -. "separate concern" .-> S["Stakeholder"]
     X -. "not the participant" .-> M["EcosystemPlatform"]
-```
+~~~
 
 ## Normative contract
 
-The source contract is `schemas/entities/ecosystem-actor.json` in [DEA Metamodel](https://github.com/technehub-labs/dea-metamodel/blob/v1.0.0/schemas/entities/ecosystem-actor.json), metamodel version 1.0.0. The catalogue schema adds instance-level evidence, provenance and governance controls; it does not widen normative semantics.
+The source contract is schemas/entities/ecosystem-actor.json in [DEA Metamodel](https://github.com/technehub-labs/dea-metamodel/blob/v1.0.0/schemas/entities/ecosystem-actor.json), metamodel version 1.0.0. The catalogue schema adds instance-level evidence, provenance and governance controls; it does not widen normative semantics.
 
-- `actor_kind`: `customer`, `supplier`, `partner`, `regulator`, `platform` or `competitor`.
-- `exchange_directions`: `inbound` and/or `outbound`, assessed independently of actor kind.
-- `external_references`: identifiers in external systems only; never substitutes for canonical OpenDEA identity or proof of Party identity.
+- **actor_kind:** customer, supplier, partner, regulator, platform or competitor.
+- **exchange_directions:** inbound and/or outbound, assessed independently of actor kind from the reference enterprise perspective.
+- **external_references:** identifiers in external systems only; never substitutes for canonical OpenDEA identity or proof of Party identity.
 - Canonical identity and lifecycle authority remain with OpenDEAM and the governed catalogue release process.
 
 ## Semantic boundaries
@@ -56,7 +56,7 @@ The source contract is `schemas/entities/ecosystem-actor.json` in [DEA Metamodel
 | **EcosystemPlatform** | A standing multi-sided platform construct, not the external party operating or providing a platform. |
 | **Party / DigitalIdentity** | Identity and representation are governed separately. Names, domains, addresses and external references do not establish Party identity. |
 
-A real-world party may have multiple semantic capacities, but the catalogue records and relationships are not interchangeable. Do not create duplicate records or implied cross-catalogue associations to make concepts appear symmetrical.
+A real-world party may have multiple semantic capacities, but catalogue records and relationships are not interchangeable. Do not create duplicate records or implied cross-catalogue associations to make concepts appear symmetrical.
 
 ## Knowledge assets
 
@@ -66,42 +66,44 @@ A real-world party may have multiple semantic capacities, but the catalogue reco
 | [Classification Guide](docs/CLASSIFICATION-GUIDE.md) | Decision guidance for the six normative actor kinds and ambiguous cases |
 | [Exchange Semantics](docs/EXCHANGE-SEMANTICS.md) | Inbound/outbound convention, exchange patterns and temporal qualification |
 | [Evidence and Review](docs/EVIDENCE-AND-REVIEW.md) | Evidence hierarchy, claim mapping, provenance, corroboration and owner dispositions |
-| [Research Scope Authorization](docs/RESEARCH-SCOPE-AUTHORIZATION.md) | Approval gate, scope records, evidence handling and intake controls for real-world research |
-| Candidate lifecycle and owner disposition | CR-EA-CAT-03 review dispositions, lifecycle states and auditable evidence review enforced by CI |
+| [Public-Source Research](docs/PUBLIC-SOURCE-RESEARCH.md) | Multi-enterprise public research method, evidence grades and source controls |
+| [Research Authorization](docs/RESEARCH-SCOPE-AUTHORIZATION.md) | Distinct public-source and enterprise-authorized research routes |
 | [Illustrative Examples](docs/ILLUSTRATIVE-EXAMPLES.md) | Fictional worked examples and non-qualifying cases across the six actor kinds |
 | [Scenario Test Matrix](docs/SCENARIO-TEST-MATRIX.md) | Positive, conditional and negative scenario tests with expected interpretations |
 | [Foundations](docs/FOUNDATIONS.md) | Scope, admission logic, identity boundaries and catalogue governance |
 | [Record Standard](docs/RECORD-STANDARD.md) | Normative instance envelope and record-level controls |
-| [Research Scope Authorization Template](contributions/RESEARCH-SCOPE-AUTHORIZATION-TEMPLATE.md) | Public-safe authorization metadata for a real-world research scope |
-| [Research Batch Manifest Template](contributions/RESEARCH-BATCH-MANIFEST-TEMPLATE.md) | Batch-level authorization, scope binding and research traceability |
-| [Candidate Dossier Template](contributions/CANDIDATE-DOSSIER-TEMPLATE.md) | CR-EA-CAT-03 dossier structure, subject to CR-EA-CAT-10 authorization gate |
+| [Public Research Programme](contributions/research-programmes/EA-PUBLIC-RESEARCH-001/README.md) | Bounded independent public-source research authorization |
+| [Research Scope Authorization Template](contributions/RESEARCH-SCOPE-AUTHORIZATION-TEMPLATE.md) | Public-safe authorization metadata for non-public enterprise research |
+| [Research Batch Manifest Template](contributions/RESEARCH-BATCH-MANIFEST-TEMPLATE.md) | Batch-level research authorization and traceability |
+| [Candidate Dossier Template](contributions/CANDIDATE-DOSSIER-TEMPLATE.md) | CR-EA-CAT-03 dossier structure and relationship evidence |
 | [EA-RESEARCH-001](contributions/candidates/EA-RESEARCH-001/README.md) | Superseded zero-candidate intake controls; closed to further intake |
 
 ## Repository structure
 
-```
+~~~
 ├── change-requests/          # Governed catalogue evolution
 ├── classifications/          # Approved classification guidance
-├── contributions/            # Evidence-backed candidate intake; not canonical records
-├── docs/                      # Conceptual, classification, exchange and governance guidance
+├── contributions/            # Research programmes, batches and candidate dossiers
+├── docs/                      # Conceptual, classification, evidence and governance guidance
 ├── entities/v1-alpha/         # Future admitted records; currently empty
 ├── reconciliation/            # Authorship and entity-system controls
 ├── schemas/                   # Metamodel projection and relationship schema
 └── scripts/                   # Validation and index toolchain
-```
+~~~
 
 ## Candidate research and admission
 
-CR-EA-CAT-03 establishes evidence-led candidate intake and owner review. CR-EA-CAT-10 adds a mandatory prior authorization gate: no real-world research batch, candidate dossier or evidence collection may begin until a separately identified real enterprise scope has an approved, attributable authorization record. Scope records belong under contributions/research-scopes/<scope-id>/; candidate dossiers belong under contributions/candidates/<batch-id>/<candidate-key>/ and must reference an approved scope ID and version. Batch-local keys are not canonical IDs. Each dossier must identify the specific exchange relationship with the approved enterprise, map claims to attributable sources, state temporal validity and uncertainty, and propose actor kind and direction independently. OTCHERE Inc is fictional and cannot be used as a real-world research subject.
+CR-EA-CAT-15 establishes independent public-source research across multiple real enterprises. The catalogue owner authorizes the bounded programme and public-source method; this does not imply authorization or endorsement by any enterprise named in the sources. Each dossier identifies one actual reference enterprise, one external-party candidate and the specific exchange relationship.
 
-Candidate dispositions are limited to:
-- `accept-for-candidate-corpus`
-- `return-for-evidence`
-- `defer`
-- `reject-out-of-scope`
-- `duplicate-review`
+CR-EA-CAT-10 remains the separate route for restricted, internal or non-public enterprise evidence and still requires attributable approval from the actual enterprise authority or explicitly delegated authority. Public-source research must not bypass this requirement. Candidate dossiers bind to the applicable programme or enterprise scope, version and research date. Batch-local keys are not canonical IDs.
 
-Acceptance for the research corpus is not canonical admission. A bounded search does not establish completeness. Do not infer relationships from prominence, sector, website, product, directory listing or likely future dealings.
+Product/service listings, vendor capabilities, assets, expertise, sector presence and reputation are discovery leads, not proof of exchange. Evidence grades are:
+- **E0:** discovery lead only; no specific relationship established.
+- **E1:** one attributable public source asserts a specific relationship; provisional.
+- **E2:** independent source or counterparty/official record corroborates the material relationship claim.
+- **E3:** multiple independent sources, or authoritative counterparty/procurement/regulatory evidence plus corroboration, support identity, exchange and temporal status.
+
+E0 is not eligible for candidate-corpus acceptance. E1 must be returned for corroboration or deferred. E2/E3 may be considered after semantic review. The five CR-EA-CAT-03 dispositions remain in force. Candidate-corpus acceptance is not canonical admission. A bounded search does not establish completeness. Do not infer relationships from prominence, sector, website, product, directory listing or likely future dealings.
 
 ## Governance invariants
 
@@ -111,13 +113,13 @@ Acceptance for the research corpus is not canonical admission. A bounded search 
 4. Canonical IDs are immutable; renames do not rewrite identity.
 5. External references are identifiers, not identity resolution.
 6. Actor, Stakeholder, EcosystemPlatform and Party remain distinct semantic concerns.
-7. Candidate dossiers do not change canonical records, `CATALOG.yaml` or allocation state.
+7. Candidate dossiers do not change canonical records, CATALOG.yaml or allocation state.
 8. Party grounding, identity resolution, migration, cutover and production write paths require separate governance.
 9. Retired records and their evidence are preserved, never deleted.
 
 ## Current state
 
-The allocation receiver and conformance foundation are installed. The catalogue remains intentionally empty: zero canonical records, zero candidate dossiers and zero retired records at the current baseline. No real-world research scope is authorized by this catalogue baseline; the existence of the authorization template does not itself grant approval. CR-EA-CAT-04 adds semantic knowledge assets; CR-EA-CAT-06 clarifies OTCHERE Inc as figurative only and closes the incorrectly framed EA-RESEARCH-001 intake batch. CR-EA-CAT-08 extends the fictional scenario set and classification test coverage; its examples do not populate the catalogue.
+The allocation receiver and conformance foundation are installed. The catalogue remains intentionally empty: zero canonical records and no admitted candidate dossiers. CR-EA-CAT-15 proposes a public-source research route; until merged and validated, it does not authorize new public-source batches. Existing enterprise-authorized research remains subject to CR-EA-CAT-10. No candidate is accepted and no canonical entity is created by this CR.
 
 ## Change control
 

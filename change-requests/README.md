@@ -2,19 +2,20 @@
 
 Catalogue changes are governed through numbered change requests and reviewed pull requests.
 
-- [CR-EA-CAT-01 — Catalogue foundation](CR-EA-CAT-01-catalogue-foundation.md) — merged.
-- [CR-EA-CAT-02 — Allocation receiver and conformance](CR-EA-CAT-02-allocation-receiver-conformance.md) — merged.
-- [CR-EA-CAT-03 — Evidence-led candidate intake and owner review](CR-EA-CAT-03-evidence-led-candidate-intake-and-owner-review.md) — implemented; merged via PR #3; candidate research is now subject to CR-EA-CAT-10 authorization gate.
-- [CR-EA-CAT-04 — Semantic knowledge assets and reference context](CR-EA-CAT-04-semantic-knowledge-assets-and-reference-context.md) — implemented; merged via PR #4.
-- [CR-EA-CAT-05 — Initial research batch and governance status reconciliation](CR-EA-CAT-05-initial-research-batch-and-governance-status-reconciliation.md) — implemented via PR #5; intake-control batch retained as history and superseded for scope interpretation by CR-EA-CAT-06.
-- [CR-EA-CAT-06 — Figurative enterprise scope correction](CR-EA-CAT-06-figurative-enterprise-scope-correction.md) — implemented via PR #6; establishes OTCHERE Inc as illustrative only and corrects the candidate-research scope.
-- [CR-EA-CAT-07 — Post-merge governance reconciliation](CR-EA-CAT-07-post-merge-governance-reconciliation.md) — implemented via PR #7; records the verified CR-EA-CAT-06 status and post-merge validation.
-- [CR-EA-CAT-08 — Illustrative scenario coverage and classification test matrix](CR-EA-CAT-08-illustrative-scenario-coverage-and-test-matrix.md) — implemented via PR #8; covers all six actor-kind illustrations and positive, conditional and non-qualifying scenario tests.
-- [CR-EA-CAT-09 — Post-merge governance reconciliation for CR-EA-CAT-08](CR-EA-CAT-09-post-merge-governance-reconciliation.md) — implemented via PR #9; records the verified merge and post-merge validation.
-- [CR-EA-CAT-10 — Real-world research scope authorization and evidence handling](CR-EA-CAT-10-research-scope-authorization-and-evidence-handling.md) — implemented via PR #10; mandatory prior enterprise authorization, scope-bound intake and public-repository evidence controls verified.
-- [CR-EA-CAT-11 — Post-merge governance reconciliation for CR-EA-CAT-10](CR-EA-CAT-11-post-merge-governance-reconciliation-for-CR-EA-CAT-10.md) — implemented via PR #11; records the verified implementation and post-merge validation evidence.
-- [CR-EA-CAT-12 — Candidate dossier lifecycle, owner disposition and audit controls](CR-EA-CAT-12-candidate-dossier-lifecycle-owner-disposition-and-audit-controls.md) — implemented via PR #12; candidate review completeness, evidence-key resolution, immutable decision references and scope-status enforcement are validated in CI.
-- [CR-EA-CAT-13 — Post-merge governance reconciliation for CR-EA-CAT-12](CR-EA-CAT-13-post-merge-governance-reconciliation-for-CR-EA-CAT-12.md) — proposed; records the PR #12 merge and successful post-merge validation evidence.
-- [CR-EA-CAT-14 — Post-merge governance reconciliation for CR-EA-CAT-13](CR-EA-CAT-14-post-merge-governance-reconciliation-for-CR-EA-CAT-13.md) — proposed; records the PR #13 merge and successful post-merge validation evidence.
+- CR-EA-CAT-01 — Catalogue foundation — merged.
+- CR-EA-CAT-02 — Allocation receiver and conformance — merged.
+- CR-EA-CAT-03 — Evidence-led candidate intake and owner review — implemented via PR #3.
+- CR-EA-CAT-04 — Semantic knowledge assets and reference context — implemented via PR #4.
+- CR-EA-CAT-05 — Initial research batch and governance status reconciliation — implemented via PR #5; superseded for scope interpretation by CR-EA-CAT-06.
+- CR-EA-CAT-06 — Figurative enterprise scope correction — implemented via PR #6.
+- CR-EA-CAT-07 — Post-merge governance reconciliation — implemented via PR #7.
+- CR-EA-CAT-08 — Illustrative scenario coverage and classification test matrix — implemented via PR #8.
+- CR-EA-CAT-09 — Post-merge governance reconciliation for CR-EA-CAT-08 — implemented via PR #9.
+- CR-EA-CAT-10 — Real-world research scope authorization and evidence handling — implemented via PR #10; mandatory for non-public enterprise evidence.
+- CR-EA-CAT-11 — Post-merge governance reconciliation for CR-EA-CAT-10 — implemented via PR #11.
+- CR-EA-CAT-12 — Candidate dossier lifecycle, owner disposition and audit controls — implemented via PR #12.
+- CR-EA-CAT-13 — Post-merge governance reconciliation for CR-EA-CAT-12 — implemented via PR #13.
+- CR-EA-CAT-14 — Post-merge governance reconciliation for CR-EA-CAT-13 — implemented via PR #14.
+- CR-EA-CAT-15 — Public-source multi-enterprise EcosystemActor research — proposed; adds a public-source-independent route while preserving CR-EA-CAT-10 for non-public evidence.
 
-CR-EA-CAT-03 candidate dossiers, when prepared, remain in contributions/candidates/ and must reference an effective approved scope under CR-EA-CAT-10. They are not entity records and do not change CATALOG.yaml. Canonical admission, ID allocation, Party grounding, Actor/Stakeholder/Platform associations and migration require separate governance and approval gates.
+Candidate dossiers remain under contributions/candidates/ and are not entity instances. Canonical admission, ID allocation, Party grounding, cross-catalogue associations and migration require separate governance and approval gates.

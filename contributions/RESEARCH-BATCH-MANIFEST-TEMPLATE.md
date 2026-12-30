@@ -1,35 +1,40 @@
 # EcosystemActor Research Batch Manifest Template
 
-Copy to contributions/candidates/<batch-id>/BATCH-MANIFEST.md only after the referenced research scope has an approved authorization record.
+Copy to contributions/candidates/<batch-id>/BATCH-MANIFEST.md only after confirming the applicable research authorization route is effective.
 
-## Batch authorization
+## Research authorization
 
-- Batch ID: [stable batch identifier]
-- Approved research scope ID: [scope identifier]
-- Authorization record path: [path under contributions/research-scopes/<scope-id>/README.md]
-- Authorization version / commit: [scope version and immutable approval commit/reference]
-- Scope status at batch creation: [must be approved]
-- Approved enterprise subject: [exactly as recorded in scope]
+- Research governance mode: [public-source-independent | enterprise-authorized]
+- Research programme ID: [EA-PUBLIC-RESEARCH-001 for public-source-independent; otherwise Not applicable]
+- Research programme record path: [path under contributions/research-programmes/]
+- Programme version / commit: [programme version and immutable commit/reference]
+- Programme status at batch creation: [must be active]
+- Approved research scope ID: [enterprise-authorized route only; otherwise Not applicable]
+- Authorization record path: [enterprise scope path or Not applicable]
+- Authorization version / commit: [immutable enterprise scope version/reference or Not applicable]
+- Scope status at batch creation: [approved for enterprise-authorized route; Not applicable for public-source route]
 - Researcher: [attributable actor]
 - Research date: [YYYY-MM-DD]
-- Research purpose: [within the approved scope]
-- Permitted source classes: [subset of the approved source classes]
+- Research purpose: [within the programme or enterprise scope]
+- Research activity within approved scope: [exact permitted activity label]
+- Research source class: [public primary | official public record | public counterparty statement | public reputable independent secondary source]
+- Reference enterprise coverage: [one or multiple; each dossier identifies one exact reference enterprise]
 
-Gate: do not create or populate this batch manifest, candidate inventory or dossiers unless the scope is approved, effective and covers the intended work.
+Gate: public-source work uses only lawful public sources under an active programme. Non-public work requires an effective approved enterprise scope under CR-EA-CAT-10.
 
 ## Candidate inventory
 
-| Candidate key | Candidate dossier path | Intake status | Notes |
-|---|---|---|---|
-| [batch-local key] | [relative dossier path] | [researching / under-review / closed] | [non-sensitive note] |
+| Candidate key | Candidate dossier path | External party candidate | Reference enterprise | Intake status | Notes |
+|---|---|---|---|---|---|
+| [batch-local key] | [relative dossier path] | [evidenced entity] | [evidenced enterprise] | [researching / under-review / closed] | [non-sensitive note] |
 
 ## Research boundary and reproducibility
 
-- Included enterprise entities / business units: [within approved perimeter]
-- Excluded entities / relationships: [as defined by approved scope]
+- Included actor kinds / relationship themes: [within programme]
+- Excluded entities / relationships: [details]
 - Search window: [dates]
-- Sources and methods: [permitted source classes and reproducible method]
-- Evidence handling restrictions: [public / approved restricted locator only]
+- Sources and methods: [permitted public source classes and reproducible method]
+- Evidence handling restrictions: [public sources only for public programme]
 - Known limitations and gaps: [details]
 
 ## Batch closure
@@ -40,4 +45,4 @@ Gate: do not create or populate this batch manifest, candidate inventory or doss
 - Owner review status: [status]
 - Closure rationale: [details]
 
-No batch manifest or candidate dossier changes CATALOG.yaml or admits canonical entities. Candidate-corpus acceptance remains distinct from canonical admission.
+A batch manifest or candidate dossier does not change CATALOG.yaml or admit canonical entities.
