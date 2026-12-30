@@ -1,6 +1,6 @@
 # CR-EA-CAT-10 — Real-World Research Scope Authorization and Evidence Handling
 
-**Status:** Proposed for review  
+**Status:** Implemented  
 **Date:** 2026-12-30  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
 **Depends on:** CR-EA-CAT-03; CR-EA-CAT-06; CR-EA-CAT-09
@@ -88,21 +88,21 @@ Candidate research remains subject to CR-EA-CAT-03 after scope approval. Canonic
 
 ## 8. Acceptance criteria
 
-- [ ] A research-scope authorization guide defines authority, scope perimeter, approval evidence, validity, permitted activities and handling conditions.
-- [ ] A public-safe research-scope authorization template is added.
-- [ ] A research batch manifest template binds each batch to the approved scope ID, version and approval reference.
-- [ ] Contribution guidance imposes a hard stop before batch, dossier or evidence creation without effective approved scope.
-- [ ] Candidate dossier template requires scope ID, version, immutable approval reference and research date.
-- [ ] CI validator checks candidate dossiers and batch manifests against approved scope records and rejects confidential evidence classification.
-- [ ] Evidence guidance distinguishes public, restricted and confidential handling.
-- [ ] Public dossiers prohibit confidential content, credentials, secrets and personal data.
-- [ ] Restricted evidence can be referenced only by approved non-sensitive locator and custodian where the scope permits it.
-- [ ] Stale OTCHERE Inc research-subject instructions are removed; its fictional-only boundary is explicit.
-- [ ] README links to the authorization guide and template.
-- [ ] No actual enterprise scope is approved or selected by this CR.
-- [ ] No candidate, canonical entity, schema, allocation rule, dependency pin or production integration is added or changed.
-- [ ] Allocation and empty-catalogue conformance workflows pass.
+- [x] A research-scope authorization guide defines authority, scope perimeter, approval evidence, validity, permitted activities and handling conditions.
+- [x] A public-safe research-scope authorization template is added.
+- [x] A research batch manifest template binds each batch to the approved scope ID, version and approval reference.
+- [x] Contribution guidance imposes a hard stop before batch, dossier or evidence creation without effective approved scope.
+- [x] Candidate dossier template requires scope ID, version, immutable approval reference and research date.
+- [x] CI validator checks candidate dossiers and batch manifests against approved scope records and rejects confidential evidence classification.
+- [x] Evidence guidance distinguishes public, restricted and confidential handling.
+- [x] Public dossiers prohibit confidential content, credentials, secrets and personal data.
+- [x] Restricted evidence can be referenced only by approved non-sensitive locator and custodian where the scope permits it.
+- [x] Stale OTCHERE Inc research-subject instructions are removed; its fictional-only boundary is explicit.
+- [x] README links to the authorization guide and template.
+- [x] No actual enterprise scope is approved or selected by this CR.
+- [x] No candidate, canonical entity, schema, allocation rule, dependency pin or production integration is added or changed.
+- [x] Allocation and empty-catalogue conformance workflows pass.
 
 ## 9. Implementation record
 
-Pending review and merge. This CR establishes authorization and evidence-handling controls only. It does not itself authorize or commence real-world research.
+Implemented via PR #10 and merged to `main` in commit `6b66b2ef57fd94f5b44ae46f52c4f7ddd13b1109` on 2026-12-30. The post-merge `validate-catalogue` and `validate-allocation` push workflows both completed successfully (run #24). The research-scope authorization validator is included in the catalogue workflow and passed. `CATALOG.yaml` remains empty: zero entities, candidates, canonical records and retired records; no research scope has been approved by this CR. This implementation establishes authorization and evidence-handling controls only. It does not authorize or commence real-world research.
