@@ -40,10 +40,10 @@ Candidate-corpus disposition remains distinct from canonical admission. Any actu
 ## 5. Acceptance criteria
 
 - [x] CR-EA-CAT-13 status and acceptance checklist are reconciled to the merged implementation.
-- [ ] Exact PR #13 merge commit and post-merge workflow evidence are recorded.
-- [ ] Catalogue change-request register identifies CR-EA-CAT-13 as implemented and CR-EA-CAT-14 as proposed.
-- [ ] Catalogue remains empty; no research scope is represented as approved.
-- [ ] Allocation and catalogue conformance workflows passed on the merge commit.
+- [x] Exact PR #13 merge commit and post-merge workflow evidence are recorded.
+- [x] Catalogue change-request register identifies CR-EA-CAT-13 as implemented and CR-EA-CAT-14 as proposed.
+- [x] Catalogue remains empty; no research scope is represented as approved.
+- [x] Allocation and catalogue conformance workflows passed on the merge commit.
 
 ## 6. Implementation record
 
