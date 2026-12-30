@@ -11,7 +11,8 @@ Copy this file into contributions/candidates/<batch-id>/<candidate-key>/README.m
 - Approved enterprise subject: [exactly as identified in scope record]
 - Research batch ID: [batch identifier]
 - Candidate key: [batch-local key, e.g. EA-CAND-0001; not a canonical ID]
-- Researcher: [attributable actor]\n- Research date: [YYYY-MM-DD]
+- Researcher: [attributable actor]
+- Research date: [YYYY-MM-DD]
 - Research activity within approved scope: [specific permitted activity]
 
 Gate: if the scope record is absent, not approved, expired, suspended, withdrawn or does not cover this activity, do not conduct research or create this dossier.
