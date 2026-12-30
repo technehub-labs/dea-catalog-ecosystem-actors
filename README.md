@@ -66,6 +66,8 @@ A real-world party may have multiple semantic capacities, but the catalogue reco
 | [Classification Guide](docs/CLASSIFICATION-GUIDE.md) | Decision guidance for the six normative actor kinds and ambiguous cases |
 | [Exchange Semantics](docs/EXCHANGE-SEMANTICS.md) | Inbound/outbound convention, exchange patterns and temporal qualification |
 | [Evidence and Review](docs/EVIDENCE-AND-REVIEW.md) | Evidence hierarchy, claim mapping, provenance, corroboration and owner dispositions |
+| [Illustrative Examples](docs/ILLUSTRATIVE-EXAMPLES.md) | Fictional worked examples and non-qualifying cases across the six actor kinds |
+| [Scenario Test Matrix](docs/SCENARIO-TEST-MATRIX.md) | Positive, conditional and negative scenario tests with expected interpretations |
 | [Foundations](docs/FOUNDATIONS.md) | Scope, admission logic, identity boundaries and catalogue governance |
 | [Record Standard](docs/RECORD-STANDARD.md) | Normative instance envelope and record-level controls |
 | [Candidate Dossier Template](contributions/CANDIDATE-DOSSIER-TEMPLATE.md) | CR-EA-CAT-03 research dossier structure |
@@ -111,7 +113,7 @@ Acceptance for the research corpus is not canonical admission. A bounded search 
 
 ## Current state
 
-The allocation receiver and conformance foundation are installed. The catalogue remains intentionally empty: zero canonical records, zero candidate dossiers and zero retired records at the current baseline. CR-EA-CAT-04 adds semantic knowledge assets; CR-EA-CAT-06 clarifies OTCHERE Inc as figurative only and closes the incorrectly framed EA-RESEARCH-001 intake batch.
+The allocation receiver and conformance foundation are installed. The catalogue remains intentionally empty: zero canonical records, zero candidate dossiers and zero retired records at the current baseline. CR-EA-CAT-04 adds semantic knowledge assets; CR-EA-CAT-06 clarifies OTCHERE Inc as figurative only and closes the incorrectly framed EA-RESEARCH-001 intake batch. CR-EA-CAT-08 extends the fictional scenario set and classification test coverage; its examples do not populate the catalogue.
 
 ## Change control
 
