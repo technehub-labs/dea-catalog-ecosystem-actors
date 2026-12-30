@@ -26,7 +26,7 @@
 - Last verification date: 2026-12-30
 - Why this is an external party: the GPA identifies Arcadis as an appointed external professional-services supplier, not an internal unit or generic platform.
 - Why EcosystemActor is appropriate: evidence supports a named external supplier delivering project management, cost management, design and health-and-safety advice in a specific enterprise relationship.
-- Evidence grade: E3 for the evidenced supplier expenditure relationship to ARCADIS (UK) LIMITED and separately corroborated Arcadis-brand framework appointment; not evidence of the exact legal framework counterparty
+- Evidence grade: E3
 - Confidence, contradictions and limitations: high evidential support for the two bounded facts (Arcadis-brand appointment; GPA expenditure to ARCADIS (UK) LIMITED), but no demonstrated legal-entity link between them. Do not represent the UK company as the framework contracting party without contract-level evidence. The expenditure rows identify supplier and category but do not map each payment to the specific framework lot. Current status is not established.
 
 ## Candidate research identity
