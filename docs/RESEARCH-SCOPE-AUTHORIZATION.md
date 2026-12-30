@@ -61,7 +61,7 @@ Before any batch or dossier is created, confirm that:
 2. its approval evidence is attributable and resolvable;
 3. the actual enterprise subject and perimeter are unambiguous;
 4. status is approved and effective;
-5. the proposed research activity and source class are expressly permitted;
+5. the proposed research activity exactly matches one of the semicolon-separated permitted activity labels, and its source class is permitted;
 6. privacy, contractual and publication restrictions can be met.
 
 Every batch manifest and dossier must reference scope ID, version and immutable approval evidence. An invalid or out-of-scope authorization is a hard stop, not a candidate disposition.
