@@ -5,7 +5,7 @@
 - Research governance mode: public-source-independent
 - Research programme ID: EA-PUBLIC-RESEARCH-001
 - Research programme record path: contributions/research-programmes/EA-PUBLIC-RESEARCH-001/README.md
-- Programme version / commit: 1.0.0 / CR-EA-CAT-17 merge commit 13affebed5d36c4184334c51f966bc43f848fcae
+- Programme version / commit: 1.0.0 / 13affebed5d36c4184334c51f966bc43f848fcae
 - Programme status at batch creation: active
 - Approved research scope ID: Not applicable — public-source-independent route
 - Authorization record path: change-requests/CR-EA-CAT-17-public-source-multi-enterprise-research.md
@@ -15,7 +15,8 @@
 - Research date: 2026-12-30
 - Research purpose: Identify and assess publicly evidenced external-party exchange relationships
 - Research activity within approved scope: candidate dossier preparation
-- Research source classes: public primary; official public record; public counterparty statement; public reputable independent secondary source
+- Research source class: official public record
+- Permitted research source classes: public primary; official public record; public counterparty statement; public reputable independent secondary source
 - Reference enterprise coverage: Government Property Agency; NHS Supply Chain
 
 ## Candidate inventory
