@@ -79,7 +79,7 @@ class CandidateGovernanceTests(unittest.TestCase):
 
     def test_unknown_candidate_dossier_evidence_key_is_rejected(self):
         document = dossier().replace("E-01", "C001-S01").replace("E-02", "C001-S02")
-        document = document.replace("- Evidence reviewed: E-01", "- Evidence reviewed: C001-S99")
+        document = document.replace("- Evidence reviewed: C001-S01", "- Evidence reviewed: C001-S99")
         errors = validate_dossier_text(document)
         self.assertTrue(any("unknown evidence key" in error for error in errors))
 
