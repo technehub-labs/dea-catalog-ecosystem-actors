@@ -64,6 +64,7 @@ def main() -> int:
             end = parse_date(dates[1]) if len(dates) > 1 else None
             if decision == "approved":
                 required = {
+                    "Scope version": field(text, "Version"),
                     "Enterprise legal / operating name": enterprise,
                     "Enterprise identity reference": field(text, "Enterprise identity reference"),
                     "Accountable enterprise authority": field(text, "Accountable enterprise authority"),
@@ -78,6 +79,8 @@ def main() -> int:
                     fail(f"{path.relative_to(ROOT)}: approved scope requires an ISO effective start date", errors)
                 if status == "approved" and not end and "until" not in start_end.lower():
                     fail(f"{path.relative_to(ROOT)}: approved scope requires an explicit end date or bounded 'until' value", errors)
+            if scope_id in scopes:
+                fail(f"{path.relative_to(ROOT)}: duplicate Scope ID '{scope_id}'", errors)
             scopes[scope_id] = (path, status, decision, start, end)
 
     dossier_paths = sorted(CANDIDATE_ROOT.glob("*/*/README.md")) if CANDIDATE_ROOT.exists() else []
@@ -107,6 +110,12 @@ def main() -> int:
                 fail(f"{rel}: batch manifest must record approved scope status", errors)
             if field(batch_text, "Research date") != field(text, "Research date"):
                 fail(f"{rel}: batch and dossier research dates must match", errors)
+            if field(batch_text, "Authorization record path") != scope_path_value:
+                fail(f"{rel}: batch manifest authorization path does not match dossier", errors)
+            if field(batch_text, "Authorization version / commit") != scope_version:
+                fail(f"{rel}: batch manifest authorization version does not match dossier", errors)
+            if field(batch_text, "Approved enterprise subject").lower() != field(text, "Approved enterprise subject").lower():
+                fail(f"{rel}: batch and dossier enterprise subjects must match", errors)
         scope_file = (ROOT / scope_path_value).resolve()
         try:
             scope_file.relative_to(SCOPE_ROOT.resolve())
