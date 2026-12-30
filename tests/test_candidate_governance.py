@@ -108,6 +108,15 @@ class CandidateGovernanceTests(unittest.TestCase):
         self.assertFalse(activity_is_permitted("review", "public source review; corroboration"))
         self.assertFalse(activity_is_permitted("public source review", "[specific activities]"))
 
+    def test_scope_effective_period_rejects_expired_and_future_research_dates(self):
+        today = date.today()
+        start = (today - timedelta(days=30)).isoformat()
+        end = (today - timedelta(days=1)).isoformat()
+        period = f"{start} to {end}"
+        self.assertFalse(date_within_period(today, period))
+        self.assertFalse(date_within_period(today + timedelta(days=1), f"{start} to {today + timedelta(days=30)}"))
+        self.assertTrue(date_within_period(today - timedelta(days=2), period))
+
     def test_effective_period_requires_explicit_start_and_end(self):
         self.assertEqual(effective_period("2026-01-01 to 2026-12-31"), (date(2026, 1, 1), date(2026, 12, 31)))
         self.assertEqual(effective_period("2026-01-01 until further notice"), (None, None))
