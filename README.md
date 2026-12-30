@@ -69,6 +69,7 @@ A real-world party may have multiple semantic capacities, but the catalogue reco
 | [Foundations](docs/FOUNDATIONS.md) | Scope, admission logic, identity boundaries and catalogue governance |
 | [Record Standard](docs/RECORD-STANDARD.md) | Normative instance envelope and record-level controls |
 | [Candidate Dossier Template](contributions/CANDIDATE-DOSSIER-TEMPLATE.md) | CR-EA-CAT-03 research dossier structure |
+| [EA-RESEARCH-001](contributions/candidates/EA-RESEARCH-001/README.md) | Initial bounded OTCHERE Inc research batch, search register and evidence gaps |
 
 ## Repository structure
 
@@ -110,7 +111,7 @@ Acceptance for the research corpus is not canonical admission. A bounded search 
 
 ## Current state
 
-The allocation receiver and conformance foundation are installed. The catalogue remains intentionally empty: zero canonical records, zero candidate dossiers and zero retired records at the current baseline. CR-EA-CAT-04 adds semantic knowledge assets and the OTCHERE Inc research context; it does not populate the catalogue.
+The allocation receiver and conformance foundation are installed. The catalogue remains intentionally empty: zero canonical records, zero candidate dossiers and zero retired records at the current baseline. CR-EA-CAT-04 adds semantic knowledge assets and the OTCHERE Inc research context. EA-RESEARCH-001 records the initial public-source screening outcome and remains open for attributable enterprise evidence; it contains no candidate dossiers.
 
 ## Change control
 
