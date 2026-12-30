@@ -50,6 +50,10 @@ def status_transition_allows(status: str, transition_value: str, research_date):
     transition = parse_date(transition_value)
     return bool(transition and transition <= date.today() and research_date < transition)
 
+def date_within_period(research_date, period: str):
+    start, end = effective_period(period)
+    return bool(research_date and start and end and start <= research_date <= end and research_date <= date.today())
+
 
 def report(errors: list[str], path: Path, message: str) -> None:
     errors.append(f"{path.relative_to(ROOT)}: {message}")
@@ -164,12 +168,15 @@ def main() -> int:
         end = parse_date(dates[1]) if len(dates) > 1 else None
         if not start or not end:
             report(errors, path, "referenced approved scope must have explicit effective start and end dates")
-        if research_date and start and research_date < start:
-            report(errors, path, "research date precedes scope effective date")
-        if research_date and end and research_date > end:
-            report(errors, path, "research date falls after scope expiry")
-        if research_date and research_date > date.today():
-            report(errors, path, "research date must not be in the future")
+        elif not date_within_period(research_date, period):
+            if research_date and research_date < start:
+                report(errors, path, "research date precedes scope effective date")
+            elif research_date and research_date > end:
+                report(errors, path, "research date falls after scope expiry")
+            elif research_date and research_date > date.today():
+                report(errors, path, "research date must not be in the future")
+            else:
+                report(errors, path, "research date is invalid or outside the approved effective period")
         if status_label == "Scope status at research start":
             activity = field(document, "Research activity within approved scope")
             permitted = field(scope_text, "Permitted research activities")
