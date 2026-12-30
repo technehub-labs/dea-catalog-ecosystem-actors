@@ -6,13 +6,13 @@ This directory contains governed research contributions and candidate dossiers. 
 
 No real-world candidate research, batch creation, candidate inventory population, dossier creation or candidate evidence collection may begin until an actual enterprise scope has been separately approved under CR-EA-CAT-10 and the Research Scope Authorization Guide.
 
-Use the Research Scope Authorization Template to prepare a public-safe authorization record under research-scopes/<scope-id>/. The template itself is not approval. A scope must be marked approved only when the accountable enterprise authority or explicitly delegated authority has made an attributable decision and the required evidence, perimeter, validity, permitted activities and handling constraints are recorded.
+Use the [Research Scope Authorization Template](RESEARCH-SCOPE-AUTHORIZATION-TEMPLATE.md) to prepare a public-safe authorization record under research-scopes/<scope-id>/. The template itself is not approval. A scope must be marked approved only when the accountable enterprise authority or explicitly delegated authority has made an attributable decision and the required evidence, perimeter, validity, permitted activities and handling constraints are recorded.
 
 A candidate dossier must reference the approved scope ID, version and immutable approval evidence. If authorization is absent, not effective, suspended, expired, withdrawn or outside the proposed activity, stop. Do not create a batch or dossier.
 
 ## Candidate dossier
 
-After scope approval, candidate research remains governed by CR-EA-CAT-03 and must use the Candidate Dossier Template. Each dossier belongs under candidates/<batch-id>/<candidate-key>/; batch-local keys are not canonical IDs.
+After scope approval, candidate research remains governed by CR-EA-CAT-03 and must use the [Candidate Dossier Template](CANDIDATE-DOSSIER-TEMPLATE.md) and the [Research Batch Manifest Template](RESEARCH-BATCH-MANIFEST-TEMPLATE.md). Each dossier belongs under candidates/<batch-id>/<candidate-key>/; batch-local keys are not canonical IDs.
 
 ## Historical intake record
 
