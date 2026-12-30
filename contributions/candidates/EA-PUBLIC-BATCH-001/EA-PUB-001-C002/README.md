@@ -76,14 +76,12 @@
 
 ## Owner review
 
-- Owner review status: pending
-- Reviewer: accountable catalogue owner
-- Review date: pending
-- Disposition: Not yet decided
-- Rationale: pending review against CR-EA-CAT-03 and CR-EA-CAT-12; legal-entity ambiguity blocks corpus acceptance.
-- Conditions / follow-up: obtain authoritative public evidence identifying the contracting/delivering legal entity; do not infer between the parent branch and UK subsidiary.
-- Evidence reviewed: C002-S01; C002-S02; C002-S03; C002-S04; C002-S05
-- Decision reference: pending
+- Owner review status: completed
+- Reviewer: Emmanuel A. Otchere (accountable catalogue owner)
+- Review date: 2026-12-30
+- Disposition: return-for-evidence
+- Rationale: The NHS Supply Chain customer-side statement and TCS supplier-side statement independently corroborate a specific five-year services engagement. However, the available sources do not identify the TCS legal person that contracted for or delivers the engagement. SCCL evidence identifies the legal entity behind NHS Supply Chain procurement but does not establish that SCCL executed this specific TCS agreement. The possible TCS parent/UK establishment and UK subsidiary must not be conflated.
+- Conditions / follow-up: Return for authoritative public evidence naming the TCS contracting and/or delivering legal entity for this specific engagement, with a source connecting that legal person to the agreement. Reassess legal-entity distinctness and duplicate/identity ambiguity before candidate-corpus acceptance. Do not infer between Tata Consultancy Services Limited, its UK establishment and Tata Consultancy Services UK Limited.
+- Evidence reviewed: C002-S01; C002-S02; C002-S03; C002-S04; C002-S05; C002-S06
+- Decision reference: https://github.com/technehub-labs/dea-catalog-ecosystem-actors/pull/25
 - Supersedes decision reference: none
-
-This dossier is a research artifact only. It does not create a canonical EcosystemActor, allocate an ID, confirm Party identity or authorize cross-catalogue relationships.

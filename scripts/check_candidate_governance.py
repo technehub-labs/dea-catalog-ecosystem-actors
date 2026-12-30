@@ -30,7 +30,7 @@ def missing(value: str) -> bool:
 
 
 def evidence_keys(document: str) -> set[str]:
-    return set(re.findall(r"^\|\s*(E-[A-Za-z0-9-]+)\s*\|", document, re.MULTILINE))
+    return set(re.findall(r"^\|\s*([A-Za-z0-9][A-Za-z0-9-]*)\s*\|", document, re.MULTILINE))
 
 
 def validate_dossier_text(document: str, label: str = "candidate dossier") -> list[str]:
