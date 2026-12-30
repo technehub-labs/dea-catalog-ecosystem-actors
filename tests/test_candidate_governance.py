@@ -13,9 +13,12 @@ def dossier(status="completed", disposition="accept-for-candidate-corpus",
             reviewer="Owner Reviewer", review_date=date.today().isoformat(),
             rationale="Evidence establishes a bounded exchange.",
             reviewed="E-01", decision="https://github.com/example/repo/pull/42",
-            canonical=""):
+            canonical="", public_mode=False, evidence_grade="E2"):
+    mode = "- Research governance mode: public-source-independent\n" if public_mode else ""
+    grade = f"- Evidence grade: {evidence_grade}\n" if public_mode and evidence_grade else ""
     return f"""# Synthetic dossier
 {canonical}
+{mode}{grade}
 ## Evidence register
 
 | Evidence key | Claim |
@@ -85,6 +88,21 @@ class CandidateGovernanceTests(unittest.TestCase):
     def test_canonical_identity_is_prohibited(self):
         errors = validate_dossier_text(dossier(canonical="dea:ecosystem-actor-0001"))
         self.assertTrue(any("canonical EcosystemActor ID" in error for error in errors))
+
+    def test_public_source_acceptance_requires_e2_or_e3(self):
+        for grade in ("E0", "E1"):
+            with self.subTest(grade=grade):
+                errors = validate_dossier_text(dossier(public_mode=True, evidence_grade=grade))
+                self.assertTrue(any("requires E2 or E3" in error for error in errors))
+
+    def test_public_source_acceptance_allows_e2_and_e3(self):
+        for grade in ("E2", "E3"):
+            with self.subTest(grade=grade):
+                self.assertEqual(validate_dossier_text(dossier(public_mode=True, evidence_grade=grade)), [])
+
+    def test_public_source_dossier_requires_evidence_grade(self):
+        errors = validate_dossier_text(dossier(public_mode=True, evidence_grade=""))
+        self.assertTrue(any("requires Evidence grade" in error for error in errors))
 
     def test_suspended_scope_allows_only_pre_transition_historical_activity(self):
         today = date.today()

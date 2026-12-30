@@ -27,7 +27,7 @@ The metamodel schema is normative. The catalogue may add evidence, provenance an
 
 The following are distinct states and decisions:
 
-1. **Intake candidate:** a dossier exists under an approved, effective research scope. This does not assert correctness.
+1. **Intake candidate:** a dossier exists under an effective research authorization route. This does not assert correctness.
 2. **Corroborated candidate:** attributable evidence supports subject distinctness, active value exchange, actor-kind classification and asserted exchange direction.
 3. **Reviewed candidate:** the designated reviewer has assessed evidence sufficiency, temporal validity, scope fit, duplicate/conflict findings and relationship assertions.
 4. **Canonical admission decision:** the authorized catalogue owner or explicitly delegated approver approves or rejects admission with an immutable decision reference.
@@ -41,13 +41,13 @@ Candidate-corpus dispositions under CR-EA-CAT-03 and owner dossier review under 
 A proposed admission dossier must demonstrate all of the following:
 
 - **Subject distinctness:** evidence distinguishes the external party from similarly named parties, subsidiaries, brands, individuals, platforms and intermediaries to the extent material to the claim.
-- **Active exchange:** primary or otherwise authoritative evidence supports an actual value-exchange relationship with the specifically authorized enterprise, not merely a possible, announced, directory-listed, historical-unbounded or future relationship.
+- **Value exchange and temporal state:** primary or otherwise authoritative evidence supports an actual current or historically bounded value-exchange relationship with the specifically identified reference enterprise, not merely a possible, announced, directory-listed, unbounded historical or future relationship. A historical relationship may be admitted only with an evidenced validity interval and a lifecycle state that does not imply current activity.
 - **Temporal validity:** evidence establishes the relevant effective period and supports the lifecycle state requested at admission.
 - **Classification:** the selected actor_kind and each exchange direction are individually reasoned and evidence-backed.
 - **Source quality:** primary evidence is preferred; secondary sources corroborate but do not replace missing authoritative evidence for material claims.
 - **Provenance:** every material assertion maps to a stable evidence key, source locator, source date/effective period, retrieval or custody metadata and an explanation of evidential relevance.
 - **Conflict disclosure:** contradictions, gaps, uncertainty, duplicate candidates and unresolved identity conflicts are explicitly recorded; unresolved material conflicts block admission.
-- **Scope authorization:** evidence was collected under an approved and effective CR-EA-CAT-10 scope covering the enterprise subject, activity, period and source classes.
+- **Research authorization:** evidence was collected under either (a) an approved and effective CR-EA-CAT-10 enterprise scope covering the enterprise subject, activity, period and source classes; or (b) the active CR-EA-CAT-17 public-source-independent programme, where all evidence relied upon is public, the research date is within the programme's effective period, and the activity/source class is permitted. The public-source route does not imply authorization or endorsement by the reference enterprise. Restricted, confidential or non-public evidence cannot be qualified under the public-source programme.
 
 A minimum of one source is not automatically sufficient. Sufficiency is claim-specific and must support the complete admission case.
 
