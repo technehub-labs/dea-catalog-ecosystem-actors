@@ -10,10 +10,11 @@
 - Approved research scope ID: Not applicable — public-source-independent route
 - Authorization record path: change-requests/CR-EA-CAT-17-public-source-multi-enterprise-research.md
 - Authorization version / commit: CR-EA-CAT-17, merged 13affebed5d36c4184334c51f966bc43f848fcae
+- Research programme record path: contributions/research-programmes/EA-PUBLIC-RESEARCH-001/README.md
 - Researcher: Catalogue research workflow; accountable owner review pending
 - Research date: 2026-12-30
 - Research purpose: Identify and assess publicly evidenced external-party exchange relationships
-- Research activity: public source discovery; public source review; public identity verification; relationship claim extraction; independent corroboration; temporal verification; semantic classification; candidate dossier preparation
+- Research activity within approved scope: candidate dossier preparation
 - Research source classes: public primary; official public record; public counterparty statement; public reputable independent secondary source
 - Reference enterprise coverage: Government Property Agency; NHS Supply Chain
 

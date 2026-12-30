@@ -4,15 +4,15 @@
 
 - Research governance mode: public-source-independent
 - Research programme ID: EA-PUBLIC-RESEARCH-001
-- Programme record: contributions/research-programmes/EA-PUBLIC-RESEARCH-001/README.md
-- Programme version / authorization commit: 1.0.0 / 13affebed5d36c4184334c51f966bc43f848fcae
+- Research programme record path: contributions/research-programmes/EA-PUBLIC-RESEARCH-001/README.md
+- Programme version / commit: 1.0.0 / 13affebed5d36c4184334c51f966bc43f848fcae
 - Programme status at research start: active
 - Research batch: EA-PUBLIC-BATCH-001
 - Candidate key: EA-PUB-001-C001 (batch-local; not a canonical ID)
 - Researcher: Catalogue research workflow; accountable owner review pending
 - Research date: 2026-12-30
-- Permitted activity: public-source discovery, review, identity verification, relationship extraction, corroboration and temporal verification
-- Source classes: official public record; public primary; public counterparty statement
+- Research activity within approved scope: candidate dossier preparation
+- Research source class: official public record
 
 ## Relationship context
 
