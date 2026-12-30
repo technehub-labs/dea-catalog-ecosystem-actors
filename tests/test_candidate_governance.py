@@ -5,6 +5,8 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from check_candidate_governance import DISPOSITIONS, validate_dossier_text
+from check_research_scope import effective_period, status_transition_allows
+from datetime import date
 
 
 def dossier(status="completed", disposition="accept-for-candidate-corpus",
@@ -74,6 +76,23 @@ class CandidateGovernanceTests(unittest.TestCase):
     def test_canonical_identity_is_prohibited(self):
         errors = validate_dossier_text(dossier(canonical="dea:ecosystem-actor-0001"))
         self.assertTrue(any("canonical EcosystemActor ID" in error for error in errors))
+
+    def test_suspended_scope_allows_only_pre_transition_historical_activity(self):
+        self.assertTrue(status_transition_allows("suspended", "2026-12-20", date(2026, 12, 19)))
+        self.assertFalse(status_transition_allows("suspended", "2026-12-20", date(2026, 12, 20)))
+        self.assertFalse(status_transition_allows("suspended", "", date(2026, 12, 19)))
+
+    def test_non_approved_scope_cannot_authorize_new_activity(self):
+        for status in ("draft", "proposed", "suspended", "expired", "withdrawn"):
+            with self.subTest(status=status):
+                self.assertFalse(status_transition_allows(status, "2026-12-31", date(2027, 1, 1)))
+
+    def test_approved_scope_status_allows_activity_subject_to_period_check(self):
+        self.assertTrue(status_transition_allows("approved", "Not applicable", date(2026, 12, 30)))
+
+    def test_effective_period_requires_explicit_start_and_end(self):
+        self.assertEqual(effective_period("2026-01-01 to 2026-12-31"), (date(2026, 1, 1), date(2026, 12, 31)))
+        self.assertEqual(effective_period("2026-01-01 until further notice"), (None, None))
 
 
 if __name__ == "__main__":
