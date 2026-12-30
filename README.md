@@ -6,7 +6,7 @@
 **Catalogue identifier:** `urn:opendea:catalog:ecosystem-actors`  
 **Normative sources:** [DEA Metamodel](https://github.com/technehub-labs/dea-metamodel) · [OpenDEAM root model](https://github.com/technehub-labs/dea-architecture-framework)  
 **Accountable catalogue owner:** Emmanuel A. Otchere  
-**Reference enterprise for the current research programme:** OTCHERE Inc
+**Illustrative enterprise:** OTCHERE Inc (fictional; examples only)
 
 ## Purpose and architectural position
 
@@ -14,7 +14,7 @@ This repository is the authoritative instance catalogue for **EcosystemActor** r
 
 EcosystemActor is an L1 ecosystem and value-network entity. It describes an external participant relative to an enterprise; it is not a generic organisation directory, a party-identity registry, a process actor register or a platform inventory. The repository projects the normative DEA Metamodel contract into a governed catalogue with evidence, provenance, review and lifecycle controls.
 
-For the current candidate-research programme, **OTCHERE Inc is the reference enterprise**. This fixes the context for assessing enterprise-relative exchange. It does not assert any relationship between OTCHERE Inc and a named external party. Each candidate requires its own attributable evidence.
+**OTCHERE Inc is a figurative enterprise**, not an actual organisation or reference enterprise for real-world research. It is used only in illustrations, exemplars and use cases where naming specific real entities is unnecessary or undesirable. It must never be treated as having real counterparties, contracts, transactions, legal identity or enterprise evidence. Real-world candidate research requires a separately approved actual enterprise scope and attributable evidence from that scope.
 
 ## Conceptual model
 
@@ -111,7 +111,7 @@ Acceptance for the research corpus is not canonical admission. A bounded search 
 
 ## Current state
 
-The allocation receiver and conformance foundation are installed. The catalogue remains intentionally empty: zero canonical records, zero candidate dossiers and zero retired records at the current baseline. CR-EA-CAT-04 adds semantic knowledge assets and the OTCHERE Inc research context. EA-RESEARCH-001 records the initial public-source screening outcome and remains open for attributable enterprise evidence; it contains no candidate dossiers.
+The allocation receiver and conformance foundation are installed. The catalogue remains intentionally empty: zero canonical records, zero candidate dossiers and zero retired records at the current baseline. CR-EA-CAT-04 adds semantic knowledge assets; CR-EA-CAT-06 clarifies OTCHERE Inc as figurative only and closes the incorrectly framed EA-RESEARCH-001 intake batch.
 
 ## Change control
 
